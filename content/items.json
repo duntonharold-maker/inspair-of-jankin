@@ -1,23 +1,44 @@
 [
   {
+    "id": "20261129-o8aqx8",
+    "tags": [
+      "网页设计",
+      "阅读体验",
+      "极简现代",
+      "黑白极简"
+    ],
+    "title": "Scroll reading progress — Loam Journal article reading page",
+    "category": "interface",
+    "source": "https://www.designlounge.live/p/scroll-reading-progress",
+    "note": "文章阅读页参考：正文宽640px，19px Newsreader衬线体，240px置顶目录标出当前章节，顶部3px阅读进度条，显示已读百分比和剩余分钟，标题、副标题、作者信息一套齐全。",
+    "media": {
+      "src": "/media/20261129-o8aqx8.jpg",
+      "type": "image",
+      "width": 1200,
+      "height": 630,
+      "thumb": "/media/20261129-o8aqx8.thumb.webp"
+    },
+    "createdAt": "2026-11-29T00:49:01.882Z"
+  },
+  {
     "id": "20261128-jz1h4i",
     "title": "Stamp book component",
     "category": "ui",
-    "note": "作者：Adi (@AdityaSur11)\n采集自「Home / X」\n原文：Stamp book component",
-    "source": "https://x.com/AdityaSur11/status/2126322654156050800",
-    "createdAt": "2026-11-28T09:11:31.581Z",
     "tags": [],
     "media": {
       "src": "/media/20261128-jz1h4i.mp4",
       "type": "video",
       "width": 1080,
       "height": 1080,
-      "duration": 22.5,
       "thumb": "/media/20261128-jz1h4i.thumb.webp",
-      "small": "/media/20261128-jz1h4i.small.mp4"
+      "small": "/media/20261128-jz1h4i.small.mp4",
+      "duration": 22.5
     },
+    "source": "https://x.com/AdityaSur11/status/2126322654156050800",
+    "note": "作者：Adi (@AdityaSur11)\n采集自「Home / X」\n原文：Stamp book component",
+    "inbox": true,
     "imageUrl": "https://video.twimg.com/amplify_video/2037803953036165120/vid/avc1/1080x1080/TLB9jAiBhUc0-vbf.mp4",
-    "inbox": true
+    "createdAt": "2026-11-28T09:11:31.581Z"
   },
   {
     "id": "20261128-pim3n1",
