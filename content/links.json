@@ -1,5 +1,28 @@
 [
   {
+    "id": "20261129-eoxd34",
+    "url": "https://www.designlounge.live",
+    "name": "Design Lounge",
+    "category": "tools",
+    "pitch": "给 AI coding agent 的免费 UI 设计 skill，600+ 可直接重建的设计",
+    "pros": [
+      "600+ 设计都有能跑的演示和精确的建造简报",
+      "给 agent 锁定配色、字体搭配和页面方案",
+      "建完会检查页面，防 AI 生成感",
+      "免费使用，支持 Claude Code、Cursor、Codex 等"
+    ],
+    "price": "free",
+    "tags": [
+      "设计工具",
+      "AI 辅助设计",
+      "UI 设计",
+      "MCP"
+    ],
+    "note": "用户：看着像协助设计的工具",
+    "icon": "/media/link-20261129-eoxd34.png",
+    "createdAt": "2026-11-29T00:52:02.491Z"
+  },
+  {
     "id": "20261128-61kqoa",
     "url": "https://bestdesignsonx.com",
     "name": "Best Designs on X.com",
