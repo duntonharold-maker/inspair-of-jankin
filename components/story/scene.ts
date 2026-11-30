@@ -500,7 +500,14 @@ export function createStoryScene(canvas: HTMLCanvasElement, items: Item[]): Stor
 
     pointer.vx *= 0.8;
     pointer.vy *= 0.8;
-    for (const tex of textures.values()) tex.tick?.();
+    // an animation that fails to draw must not stop the scene: it stays as it was
+    for (const [key, tex] of textures) {
+      try {
+        tex.tick?.();
+      } catch {
+        textures.set(key, { ...tex, tick: undefined });
+      }
+    }
 
     // The rays: always towards the frame's edges, around the ring while it stands, longer while the
     // page scrolls fast.

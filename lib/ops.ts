@@ -3,7 +3,7 @@ import { createHash, randomBytes } from "node:crypto";
 import { z } from "zod";
 import { createUploadToken, readUploadToken } from "./auth";
 import { blobOn } from "./blob";
-import { fetchMedia, ingest, type Ingested } from "./media";
+import { fetchMedia, ingest, ingestVideo, type Ingested } from "./media";
 import { MEDIA_DIR, getStore, type FileWrite, type Snapshot } from "./store";
 import { ItemSchema as ItemSchemaStrict, picturesOf, type Item, type Media, type Site } from "./types";
 
@@ -40,6 +40,16 @@ export const MediaInput = z.object({
     .describe("Inline SVG markup or Lottie JSON text — ideal for animated icons"),
   media_base64: z.string().optional().describe("Base64 file content. Only for small files (< 1 MB)."),
   file_name: z.string().optional().describe("Original file name, helps detect the type"),
+  poster_url: z
+    .string()
+    .optional()
+    .describe(
+      "For a video from media_url: a still picture of it (the page's poster or thumbnail). Cards and the home page's scene show it; without one a video card has no cover.",
+    ),
+  small_video_url: z
+    .string()
+    .optional()
+    .describe("For a video from media_url: a smaller copy of the same video (about 360–720 px), which cards play instead of the full file."),
 });
 export type MediaInputT = z.infer<typeof MediaInput>;
 
@@ -68,6 +78,9 @@ export async function loadMedia(input: MediaInputT, size?: { width?: number; hei
   if (sources.length > 1) throw new Error("Give only one of media_url, media_text, media_base64.");
   let buffer: Buffer;
   let filename = input.file_name;
+  // a video with its poster (and a lighter copy for cards): fetched together, as the extension does
+  if (input.media_url && (input.poster_url || input.small_video_url))
+    return ingestVideo({ url: input.media_url, posterUrl: input.poster_url, smallUrl: input.small_video_url, ...size });
   if (input.media_url) {
     const got = await fetchMedia(input.media_url);
     buffer = got.buffer;

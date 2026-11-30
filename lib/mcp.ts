@@ -28,6 +28,8 @@ export const MCP_INSTRUCTIONS = `This server manages "inspair", a personal inspi
 Workflow:
 - Call list_categories first to learn valid category ids and existing tags.
 - Image or video on the web → add_item with media_url (a direct file URL, not a web page).
+- A video: also give poster_url (a still of it: the page's poster or thumbnail) and, if the page has one,
+  small_video_url (a smaller copy). Without a poster the video's card has no cover.
 - SVG icon or Lottie animation as text → add_item with media_text.
 - A file on the user's disk and you can run shell commands → prepare_upload, then run the returned curl command.
 - A design shown over several pictures (a preview, then details) is ONE item, a set: add_item with the

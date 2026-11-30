@@ -1,6 +1,7 @@
 /**
  * Turns any library item into a 3:4 card picture for the WebGL scene.
- * Images and SVGs are drawn once, and so is a video that has a poster; other videos and Lottie animations redraw every frame.
+ * Images and SVGs are drawn once; so are videos, from their poster or, without one, from a single frame
+ * (the scene never plays them). Lottie animations redraw every frame.
  */
 import { CanvasTexture, SRGBColorSpace, type WebGLRenderer } from "three";
 import type { Item } from "@/lib/types";
@@ -78,28 +79,36 @@ export async function cardTexture(item: Item, renderer: WebGLRenderer): Promise<
   }
 
   if (type === "video") {
+    // no poster: one frame of the video, drawn once. A frame the browser won't let the page read (a file
+    // from another origin without permission) would make the texture unusable, so then the card stays plain.
     const video = document.createElement("video");
-    video.src = src;
+    video.crossOrigin = "anonymous";
     video.muted = true;
-    video.loop = true;
     video.playsInline = true;
     video.preload = "auto";
-    video.play().catch(() => {});
-    return {
-      texture,
-      tick: () => {
-        if (video.readyState >= 2) {
-          paint();
-          cover(ctx, video, video.videoWidth, video.videoHeight);
-          texture.needsUpdate = true;
-        }
-      },
-      dispose: () => {
-        video.pause();
-        video.removeAttribute("src");
-        texture.dispose();
-      },
+    const release = () => {
+      video.removeAttribute("src");
+      video.load();
     };
+    await new Promise<void>((resolve) => {
+      const done = () => resolve();
+      video.addEventListener("loadeddata", () => (video.currentTime = Math.min(0.5, (video.duration || 1) / 2)), { once: true });
+      video.addEventListener("seeked", done, { once: true });
+      video.addEventListener("error", done, { once: true });
+      setTimeout(done, 8000);
+      video.src = src;
+    });
+    try {
+      if (video.readyState >= 2) {
+        place(item, ctx, video, video.videoWidth, video.videoHeight);
+        ctx.getImageData(0, 0, 1, 1); // throws when the frame can't be read
+      }
+    } catch {
+      paint();
+    }
+    release();
+    texture.needsUpdate = true;
+    return { texture, dispose: () => texture.dispose() };
   }
 
   // Lottie: play it into an offscreen canvas and copy each frame onto the card.
