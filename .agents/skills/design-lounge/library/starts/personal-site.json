@@ -1,0 +1,104 @@
+{
+ "id": "personal-site",
+ "surface": "web",
+ "title": "A personal site",
+ "kicker": "Personal",
+ "blurb": "A name, a journal, one essay. Not a showreel.",
+ "when": "A person, not a studio. The writing is the work.",
+ "theme": "sakura-desk",
+ "pairing": "the-lounge",
+ "shelf": "typography-first",
+ "categories": [
+  "profile",
+  "blog",
+  "reading",
+  "newsletter"
+ ],
+ "pieces": [
+  "profile-creator-masthead",
+  "blog-issue-index",
+  "paper-article-reader",
+  "newsletter-close-band",
+  "hero-editorial-name-rotator",
+  "card-article-mix",
+  "navbar-vertical-rail",
+  "error-404-editorial",
+  "editorial-landing-hero",
+  "handwritten-homepage",
+  "hero-silk-ribbon-ticker"
+ ],
+ "directions": [
+  {
+   "id": "sakura-essay",
+   "name": "Sakura essay",
+   "mood": "A writer, blush paper",
+   "theme": "sakura-desk",
+   "pairing": "the-lounge",
+   "family": "editorial",
+   "hero": "hero-editorial-name-rotator",
+   "effect": "scroll-word-highlight",
+   "work": "blog-issue-index",
+   "footer": "footer-centered-colophon"
+  },
+  {
+   "id": "margin-notes",
+   "name": "Margin notes",
+   "mood": "Handwritten, warm, a notebook",
+   "theme": "paper-ink",
+   "pairing": "handwritten-notes",
+   "family": "soft",
+   "hero": "profile-creator-masthead",
+   "effect": "text-marker-highlight-draw",
+   "work": "paper-article-reader",
+   "footer": "footer-newsletter-split"
+  },
+  {
+   "id": "greenhouse-journal",
+   "name": "Greenhouse journal",
+   "mood": "Soft green, a slow blog",
+   "theme": "greenhouse",
+   "pairing": "bookish",
+   "family": "quiet",
+   "hero": "editorial-landing-hero",
+   "effect": "scroll-reading-progress",
+   "work": "card-article-mix",
+   "footer": "footer-sitemap-columns"
+  },
+  {
+   "id": "inkwell-letter",
+   "name": "Inkwell letter",
+   "mood": "The whole site is a letter in their hand",
+   "theme": "inkwell",
+   "pairing": "letter-hand",
+   "family": "soft",
+   "hero": "handwritten-homepage",
+   "effect": "text-annotated-underlines",
+   "work": "card-journal-page",
+   "footer": "footer-engraved-caravan-strip"
+  },
+  {
+   "id": "night-reader",
+   "name": "Night reader",
+   "mood": "A late writer, warm dark, long reads",
+   "theme": "reading-room",
+   "pairing": "classic-garamond",
+   "family": "editorial",
+   "hero": "paper-article-reader",
+   "effect": "text-rise-underline-whisper",
+   "work": "profile-editorial-staff",
+   "footer": "footer-enterprise-sitemap"
+  },
+  {
+   "id": "poster-self",
+   "name": "Poster self",
+   "mood": "Loud, a person as a gig poster",
+   "theme": "festival-night",
+   "pairing": "poster-condensed",
+   "family": "sharp",
+   "hero": "hero-silk-ribbon-ticker",
+   "effect": "kinetic-type-marquee",
+   "work": "profile-creator-masthead",
+   "footer": "footer-giant-wordmark-reveal"
+  }
+ ]
+}

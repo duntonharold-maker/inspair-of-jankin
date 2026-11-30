@@ -1,0 +1,126 @@
+{
+ "id": "clinic",
+ "surface": "web",
+ "title": "A clinic",
+ "kicker": "Care",
+ "blurb": "The next free slot, the doctors, the hours, the map.",
+ "when": "A dental, physio, vet, or doctor clinic people book. A retreat is wellness.",
+ "theme": "alpine-clinic",
+ "pairing": "friendly-saas",
+ "shelf": "website-in-parts",
+ "categories": [
+  "landing",
+  "contact",
+  "pickers"
+ ],
+ "pieces": [
+  "clinic-home-booking",
+  "calendar-week-planner",
+  "phone-booking-slots",
+  "faq-category-accordion",
+  "tablet-kiosk-checkin",
+  "profile-creator-masthead",
+  "hero-asymmetric-type-lockup",
+  "hero-split-ui-stack",
+  "editorial-landing-hero",
+  "hero-swiss-grid-wordmark"
+ ],
+ "directions": [
+  {
+   "id": "aqua-care",
+   "name": "Aqua care",
+   "mood": "A dental chair, mint air, the next free slot",
+   "theme": "alpine-clinic",
+   "pairing": "friendly-saas",
+   "family": "soft",
+   "hero": "clinic-home-booking",
+   "effect": "staggered-list-reveal",
+   "work": "calendar-week-planner",
+   "footer": "footer-sitemap-columns"
+  },
+  {
+   "id": "glacier-physio",
+   "name": "Glacier physio",
+   "mood": "A treatment week, pale and precise, sports care",
+   "theme": "glacier",
+   "pairing": "geometric-modern",
+   "family": "quiet",
+   "hero": "calendar-week-planner",
+   "effect": "features-sticky-scroll-steps",
+   "work": "phone-booking-slots",
+   "footer": "footer-engraved-caravan-strip"
+  },
+  {
+   "id": "linen-practice",
+   "name": "Linen practice",
+   "mood": "A small room, one doctor, warm and slow",
+   "theme": "linen-shop",
+   "pairing": "bookish",
+   "family": "soft",
+   "hero": "profile-creator-masthead",
+   "effect": "scroll-word-highlight",
+   "work": "faq-category-accordion",
+   "footer": "footer-enterprise-sitemap"
+  },
+  {
+   "id": "after-hours",
+   "name": "After hours",
+   "mood": "The clinic at night, book a slot on the phone",
+   "theme": "alpine-night",
+   "pairing": "geometric-modern",
+   "family": "glass",
+   "hero": "phone-booking-slots",
+   "effect": "ios-large-title-collapse",
+   "work": "contact-booking-hours",
+   "footer": "footer-giant-wordmark-reveal"
+  },
+  {
+   "id": "vet-barn",
+   "name": "Vet barn",
+   "mood": "A shed clinic, rust and bone, animals one by one",
+   "theme": "oxide",
+   "pairing": "industrial-label",
+   "family": "industrial",
+   "hero": "hero-asymmetric-type-lockup",
+   "effect": "stacking-cards-scroll",
+   "work": "week-schedule",
+   "footer": "footer-centered-colophon"
+  },
+  {
+   "id": "city-dental",
+   "name": "City dental",
+   "mood": "A cool office, the next chair, a grid of slots",
+   "theme": "fog-city",
+   "pairing": "neo-grotesk-mono",
+   "family": "sharp",
+   "hero": "hero-split-ui-stack",
+   "effect": "spotlight-hover-grid",
+   "work": "profile-creator-masthead",
+   "footer": "footer-newsletter-split"
+  },
+  {
+   "id": "waiting-room",
+   "name": "Waiting room",
+   "mood": "A family practice, clay and cream, the people you see",
+   "theme": "kiln",
+   "pairing": "garden-journal",
+   "family": "soft",
+   "hero": "editorial-landing-hero",
+   "effect": "text-marker-highlight-draw",
+   "work": "tablet-kiosk-checkin",
+   "footer": "footer-sitemap-columns"
+  },
+  {
+   "id": "sports-lab",
+   "name": "Sports lab",
+   "mood": "Ice and numbers, a lab, what the body measured",
+   "theme": "ice-station",
+   "pairing": "swiss-precision",
+   "family": "quiet",
+   "hero": "hero-swiss-grid-wordmark",
+   "effect": "stats-count-up-band",
+   "work": "clinic-home-booking",
+   "footer": "footer-engraved-caravan-strip"
+  }
+ ]
+}

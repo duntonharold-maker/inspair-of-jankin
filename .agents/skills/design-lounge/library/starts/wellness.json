@@ -1,0 +1,133 @@
+{
+ "id": "wellness",
+ "surface": "web",
+ "title": "Wellness",
+ "kicker": "Stay",
+ "blurb": "One retreat, the dates, a way to write.",
+ "when": "A retreat, a studio class, or a clinic people book. Alpine Clinic, because this is a body. Loam is the food shop, so it loses.",
+ "theme": "alpine-clinic",
+ "pairing": "garden-journal",
+ "shelf": "landing-pages",
+ "categories": [
+  "landing",
+  "contact",
+  "newsletter"
+ ],
+ "pieces": [
+  "landing-wellness-retreat",
+  "contact-booking-hours",
+  "calendar-month",
+  "newsletter-fold-inline",
+  "navbar-split-centered-logo",
+  "mobile-web-bottom-nav",
+  "testimonials-masonry-wall",
+  "faq-category-accordion",
+  "tablet-kiosk-checkin",
+  "calendar-week-planner",
+  "editorial-landing-hero",
+  "features-tabbed-preview",
+  "hero-engraved-moonrise-plate",
+  "week-schedule",
+  "hero-asymmetric-type-lockup",
+  "hero-chaptered-scenes",
+  "bento-feature-grid"
+ ],
+ "directions": [
+  {
+   "id": "mint-air",
+   "name": "Mint air",
+   "mood": "A retreat, mint and teal, dates you can book",
+   "theme": "alpine-clinic",
+   "pairing": "garden-journal",
+   "family": "soft",
+   "hero": "landing-wellness-retreat",
+   "effect": "parallax-layered-hero",
+   "work": "contact-booking-hours",
+   "footer": "footer-newsletter-split"
+  },
+  {
+   "id": "glacier",
+   "name": "Glacier",
+   "mood": "Almost white, a quiet stay, the sentence carries it",
+   "theme": "glacier",
+   "pairing": "academic",
+   "family": "quiet",
+   "hero": "editorial-landing-hero",
+   "effect": "scroll-word-highlight",
+   "work": "calendar-week-planner",
+   "footer": "footer-sitemap-columns"
+  },
+  {
+   "id": "greenhouse",
+   "name": "Greenhouse",
+   "mood": "Habits, soft green, a thing you log",
+   "theme": "greenhouse",
+   "pairing": "indie-maker",
+   "family": "soft",
+   "hero": "features-tabbed-preview",
+   "effect": "stacking-cards-scroll",
+   "work": "week-schedule",
+   "footer": "footer-engraved-caravan-strip"
+  },
+  {
+   "id": "night-bath",
+   "name": "Night bath",
+   "mood": "A bathhouse after dark, engraved type, warm water",
+   "theme": "alpine-night",
+   "pairing": "literary",
+   "family": "editorial",
+   "hero": "hero-engraved-moonrise-plate",
+   "effect": "hero-video-loop",
+   "work": "features-tabbed-preview",
+   "footer": "footer-enterprise-sitemap"
+  },
+  {
+   "id": "studio-mat",
+   "name": "Studio mat",
+   "mood": "A class studio, linen, the week of sessions",
+   "theme": "linen-shop",
+   "pairing": "bookish",
+   "family": "soft",
+   "hero": "week-schedule",
+   "effect": "text-mask-line-reveal",
+   "work": "bento-feature-grid",
+   "footer": "footer-giant-wordmark-reveal"
+  },
+  {
+   "id": "trail-day",
+   "name": "Trail day",
+   "mood": "A walk outside, rust and bone, the path is the page",
+   "theme": "oxide",
+   "pairing": "industrial-label",
+   "family": "industrial",
+   "hero": "hero-asymmetric-type-lockup",
+   "effect": "scroll-velocity-type",
+   "work": "calendar-month",
+   "footer": "footer-centered-colophon"
+  },
+  {
+   "id": "sound-room",
+   "name": "Sound room",
+   "mood": "A dark room, navy and gold, chapters of quiet",
+   "theme": "observatory",
+   "pairing": "cinema",
+   "family": "glass",
+   "hero": "hero-chaptered-scenes",
+   "effect": "webgl-shader-hero",
+   "work": "sticky-split-story",
+   "footer": "footer-newsletter-split"
+  },
+  {
+   "id": "small-movers",
+   "name": "Small movers",
+   "mood": "Kids moving, butter walls, a bright hall",
+   "theme": "playroom",
+   "pairing": "playground",
+   "family": "soft",
+   "hero": "bento-feature-grid",
+   "effect": "spring-deck",
+   "work": "faq-category-accordion",
+   "footer": "footer-sitemap-columns"
+  }
+ ]
+}

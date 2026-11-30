@@ -1,0 +1,128 @@
+{
+ "id": "professional",
+ "surface": "web",
+ "title": "A firm",
+ "kicker": "Advise",
+ "blurb": "One serious sentence, the practice areas, a private form.",
+ "when": "A law firm, an accountant, a consultant, or an advisory practice.",
+ "theme": "courtroom",
+ "pairing": "maison",
+ "shelf": "website-in-parts",
+ "categories": [
+  "landing",
+  "team",
+  "contact"
+ ],
+ "pieces": [
+  "law-firm-home",
+  "people-role-list",
+  "stats-count-up-band",
+  "contact-project-brief-steps",
+  "card-article-mix",
+  "hero-asymmetric-type-lockup",
+  "hero-swiss-grid-wordmark",
+  "paper-article-reader",
+  "profile-creator-masthead",
+  "hero-split-ui-stack",
+  "editorial-landing-hero",
+  "architecture-studio-index"
+ ],
+ "directions": [
+  {
+   "id": "courtroom",
+   "name": "Courtroom",
+   "mood": "Green leather, one serious sentence, a practice",
+   "theme": "courtroom",
+   "pairing": "maison",
+   "family": "editorial",
+   "hero": "law-firm-home",
+   "effect": "scroll-word-highlight",
+   "work": "people-role-list",
+   "footer": "footer-giant-wordmark-reveal"
+  },
+  {
+   "id": "ivory-counsel",
+   "name": "Ivory counsel",
+   "mood": "White stone, a quiet opinion, the sentence is the page",
+   "theme": "marble-hall",
+   "pairing": "lettera",
+   "family": "editorial",
+   "hero": "hero-asymmetric-type-lockup",
+   "effect": "text-mask-line-reveal",
+   "work": "paper-article-reader",
+   "footer": "footer-centered-colophon"
+  },
+  {
+   "id": "harbour-advisors",
+   "name": "Harbour advisors",
+   "mood": "Navy and brass, a ledger, the figures first",
+   "theme": "harbour-ledger",
+   "pairing": "slab-ledger",
+   "family": "quiet",
+   "hero": "hero-swiss-grid-wordmark",
+   "effect": "stats-count-up-band",
+   "work": "card-article-mix",
+   "footer": "footer-newsletter-split"
+  },
+  {
+   "id": "chambers",
+   "name": "Chambers",
+   "mood": "After hours, a written opinion you sit with",
+   "theme": "chambers",
+   "pairing": "classic-garamond",
+   "family": "editorial",
+   "hero": "paper-article-reader",
+   "effect": "scroll-reading-progress",
+   "work": "profile-creator-masthead",
+   "footer": "footer-sitemap-columns"
+  },
+  {
+   "id": "studio-counsel",
+   "name": "Studio counsel",
+   "mood": "One advisor, clay and cream, a person not a tower",
+   "theme": "kiln",
+   "pairing": "bookish",
+   "family": "soft",
+   "hero": "profile-creator-masthead",
+   "effect": "text-marker-highlight-draw",
+   "work": "architecture-studio-index",
+   "footer": "footer-engraved-caravan-strip"
+  },
+  {
+   "id": "glass-office",
+   "name": "Glass office",
+   "mood": "A method in steps, cool gray, a modern consultancy",
+   "theme": "fog-city",
+   "pairing": "neo-grotesk-mono",
+   "family": "sharp",
+   "hero": "hero-split-ui-stack",
+   "effect": "features-sticky-scroll-steps",
+   "work": "contact-project-brief-steps",
+   "footer": "footer-enterprise-sitemap"
+  },
+  {
+   "id": "press-brief",
+   "name": "Press brief",
+   "mood": "A firm that publishes, newsprint, the argument first",
+   "theme": "press-room",
+   "pairing": "newsroom",
+   "family": "editorial",
+   "hero": "editorial-landing-hero",
+   "effect": "text-rise-underline-whisper",
+   "work": "stats-count-up-band",
+   "footer": "footer-giant-wordmark-reveal"
+  },
+  {
+   "id": "survey-desk",
+   "name": "Survey desk",
+   "mood": "Engineers and surveyors, drawings on the wall",
+   "theme": "oxide",
+   "pairing": "industrial-label",
+   "family": "industrial",
+   "hero": "architecture-studio-index",
+   "effect": "scroll-split",
+   "work": "law-firm-home",
+   "footer": "footer-centered-colophon"
+  }
+ ]
+}

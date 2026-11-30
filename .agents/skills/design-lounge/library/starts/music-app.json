@@ -1,0 +1,95 @@
+{
+ "id": "music-app",
+ "surface": "app",
+ "title": "A music app",
+ "kicker": "Music",
+ "blurb": "Now playing, and a player that takes the screen.",
+ "when": "A song, a queue, a night. The player is the product.",
+ "theme": "neon-alley",
+ "pairing": "y2k-chrome",
+ "shelf": "native-feel",
+ "categories": [
+  "media",
+  "navigation",
+  "buttons"
+ ],
+ "pieces": [
+  "ios-now-playing",
+  "m3-music-player-expressive",
+  "ios-glass-tab-bar",
+  "m3-fab-menu",
+  "m3-navigation-bar",
+  "phone-paywall-plans",
+  "phone-video-player",
+  "phone-search-results",
+  "phone-subscription-manage",
+  "m3-modal-bottom-sheet",
+  "coverflow-strip",
+  "luxe-product-detail",
+  "widget-now-playing",
+  "handheld-talk-player",
+  "app-podcast-chapters"
+ ],
+ "directions": [
+  {
+   "id": "neon-player",
+   "name": "Neon player",
+   "mood": "Night, magenta, the song fills the glass",
+   "theme": "neon-alley",
+   "pairing": "y2k-chrome",
+   "family": "glass",
+   "hero": "ios-now-playing",
+   "effect": "shared-element-expand"
+  },
+  {
+   "id": "festival-player",
+   "name": "Festival player",
+   "mood": "Loud, expressive, Android, the player takes the screen",
+   "theme": "festival",
+   "pairing": "variable-expressive",
+   "family": "soft",
+   "hero": "m3-music-player-expressive",
+   "effect": "m3-container-transform"
+  },
+  {
+   "id": "observatory-player",
+   "name": "Observatory player",
+   "mood": "Ambient, navy and gold, covers in a row",
+   "theme": "observatory",
+   "pairing": "cinema",
+   "family": "glass",
+   "hero": "coverflow-strip",
+   "effect": "overlap-slider"
+  },
+  {
+   "id": "vinyl-hand",
+   "name": "Vinyl hand",
+   "mood": "Linen, one record, the sleeve",
+   "theme": "linen-shop",
+   "pairing": "maison",
+   "family": "editorial",
+   "hero": "luxe-product-detail",
+   "effect": "object-3d-turntable"
+  },
+  {
+   "id": "bedroom",
+   "name": "Bedroom",
+   "mood": "A lamp, a small player, night writing",
+   "theme": "sakura-night",
+   "pairing": "indie-maker",
+   "family": "soft",
+   "hero": "widget-now-playing",
+   "effect": "text-marker-highlight-draw"
+  },
+  {
+   "id": "podcast-walk",
+   "name": "Podcast walk",
+   "mood": "A talk in the hand, ice, a long episode",
+   "theme": "ice-station",
+   "pairing": "academic",
+   "family": "quiet",
+   "hero": "handheld-talk-player",
+   "effect": "ios-large-title-collapse"
+  }
+ ]
+}

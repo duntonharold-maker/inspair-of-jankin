@@ -1,0 +1,127 @@
+{
+ "id": "jobs",
+ "surface": "web",
+ "title": "A job board",
+ "kicker": "Work",
+ "blurb": "Search, filters, one job beside the list.",
+ "when": "A job board, a careers page with many roles, or a hiring marketplace.",
+ "theme": "fog-city",
+ "pairing": "swiss-precision",
+ "shelf": "website-in-parts",
+ "categories": [
+  "utility",
+  "inputs",
+  "data"
+ ],
+ "pieces": [
+  "job-board-search",
+  "careers-role-list",
+  "search-results-filters",
+  "file-upload-manager",
+  "phone-search-results",
+  "hero-split-ui-stack",
+  "team-hover-portrait-grid",
+  "week-schedule",
+  "hero-swiss-grid-wordmark",
+  "hero-bauhaus-composition",
+  "law-firm-home"
+ ],
+ "directions": [
+  {
+   "id": "swiss-board",
+   "name": "Swiss board",
+   "mood": "A board you scan, white and one green, search first",
+   "theme": "fog-city",
+   "pairing": "swiss-precision",
+   "family": "quiet",
+   "hero": "job-board-search",
+   "effect": null,
+   "work": "careers-role-list",
+   "footer": "footer-enterprise-sitemap"
+  },
+  {
+   "id": "night-roles",
+   "name": "Night roles",
+   "mood": "Engineering roles, a dark desk, the stack beside the list",
+   "theme": "night-desk",
+   "pairing": "developer-docs",
+   "family": "sharp",
+   "hero": "hero-split-ui-stack",
+   "effect": "text-scramble-reveal",
+   "work": "week-schedule",
+   "footer": "footer-giant-wordmark-reveal"
+  },
+  {
+   "id": "press-hiring",
+   "name": "Press hiring",
+   "mood": "A newspaper of open roles, one red, read down the page",
+   "theme": "press-room",
+   "pairing": "newsroom",
+   "family": "editorial",
+   "hero": "careers-role-list",
+   "effect": "text-mask-line-reveal",
+   "work": "team-hover-portrait-grid",
+   "footer": "footer-centered-colophon"
+  },
+  {
+   "id": "studio-roles",
+   "name": "Studio roles",
+   "mood": "A small studio, the people on the wall, warm clay",
+   "theme": "kiln",
+   "pairing": "indie-maker",
+   "family": "soft",
+   "hero": "team-hover-portrait-grid",
+   "effect": "scroll-word-highlight",
+   "work": "people-role-list",
+   "footer": "footer-newsletter-split"
+  },
+  {
+   "id": "yard-shifts",
+   "name": "Yard shifts",
+   "mood": "Shifts on a board, safety orange, what is on this week",
+   "theme": "cinder",
+   "pairing": "industrial-label",
+   "family": "industrial",
+   "hero": "week-schedule",
+   "effect": "split-flap-board",
+   "work": "faq-category-accordion",
+   "footer": "footer-sitemap-columns"
+  },
+  {
+   "id": "civic-posts",
+   "name": "Civic posts",
+   "mood": "A city hiring page, stone and a brass line, quiet",
+   "theme": "marble-hall",
+   "pairing": "academic",
+   "family": "quiet",
+   "hero": "hero-swiss-grid-wordmark",
+   "effect": null,
+   "work": "contact-project-brief-steps",
+   "footer": "footer-engraved-caravan-strip"
+  },
+  {
+   "id": "poster-call",
+   "name": "Poster call",
+   "mood": "A campaign hire, a loud poster, one role",
+   "theme": "festival",
+   "pairing": "poster-condensed",
+   "family": "sharp",
+   "hero": "hero-bauhaus-composition",
+   "effect": "kinetic-type-marquee",
+   "work": "search-results-filters",
+   "footer": "footer-enterprise-sitemap"
+  },
+  {
+   "id": "quiet-practice",
+   "name": "Quiet practice",
+   "mood": "A firm hiring, the practice first, then the seat",
+   "theme": "courtroom",
+   "pairing": "classic-garamond",
+   "family": "editorial",
+   "hero": "law-firm-home",
+   "effect": "scroll-reading-progress",
+   "work": "job-board-search",
+   "footer": "footer-giant-wordmark-reveal"
+  }
+ ]
+}

@@ -1,0 +1,130 @@
+{
+ "id": "restaurant",
+ "surface": "web",
+ "title": "A restaurant",
+ "kicker": "Eat",
+ "blurb": "Hours today, the menu with prices, a table.",
+ "when": "A restaurant, a cafe, or a bar people visit. Not a food shop that ships; that is food.",
+ "theme": "velvet-club",
+ "pairing": "riso-zine",
+ "shelf": "website-in-parts",
+ "categories": [
+  "landing",
+  "contact",
+  "pickers"
+ ],
+ "pieces": [
+  "restaurant-menu-page",
+  "contact-booking-hours",
+  "navbar-split-centered-logo",
+  "mobile-web-bottom-nav",
+  "hero-video-loop",
+  "testimonials-masonry-wall",
+  "tablet-pos-register",
+  "hero-silk-ribbon-ticker",
+  "editorial-landing-hero",
+  "hero-engraved-moonrise-plate",
+  "hero-flashlight-reveal",
+  "handwritten-homepage",
+  "hero-chaptered-scenes",
+  "hero-asymmetric-type-lockup"
+ ],
+ "directions": [
+  {
+   "id": "bistro-riso",
+   "name": "Bistro riso",
+   "mood": "A printed menu, oxblood, a corner bistro",
+   "theme": "velvet-club",
+   "pairing": "riso-zine",
+   "family": "editorial",
+   "hero": "restaurant-menu-page",
+   "effect": "text-marker-highlight-draw",
+   "work": "week-schedule",
+   "footer": "footer-giant-wordmark-reveal"
+  },
+  {
+   "id": "market-kitchen",
+   "name": "Market kitchen",
+   "mood": "A stall window, turmeric and tomato, what is left today",
+   "theme": "market-stall",
+   "pairing": "poster-condensed",
+   "family": "industrial",
+   "hero": "hero-silk-ribbon-ticker",
+   "effect": "kinetic-type-marquee",
+   "work": "contact-booking-hours",
+   "footer": "footer-centered-colophon"
+  },
+  {
+   "id": "garden-supper",
+   "name": "Garden supper",
+   "mood": "A table outside, olive and cream, the garden is the room",
+   "theme": "loam",
+   "pairing": "garden-journal",
+   "family": "soft",
+   "hero": "editorial-landing-hero",
+   "effect": "hero-video-loop",
+   "work": "gallery-contact-sheet",
+   "footer": "footer-newsletter-split"
+  },
+  {
+   "id": "wine-list",
+   "name": "Wine list",
+   "mood": "A bar in the afternoon, burgundy plaster, bottles by the glass",
+   "theme": "matinee",
+   "pairing": "deco-hotel",
+   "family": "editorial",
+   "hero": "hero-engraved-moonrise-plate",
+   "effect": "page-transition-curtain",
+   "work": "card-cafe-menu-board",
+   "footer": "footer-sitemap-columns"
+  },
+  {
+   "id": "night-bar",
+   "name": "Night bar",
+   "mood": "After dark, a neon sign, the board of what is pouring",
+   "theme": "neon-alley",
+   "pairing": "neon-marquee",
+   "family": "glass",
+   "hero": "hero-flashlight-reveal",
+   "effect": "split-flap-board",
+   "work": "calendar-week-planner",
+   "footer": "footer-engraved-caravan-strip"
+  },
+  {
+   "id": "corner-cafe",
+   "name": "Corner cafe",
+   "mood": "A short menu in a hand, one room, come by on Thursday",
+   "theme": "inkwell",
+   "pairing": "letter-hand",
+   "family": "soft",
+   "hero": "handwritten-homepage",
+   "effect": "text-annotated-underlines",
+   "work": "masonry-gallery-captions",
+   "footer": "footer-enterprise-sitemap"
+  },
+  {
+   "id": "tasting-menu",
+   "name": "Tasting menu",
+   "mood": "A dark room, courses as scenes, the film of the meal",
+   "theme": "atelier-noir",
+   "pairing": "cinema",
+   "family": "editorial",
+   "hero": "hero-chaptered-scenes",
+   "effect": "scroll-velocity-type",
+   "work": "bento-feature-grid",
+   "footer": "footer-giant-wordmark-reveal"
+  },
+  {
+   "id": "tea-house",
+   "name": "Tea house",
+   "mood": "A quiet table, blush paper, a short list and a long pour",
+   "theme": "sakura-desk",
+   "pairing": "literary",
+   "family": "editorial",
+   "hero": "hero-asymmetric-type-lockup",
+   "effect": "text-mask-line-reveal",
+   "work": "restaurant-menu-page",
+   "footer": "footer-centered-colophon"
+  }
+ ]
+}

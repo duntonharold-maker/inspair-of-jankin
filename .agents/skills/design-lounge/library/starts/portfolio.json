@@ -1,0 +1,143 @@
+{
+ "id": "portfolio",
+ "surface": "web",
+ "title": "A portfolio",
+ "kicker": "Personal",
+ "blurb": "Index, case study, a horizontal rail, a masthead. Steal a structure, keep your personality.",
+ "when": "A visual designer, photographer, architect, or studio whose work is images. Someone who ships software takes portfolio-builder instead.",
+ "theme": "atelier-noir",
+ "pairing": "gallery-wall",
+ "shelf": "portfolio-sites",
+ "categories": [
+  "portfolio",
+  "profile",
+  "gallery",
+  "hero"
+ ],
+ "pieces": [
+  "portfolio-architect-index",
+  "portfolio-index-hover-preview",
+  "portfolio-photographer-horizontal",
+  "portfolio-case-study-long",
+  "portfolio-motion-showreel",
+  "profile-creator-masthead",
+  "navbar-vertical-rail",
+  "hamburger-circle-reveal",
+  "architecture-studio-index",
+  "brutalist-studio-home",
+  "gallery-contact-sheet",
+  "masonry-gallery-captions",
+  "gallery-wall-frames",
+  "card-grid-brutal"
+ ],
+ "directions": [
+  {
+   "id": "noir-index",
+   "name": "Noir index",
+   "mood": "Luxury, dark, art direction",
+   "theme": "atelier-noir",
+   "pairing": "gallery-wall",
+   "family": "editorial",
+   "hero": "portfolio-index-hover-preview",
+   "effect": "hover-image-trail",
+   "work": "portfolio-case-study-long",
+   "footer": "footer-centered-colophon"
+  },
+  {
+   "id": "stone-architect",
+   "name": "Stone architect",
+   "mood": "Architecture, white stone, a strict grid",
+   "theme": "marble-hall",
+   "pairing": "swiss-precision",
+   "family": "sharp",
+   "hero": "portfolio-architect-index",
+   "effect": "scroll-split",
+   "work": "stacking-cards-scroll",
+   "footer": "footer-newsletter-split"
+  },
+  {
+   "id": "brutal-studio",
+   "name": "Brutal studio",
+   "mood": "Loud, black on white, a studio with opinions",
+   "theme": "paper-ink",
+   "pairing": "brutal-grotesk",
+   "family": "sharp",
+   "hero": "brutalist-studio-home",
+   "effect": "text-mask-scroll-reveal",
+   "work": "case-file-horizontal-scroll",
+   "footer": "footer-sitemap-columns"
+  },
+  {
+   "id": "linen-series",
+   "name": "Linen series",
+   "mood": "Photography, soft light, a long series",
+   "theme": "linen-shop",
+   "pairing": "maison",
+   "family": "editorial",
+   "hero": "portfolio-photographer-horizontal",
+   "effect": "text-mask-line-reveal",
+   "work": "gallery-wall-frames",
+   "footer": "footer-engraved-caravan-strip"
+  },
+  {
+   "id": "reel-night",
+   "name": "Reel night",
+   "mood": "Motion and film, a dark room, the reel plays first",
+   "theme": "observatory",
+   "pairing": "cinema",
+   "family": "editorial",
+   "hero": "portfolio-motion-showreel",
+   "effect": "page-transition-curtain",
+   "work": "card-article-mix",
+   "footer": "footer-enterprise-sitemap"
+  },
+  {
+   "id": "darkroom-sheet",
+   "name": "Darkroom sheet",
+   "mood": "A photographer who shoots many frames, a contact sheet",
+   "theme": "press-room",
+   "pairing": "newsroom",
+   "family": "editorial",
+   "hero": "gallery-contact-sheet",
+   "effect": "grow-grid",
+   "work": "masonry-gallery-captions",
+   "footer": "footer-giant-wordmark-reveal"
+  },
+  {
+   "id": "riso-wall",
+   "name": "Riso wall",
+   "mood": "Illustrator, two inks, printed and loud",
+   "theme": "festival",
+   "pairing": "riso-zine",
+   "family": "sharp",
+   "hero": "masonry-gallery-captions",
+   "effect": "kinetic-type-marquee",
+   "work": "gallery-contact-sheet",
+   "footer": "footer-centered-colophon"
+  },
+  {
+   "id": "maker-wall",
+   "name": "Maker wall",
+   "mood": "Objects and craft, a workshop wall, things you can turn",
+   "theme": "oxide",
+   "pairing": "industrial-label",
+   "family": "industrial",
+   "hero": "gallery-wall-frames",
+   "effect": "object-3d-turntable",
+   "work": "gallery-photo-album",
+   "footer": "footer-newsletter-split"
+  },
+  {
+   "id": "sticker-wall",
+   "name": "Sticker wall",
+   "mood": "A designer with opinions, cream and ink, the work as bordered cards you push into their shadows",
+   "theme": "sign-shop",
+   "pairing": "brutal-grotesk",
+   "family": "bold",
+   "hero": "card-grid-brutal",
+   "effect": "scroll-velocity-type",
+   "work": "portfolio-case-study-long",
+   "footer": "footer-sitemap-columns"
+  }
+ ]
+}

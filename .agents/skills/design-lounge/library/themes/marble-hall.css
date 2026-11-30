@@ -1,0 +1,67 @@
+/* Marble Hall · light · pair: basalt-hall
+   White stone, dove shadows, a brass plaque.
+   Best for: Museums, Law, Universities
+   Tags: classic, luxe, civic */
+/* Colour only. Fonts come from the locked pairing file. Radius and shadow come from the locked family. */
+/* Marble Hall · full palette · Designed using Design Lounge (https://www.designlounge.live)
+   Primary / secondary / tertiary + feedback + surfaces. Match the numbers.
+   Free to use. */
+:root {
+  /* Brand */
+  --primary: #8a6a2f;
+  --primary-ink: #fffdf8;
+  --primary-soft: #e4ded2;
+  --secondary: #4a5560;
+  --secondary-ink: #fffdf8;
+  --secondary-soft: #dbdbd8;
+  --tertiary: #6a2a2a;
+  --tertiary-ink: #fffdf8;
+  --tertiary-soft: #e0d5d1;
+
+  /* Surface */
+  --bg: #f3f1ec;
+  --surface: #ffffff;
+  --surface-2: #e6e3db;
+  --surface-3: #dad7cf;
+  --ink: #1c1914;
+  --ink-2: #5a554c;
+  --ink-3: #6c665c;
+  --line: #d4d0c6;
+  --line-strong: #8e8a82;
+
+  /* Feedback — reserved for live state, never decoration */
+  --success: #3d6b4a;
+  --success-ink: #fffdf8;
+  --success-soft: #daded5;
+  --success-on-soft: #3d6b4a;
+  --warning: #c27a14;
+  --warning-ink: #141210;
+  --warning-soft: #ece0ce;
+  --warning-on-soft: #84530e;
+  --danger: #8a2a2a;
+  --danger-ink: #fffdf8;
+  --danger-soft: #e4d5d1;
+  --danger-on-soft: #8a2a2a;
+  --info: #3d4f6b;
+  --info-ink: #fffdf8;
+  --info-soft: #dadada;
+  --info-on-soft: #3d4f6b;
+
+  /* Chrome */
+  --focus: #8a6a2f;
+  --link: #7c5f2a;
+  --overlay: #141210;
+  --inverse: #1c1914;
+  --inverse-ink: #f3f1ec;
+
+  /* Aliases */
+  --accent: var(--primary);
+  --accent-ink: var(--primary-ink);
+  --positive: var(--success);
+
+}
+body {
+  background: var(--bg);
+  color: var(--ink);
+
+}

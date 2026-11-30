@@ -1,0 +1,152 @@
+{
+ "id": "museum",
+ "surface": "web",
+ "title": "A museum",
+ "kicker": "Rooms",
+ "blurb": "The works, a caption, a long note.",
+ "when": "A gallery, a collection, or a room people walk.",
+ "theme": "marble-hall",
+ "pairing": "the-lounge",
+ "shelf": "portfolio-sites",
+ "categories": [
+  "gallery",
+  "reading",
+  "hero"
+ ],
+ "pieces": [
+  "masonry-gallery-captions",
+  "gallery-contact-sheet",
+  "pan-canvas",
+  "editorial-landing-hero",
+  "paper-article-reader",
+  "hero-asymmetric-type-lockup",
+  "hero-bauhaus-composition",
+  "gallery-museum-placard",
+  "gallery-film-strip",
+  "hero-engraved-moonrise-plate",
+  "hero-layered-letter-swap",
+  "scroll-space-voyage"
+ ],
+ "directions": [
+  {
+   "id": "marble-hall",
+   "name": "Marble hall",
+   "mood": "White stone, a brass plaque, the hall",
+   "theme": "marble-hall",
+   "pairing": "the-lounge",
+   "family": "editorial",
+   "hero": "editorial-landing-hero",
+   "effect": "pan-canvas",
+   "work": "gallery-museum-placard",
+   "footer": "footer-sitemap-columns"
+  },
+  {
+   "id": "archive-room",
+   "name": "Archive room",
+   "mood": "Heritage, a collection, the long note",
+   "theme": "archive",
+   "pairing": "monumental",
+   "family": "editorial",
+   "hero": "hero-asymmetric-type-lockup",
+   "effect": "text-mask-line-reveal",
+   "work": "gallery-film-strip",
+   "footer": "footer-engraved-caravan-strip"
+  },
+  {
+   "id": "night-gallery",
+   "name": "Night gallery",
+   "mood": "Modern art, navy, Bauhaus shapes",
+   "theme": "observatory",
+   "pairing": "bauhaus-school",
+   "family": "sharp",
+   "hero": "hero-bauhaus-composition",
+   "effect": "scroll-zoom-portal",
+   "work": "gallery-contact-sheet",
+   "footer": "footer-enterprise-sitemap"
+  },
+  {
+   "id": "placard-wall",
+   "name": "Placard wall",
+   "mood": "After closing, dark stone, a work and its plaque",
+   "theme": "basalt-hall",
+   "pairing": "monumental",
+   "family": "editorial",
+   "hero": "gallery-museum-placard",
+   "effect": "scroll-word-highlight",
+   "work": "paper-article-reader",
+   "footer": "footer-giant-wordmark-reveal"
+  },
+  {
+   "id": "contact-study",
+   "name": "Contact study",
+   "mood": "Many frames, newsprint, a sheet you scan",
+   "theme": "press-room",
+   "pairing": "newsroom",
+   "family": "editorial",
+   "hero": "gallery-contact-sheet",
+   "effect": "grow-grid",
+   "work": "masonry-gallery-captions",
+   "footer": "footer-centered-colophon"
+  },
+  {
+   "id": "film-room",
+   "name": "Film room",
+   "mood": "A dark gallery, a strip of film, one loop",
+   "theme": "night-desk",
+   "pairing": "cinema",
+   "family": "editorial",
+   "hero": "gallery-film-strip",
+   "effect": "hero-video-loop",
+   "work": "gallery-photo-album",
+   "footer": "footer-newsletter-split"
+  },
+  {
+   "id": "reading-room",
+   "name": "Reading room",
+   "mood": "A library room, manila, a long note beside the object",
+   "theme": "reading-room",
+   "pairing": "classic-garamond",
+   "family": "editorial",
+   "hero": "paper-article-reader",
+   "effect": "scroll-reading-progress",
+   "work": "card-article-mix",
+   "footer": "footer-sitemap-columns"
+  },
+  {
+   "id": "courtyard",
+   "name": "Courtyard",
+   "mood": "A garden court, olive and cream, you move through it",
+   "theme": "loam",
+   "pairing": "garden-journal",
+   "family": "soft",
+   "hero": "hero-engraved-moonrise-plate",
+   "effect": "parallax-layered-hero",
+   "work": "gallery-wall-frames",
+   "footer": "footer-engraved-caravan-strip"
+  },
+  {
+   "id": "kids-hall",
+   "name": "Kids hall",
+   "mood": "A bright room, shapes, a thing to touch",
+   "theme": "playroom",
+   "pairing": "playground",
+   "family": "soft",
+   "hero": "hero-layered-letter-swap",
+   "effect": "spring-deck",
+   "work": "pan-canvas",
+   "footer": "footer-enterprise-sitemap"
+  },
+  {
+   "id": "star-dome",
+   "name": "Star dome",
+   "mood": "A science night or a launch, the scroll flies you out from the ground",
+   "theme": "deep-field",
+   "pairing": "night-show",
+   "family": "lit",
+   "hero": "scroll-space-voyage",
+   "effect": "scroll-space-voyage",
+   "work": "gallery-museum-placard",
+   "footer": "footer-giant-wordmark-reveal"
+  }
+ ]
+}

@@ -1,0 +1,130 @@
+{
+ "id": "docs",
+ "surface": "web",
+ "title": "Documentation",
+ "kicker": "Docs",
+ "blurb": "Three columns, a snippet, a way to search the tree.",
+ "when": "A guide, an API, or a changelog people keep open.",
+ "theme": "fog-city",
+ "pairing": "developer-docs",
+ "shelf": "typography-first",
+ "categories": [
+  "reading",
+  "navigation",
+  "utility"
+ ],
+ "pieces": [
+  "docs-three-column",
+  "code-snippet-tabs",
+  "command-palette",
+  "search-results-filters",
+  "tree-nav",
+  "sidebar-docs-toc",
+  "navbar-hide-on-scroll",
+  "faq-category-accordion",
+  "terminal-ui-style",
+  "paper-article-reader",
+  "docs-hatched-gutter-shell",
+  "docs-install-steps",
+  "blog-issue-index",
+  "book-page-flip"
+ ],
+ "directions": [
+  {
+   "id": "cobalt-docs",
+   "name": "Cobalt docs",
+   "mood": "A clear reader, three columns, civic gray",
+   "theme": "fog-city",
+   "pairing": "developer-docs",
+   "family": "quiet",
+   "hero": "docs-three-column",
+   "effect": null,
+   "work": "docs-install-steps",
+   "footer": "footer-giant-wordmark-reveal"
+  },
+  {
+   "id": "phosphor-docs",
+   "name": "Phosphor docs",
+   "mood": "A terminal, phosphor on soot, a CLI",
+   "theme": "signal-green",
+   "pairing": "terminal-native",
+   "family": "sharp",
+   "hero": "terminal-ui-style",
+   "effect": null,
+   "work": "paper-article-reader",
+   "footer": "footer-centered-colophon"
+  },
+  {
+   "id": "paper-docs",
+   "name": "Paper docs",
+   "mood": "A long page, warm paper, research you read",
+   "theme": "paper-ink",
+   "pairing": "academic",
+   "family": "editorial",
+   "hero": "paper-article-reader",
+   "effect": "scroll-reading-progress",
+   "work": "code-snippet-tabs",
+   "footer": "footer-newsletter-split"
+  },
+  {
+   "id": "hatched-api",
+   "name": "Hatched API",
+   "mood": "A dark reference, hatched gutters, an API you keep open",
+   "theme": "night-desk",
+   "pairing": "signal-mono",
+   "family": "sharp",
+   "hero": "docs-hatched-gutter-shell",
+   "effect": null,
+   "work": "blog-issue-index",
+   "footer": "footer-sitemap-columns"
+  },
+  {
+   "id": "install-first",
+   "name": "Install first",
+   "mood": "The first screen is the install, lime on charcoal",
+   "theme": "circuit",
+   "pairing": "wide-tech",
+   "family": "sharp",
+   "hero": "docs-install-steps",
+   "effect": "text-scramble-reveal",
+   "work": "book-page-flip",
+   "footer": "footer-engraved-caravan-strip"
+  },
+  {
+   "id": "civic-manual",
+   "name": "Civic manual",
+   "mood": "A public guide, pale and severe, the contents on the left",
+   "theme": "ice-station",
+   "pairing": "red-hat",
+   "family": "quiet",
+   "hero": "sidebar-docs-toc",
+   "effect": null,
+   "work": "search-results-filters",
+   "footer": "footer-enterprise-sitemap"
+  },
+  {
+   "id": "changelog",
+   "name": "Changelog",
+   "mood": "Shipped notes, newsprint, an issue at a time",
+   "theme": "press-room",
+   "pairing": "newsroom",
+   "family": "editorial",
+   "hero": "blog-issue-index",
+   "effect": null,
+   "work": "sidebar-docs-toc",
+   "footer": "footer-giant-wordmark-reveal"
+  },
+  {
+   "id": "research-note",
+   "name": "Research note",
+   "mood": "A paper you turn, manila, the source in the margin",
+   "theme": "archive",
+   "pairing": "classic-garamond",
+   "family": "editorial",
+   "hero": "book-page-flip",
+   "effect": "text-marker-highlight-draw",
+   "work": "command-palette",
+   "footer": "footer-centered-colophon"
+  }
+ ]
+}

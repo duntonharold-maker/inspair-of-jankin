@@ -1,0 +1,67 @@
+/* Fog City · light · pair: fog-night
+   Cool gray, white, one cobalt. Civic and calm.
+   Best for: SaaS, Gov, Docs
+   Tags: minimal, cool, product */
+/* Colour only. Fonts come from the locked pairing file. Radius and shadow come from the locked family. */
+/* Fog City · full palette · Designed using Design Lounge (https://www.designlounge.live)
+   Primary / secondary / tertiary + feedback + surfaces. Match the numbers.
+   Free to use. */
+:root {
+  /* Brand */
+  --primary: #0e66eb;
+  --primary-ink: #fffdf8;
+  --primary-soft: #cfdff5;
+  --secondary: #3d4a5c;
+  --secondary-ink: #fffdf8;
+  --secondary-soft: #d5dade;
+  --tertiary: #22937a;
+  --tertiary-ink: #141210;
+  --tertiary-soft: #cfe3e0;
+
+  /* Surface */
+  --bg: #eef1f3;
+  --surface: #ffffff;
+  --surface-2: #dfe4e8;
+  --surface-3: #d3d8dc;
+  --ink: #0f1418;
+  --ink-2: #4a5560;
+  --ink-3: #5c666f;
+  --line: #cdd3d8;
+  --line-strong: #858a8f;
+
+  /* Feedback — reserved for live state, never decoration */
+  --success: #319367;
+  --success-ink: #141210;
+  --success-soft: #d1e3de;
+  --success-on-soft: #216446;
+  --warning: #c27a14;
+  --warning-ink: #141210;
+  --warning-soft: #e8e0d4;
+  --warning-on-soft: #84530e;
+  --danger: #c4121a;
+  --danger-ink: #fffdf8;
+  --danger-soft: #e8d2d5;
+  --danger-on-soft: #ac1017;
+  --info: #0e66eb;
+  --info-ink: #fffdf8;
+  --info-soft: #cfdff5;
+  --info-on-soft: #0c5acf;
+
+  /* Chrome */
+  --focus: #0e66eb;
+  --link: #0d5cd4;
+  --overlay: #141210;
+  --inverse: #0f1418;
+  --inverse-ink: #eef1f3;
+
+  /* Aliases */
+  --accent: var(--primary);
+  --accent-ink: var(--primary-ink);
+  --positive: var(--success);
+
+}
+body {
+  background: var(--bg);
+  color: var(--ink);
+
+}

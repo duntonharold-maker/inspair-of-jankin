@@ -1,0 +1,79 @@
+{
+ "id": "fashion",
+ "surface": "web",
+ "title": "Fashion",
+ "kicker": "Look",
+ "blurb": "A lookbook and one garment. The name is the largest type.",
+ "when": "Clothes, fragrance, or a luxury good. Linen and a Didone, not a product sans.",
+ "theme": "linen-shop",
+ "pairing": "maison",
+ "shelf": "landing-pages",
+ "categories": [
+  "landing",
+  "ecommerce",
+  "gallery"
+ ],
+ "pieces": [
+  "landing-fashion-atelier",
+  "luxe-product-detail",
+  "shop-product",
+  "gallery-contact-sheet",
+  "masonry-gallery-captions",
+  "navbar-split-centered-logo",
+  "card-product-quick-add",
+  "hamburger-drawer-accordion",
+  "hero-flashlight-reveal",
+  "hero-editorial-name-rotator",
+  "editorial-landing-hero"
+ ],
+ "directions": [
+  {
+   "id": "washed-linen",
+   "name": "Washed linen",
+   "mood": "Soft, natural, slow fashion",
+   "theme": "linen-shop",
+   "pairing": "maison",
+   "family": "editorial",
+   "hero": "landing-fashion-atelier",
+   "effect": "text-mask-line-reveal",
+   "work": "luxe-product-detail",
+   "footer": "footer-centered-colophon"
+  },
+  {
+   "id": "noir-house",
+   "name": "Noir house",
+   "mood": "Luxury, black, a fragrance or a house",
+   "theme": "atelier-noir",
+   "pairing": "maison",
+   "family": "editorial",
+   "hero": "hero-flashlight-reveal",
+   "effect": "page-transition-tile-wipe",
+   "work": "gallery-contact-sheet",
+   "footer": "footer-newsletter-split"
+  },
+  {
+   "id": "chrome-drop",
+   "name": "Chrome drop",
+   "mood": "Streetwear, a drop, Y2K",
+   "theme": "y2k-chrome",
+   "pairing": "y2k-chrome",
+   "family": "glass",
+   "hero": "hero-editorial-name-rotator",
+   "effect": "scroll-scrub-product-sequence",
+   "work": "masonry-gallery-captions",
+   "footer": "footer-sitemap-columns"
+  },
+  {
+   "id": "blush-letter",
+   "name": "Blush letter",
+   "mood": "Romantic, bright, bridal or beauty",
+   "theme": "sakura-desk",
+   "pairing": "lettera",
+   "family": "soft",
+   "hero": "editorial-landing-hero",
+   "effect": "overlap-slider",
+   "work": "card-product-quick-add",
+   "footer": "footer-engraved-caravan-strip"
+  }
+ ]
+}

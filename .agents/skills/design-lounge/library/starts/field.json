@@ -1,0 +1,96 @@
+{
+ "id": "field",
+ "surface": "app",
+ "title": "A field app",
+ "kicker": "Ops",
+ "blurb": "Today’s run, an empty list, a failed load.",
+ "when": "Staff on a phone, outside. A yard, a route, a job.",
+ "theme": "cinder",
+ "pairing": "swiss-precision",
+ "shelf": "native-feel",
+ "categories": [
+  "utility",
+  "navigation",
+  "feedback",
+  "error"
+ ],
+ "pieces": [
+  "mobile-run-detail",
+  "phone-tab-plain",
+  "mobile-list-empty",
+  "mobile-load-failed",
+  "ios-pull-to-refresh",
+  "phone-form-fields",
+  "phone-permission-prompt",
+  "pwa-outbox-sync",
+  "phone-map-listings",
+  "phone-qr-scanner",
+  "phone-calendar-agenda",
+  "game-hud",
+  "week-schedule",
+  "tablet-kiosk-checkin",
+  "app-turn-by-turn-nav"
+ ],
+ "directions": [
+  {
+   "id": "yard",
+   "name": "Yard",
+   "mood": "Safety orange, today's run, the next stop already open",
+   "theme": "cinder",
+   "pairing": "swiss-precision",
+   "family": "industrial",
+   "hero": "mobile-run-detail",
+   "effect": null
+  },
+  {
+   "id": "shed",
+   "name": "Shed",
+   "mood": "Rust and olive, a code on a box, outdoor work",
+   "theme": "oxide",
+   "pairing": "industrial-label",
+   "family": "industrial",
+   "hero": "phone-qr-scanner",
+   "effect": null
+  },
+  {
+   "id": "cockpit",
+   "name": "Cockpit",
+   "mood": "Night shift, teal glass, a live status",
+   "theme": "hud-teal",
+   "pairing": "hud",
+   "family": "sharp",
+   "hero": "game-hud",
+   "effect": null
+  },
+  {
+   "id": "night-bay",
+   "name": "Night bay",
+   "mood": "Floodlights, the week's bays, what loads when",
+   "theme": "night-shift",
+   "pairing": "poster-condensed",
+   "family": "industrial",
+   "hero": "week-schedule",
+   "effect": "split-flap-board"
+  },
+  {
+   "id": "route-map",
+   "name": "Route map",
+   "mood": "A city route, cool gray, the pins",
+   "theme": "fog-city",
+   "pairing": "swiss-precision",
+   "family": "quiet",
+   "hero": "phone-map-listings",
+   "effect": "ios-pull-to-refresh"
+  },
+  {
+   "id": "gate",
+   "name": "Gate",
+   "mood": "A check-in desk, stamped paper, names and times",
+   "theme": "archive",
+   "pairing": "slab-ledger",
+   "family": "editorial",
+   "hero": "tablet-kiosk-checkin",
+   "effect": null
+  }
+ ]
+}

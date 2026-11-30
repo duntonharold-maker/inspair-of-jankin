@@ -1,0 +1,132 @@
+{
+ "id": "landing",
+ "surface": "web",
+ "title": "A landing page",
+ "kicker": "Launch",
+ "blurb": "One argument, one sitting. Fashion, wellness, fintech, a tool, an agency — each a complete first page.",
+ "when": "A launch, a waitlist, or one product page, including a tilt, a sticky scroll, or a hover on the product.",
+ "theme": "atelier-noir",
+ "pairing": "maison",
+ "shelf": "landing-pages",
+ "categories": [
+  "landing",
+  "hero",
+  "cta"
+ ],
+ "pieces": [
+  "landing-fashion-atelier",
+  "landing-wellness-retreat",
+  "landing-fintech-light",
+  "landing-devtool-dark",
+  "landing-agency-case-wall",
+  "editorial-landing-hero",
+  "hero-split-ui-stack",
+  "cta-giant-email-band",
+  "stats-count-up-band",
+  "luxe-product-detail",
+  "hero-swiss-grid-wordmark",
+  "hero-bauhaus-composition",
+  "playable-product-hero",
+  "object-3d-turntable",
+  "scroll-space-voyage",
+  "hero-brutal-stack"
+ ],
+ "directions": [
+  {
+   "id": "noir-launch",
+   "name": "Noir launch",
+   "mood": "Luxury, dark, one product",
+   "theme": "atelier-noir",
+   "pairing": "maison",
+   "family": "editorial",
+   "hero": "luxe-product-detail",
+   "effect": "scroll-scrub-product-sequence",
+   "work": "features-sticky-scroll-steps",
+   "footer": "footer-newsletter-split"
+  },
+  {
+   "id": "clay-launch",
+   "name": "Clay launch",
+   "mood": "Warm, crafted, a maker",
+   "theme": "kiln",
+   "pairing": "studio-display",
+   "family": "soft",
+   "hero": "editorial-landing-hero",
+   "effect": "stacking-cards-scroll",
+   "work": "bento-feature-grid",
+   "footer": "footer-sitemap-columns"
+  },
+  {
+   "id": "grid-launch",
+   "name": "Grid launch",
+   "mood": "Precise, cool, a hardware launch",
+   "theme": "ice-station",
+   "pairing": "swiss-precision",
+   "family": "sharp",
+   "hero": "hero-swiss-grid-wordmark",
+   "effect": "scroll-velocity-type",
+   "work": "stacking-cards-scroll",
+   "footer": "footer-engraved-caravan-strip"
+  },
+  {
+   "id": "toy-launch",
+   "name": "Toy launch",
+   "mood": "Playful, butter and coral",
+   "theme": "playroom",
+   "pairing": "candy-clay",
+   "family": "soft",
+   "hero": "hero-bauhaus-composition",
+   "effect": "scroll-zoom-portal",
+   "work": "features-alternating-rows",
+   "footer": "footer-enterprise-sitemap"
+  },
+  {
+   "id": "playable",
+   "name": "Playable",
+   "mood": "A product you can touch on the page, bone and signal orange, it makes a sound",
+   "theme": "bone-signal",
+   "pairing": "machined",
+   "family": "lit",
+   "hero": "playable-product-hero",
+   "effect": "playable-product-hero",
+   "work": "stats-count-up-band",
+   "footer": "footer-giant-wordmark-reveal"
+  },
+  {
+   "id": "bench-at-night",
+   "name": "Bench at night",
+   "mood": "The same object in the dark, graphite and one lit orange, specs read like an engraving",
+   "theme": "graphite-signal",
+   "pairing": "machined",
+   "family": "sharp",
+   "hero": "object-3d-turntable",
+   "effect": "scroll-scrub-product-sequence",
+   "work": "features-sticky-scroll-steps",
+   "footer": "footer-centered-colophon"
+  },
+  {
+   "id": "deep-launch",
+   "name": "Deep launch",
+   "mood": "A launch as a voyage, starlight on black, you scroll from the ground to the product",
+   "theme": "deep-field",
+   "pairing": "night-show",
+   "family": "lit",
+   "hero": "scroll-space-voyage",
+   "effect": "scroll-space-voyage",
+   "work": "bento-feature-grid",
+   "footer": "footer-newsletter-split"
+  },
+  {
+   "id": "sticker-launch",
+   "name": "Sticker launch",
+   "mood": "Neo-brutalist, cream and vinyl yellow, ink borders and hard shadows, a launch that shouts",
+   "theme": "sign-shop",
+   "pairing": "brutal-grotesk",
+   "family": "bold",
+   "hero": "hero-brutal-stack",
+   "effect": "kinetic-type-marquee",
+   "work": "stacking-cards-scroll",
+   "footer": "footer-sitemap-columns"
+  }
+ ]
+}

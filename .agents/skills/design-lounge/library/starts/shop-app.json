@@ -1,0 +1,100 @@
+{
+ "id": "shop-app",
+ "surface": "app",
+ "title": "A shop app",
+ "kicker": "Commerce",
+ "blurb": "The list, the piece, then one page to pay.",
+ "when": "Buying on a phone. The bag is the next screen, not a carnival.",
+ "theme": "kiln",
+ "pairing": "atelier",
+ "shelf": "first-impressions",
+ "categories": [
+  "ecommerce",
+  "inputs"
+ ],
+ "pieces": [
+  "mobile-filter-chips-list",
+  "shop-product",
+  "qty-stepper",
+  "mobile-one-page-checkout",
+  "order-confirmed",
+  "phone-product-detail",
+  "phone-sign-in",
+  "phone-order-tracking",
+  "phone-wallet-cards",
+  "phone-search-results",
+  "phone-rating-prompt",
+  "m3-modal-bottom-sheet",
+  "phone-cart",
+  "phone-checkout",
+  "phone-orders",
+  "shop-collection",
+  "luxe-product-detail",
+  "premium-watch-vault",
+  "app-food-menu-basket",
+  "app-stay-booking-dates",
+  "phone-picker-seat-map"
+ ],
+ "directions": [
+  {
+   "id": "clay-bag",
+   "name": "Clay bag",
+   "mood": "Handmade, warm, the shelf you filter",
+   "theme": "kiln",
+   "pairing": "atelier",
+   "family": "soft",
+   "hero": "mobile-filter-chips-list",
+   "effect": "shared-element-expand"
+  },
+  {
+   "id": "linen-bag",
+   "name": "Linen bag",
+   "mood": "Soft luxury, one piece, then the bag",
+   "theme": "linen-shop",
+   "pairing": "maison",
+   "family": "editorial",
+   "hero": "phone-product-detail",
+   "effect": "ios-bottom-sheet-detents"
+  },
+  {
+   "id": "candy-bag",
+   "name": "Candy bag",
+   "mood": "Snacks and toys, loud, the whole stall",
+   "theme": "market-stall",
+   "pairing": "candy-clay",
+   "family": "soft",
+   "hero": "shop-collection",
+   "effect": "spring-deck"
+  },
+  {
+   "id": "night-counter",
+   "name": "Night counter",
+   "mood": "A dark counter, one object you can turn",
+   "theme": "atelier-noir",
+   "pairing": "gallery-wall",
+   "family": "editorial",
+   "hero": "luxe-product-detail",
+   "effect": "object-3d-turntable"
+  },
+  {
+   "id": "market-run",
+   "name": "Market run",
+   "mood": "A loud stall, the bag is already open",
+   "theme": "night-market",
+   "pairing": "riso-zine",
+   "family": "sharp",
+   "hero": "phone-cart",
+   "effect": "staggered-list-reveal"
+  },
+  {
+   "id": "past-orders",
+   "name": "Past orders",
+   "mood": "Stamped paper, what you bought, a quiet list",
+   "theme": "archive",
+   "pairing": "slab-ledger",
+   "family": "quiet",
+   "hero": "phone-orders",
+   "effect": null
+  }
+ ]
+}

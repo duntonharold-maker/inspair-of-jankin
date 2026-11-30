@@ -1,0 +1,128 @@
+{
+ "id": "gym",
+ "surface": "web",
+ "title": "A gym",
+ "kicker": "Train",
+ "blurb": "A loud poster, the timetable, the price, a free class.",
+ "when": "A gym, a boxing club, a yoga or spin studio with a timetable.",
+ "theme": "cinder",
+ "pairing": "poster-condensed",
+ "shelf": "website-in-parts",
+ "categories": [
+  "landing",
+  "pricing",
+  "utility"
+ ],
+ "pieces": [
+  "gym-membership-home",
+  "mobile-web-bottom-nav",
+  "phone-workout-timer",
+  "pricing-annual-toggle-roll",
+  "phone-booking-slots",
+  "hero-flashlight-reveal",
+  "hero-asymmetric-type-lockup",
+  "landing-wellness-retreat",
+  "week-schedule",
+  "hero-bauhaus-composition",
+  "hero-swiss-grid-wordmark",
+  "bento-feature-grid"
+ ],
+ "directions": [
+  {
+   "id": "blood-orange",
+   "name": "Blood orange",
+   "mood": "A fight gym, black and safety orange, a poster",
+   "theme": "cinder",
+   "pairing": "poster-condensed",
+   "family": "industrial",
+   "hero": "gym-membership-home",
+   "effect": "kinetic-type-marquee",
+   "work": "week-schedule",
+   "footer": "footer-engraved-caravan-strip"
+  },
+  {
+   "id": "volt-studio",
+   "name": "Volt studio",
+   "mood": "A dark room, neon, a spin or HIIT hour",
+   "theme": "neon-alley",
+   "pairing": "wide-tech",
+   "family": "sharp",
+   "hero": "hero-flashlight-reveal",
+   "effect": "preloader-counter-intro",
+   "work": "pricing-annual-toggle-roll",
+   "footer": "footer-enterprise-sitemap"
+  },
+  {
+   "id": "oxide-yard",
+   "name": "Oxide yard",
+   "mood": "A strength barn, rust and bone, the bar on the wall",
+   "theme": "oxide",
+   "pairing": "industrial-label",
+   "family": "industrial",
+   "hero": "hero-asymmetric-type-lockup",
+   "effect": "scroll-velocity-type",
+   "work": "phone-booking-slots",
+   "footer": "footer-giant-wordmark-reveal"
+  },
+  {
+   "id": "dawn-mat",
+   "name": "Dawn mat",
+   "mood": "Yoga at dawn, linen and sage, the week of classes",
+   "theme": "linen-shop",
+   "pairing": "garden-journal",
+   "family": "soft",
+   "hero": "landing-wellness-retreat",
+   "effect": "parallax-layered-hero",
+   "work": "bento-feature-grid",
+   "footer": "footer-centered-colophon"
+  },
+  {
+   "id": "class-board",
+   "name": "Class board",
+   "mood": "The timetable is the site, newsprint, what is on tonight",
+   "theme": "press-room",
+   "pairing": "newsroom",
+   "family": "editorial",
+   "hero": "week-schedule",
+   "effect": "split-flap-board",
+   "work": "calendar-week-planner",
+   "footer": "footer-newsletter-split"
+  },
+  {
+   "id": "fight-night",
+   "name": "Fight night",
+   "mood": "Floodlights, a club card, condensed type that moves",
+   "theme": "night-shift",
+   "pairing": "poster-condensed",
+   "family": "industrial",
+   "hero": "hero-bauhaus-composition",
+   "effect": "variable-font-proximity",
+   "work": "phone-workout-timer",
+   "footer": "footer-sitemap-columns"
+  },
+  {
+   "id": "pool-lane",
+   "name": "Pool lane",
+   "mood": "A lane, pale water, quiet numbers, laps",
+   "theme": "glacier",
+   "pairing": "swiss-precision",
+   "family": "quiet",
+   "hero": "hero-swiss-grid-wordmark",
+   "effect": "scroll-reading-progress",
+   "work": "landing-wellness-retreat",
+   "footer": "footer-engraved-caravan-strip"
+  },
+  {
+   "id": "kids-class",
+   "name": "Kids class",
+   "mood": "A bright hall, butter and coral, small goals",
+   "theme": "playroom",
+   "pairing": "playground",
+   "family": "soft",
+   "hero": "bento-feature-grid",
+   "effect": "spring-deck",
+   "work": "gym-membership-home",
+   "footer": "footer-enterprise-sitemap"
+  }
+ ]
+}

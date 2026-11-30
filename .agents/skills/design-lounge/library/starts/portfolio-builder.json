@@ -1,0 +1,121 @@
+{
+ "id": "portfolio-builder",
+ "surface": "web",
+ "title": "A builder’s portfolio",
+ "kicker": "Personal",
+ "blurb": "For people who ship software. The projects are small working screens, not a list of names.",
+ "when": "A developer, product manager, product designer, or founder. Kiln, warm and light, because the work is the colour. Atelier Noir is a fashion room, so it loses.",
+ "theme": "kiln",
+ "pairing": "indie-maker",
+ "shelf": "portfolio-sites",
+ "categories": [
+  "portfolio",
+  "features",
+  "hero",
+  "scroll"
+ ],
+ "pieces": [
+  "hero-product-window-tilt",
+  "bento-feature-grid",
+  "stacking-cards-scroll",
+  "portfolio-case-study-long",
+  "contact-giant-email-copy",
+  "footer-giant-wordmark-reveal",
+  "navbar-vertical-rail",
+  "hamburger-circle-reveal",
+  "card-article-mix",
+  "contact-project-brief-steps",
+  "error-404-editorial",
+  "hero-swiss-grid-wordmark",
+  "hero-flashlight-reveal",
+  "hero-editorial-name-rotator",
+  "hero-live-browser-card",
+  "app-icon-shelf-gallery"
+ ],
+ "directions": [
+  {
+   "id": "kiln-workbench",
+   "name": "Kiln workbench",
+   "mood": "Warm, human, product screens as the art",
+   "theme": "kiln",
+   "pairing": "indie-maker",
+   "family": "soft",
+   "hero": "hero-product-window-tilt",
+   "effect": "stacking-cards-scroll",
+   "work": "portfolio-case-study-long",
+   "footer": "footer-sitemap-columns"
+  },
+  {
+   "id": "cobalt-desk",
+   "name": "Cobalt desk",
+   "mood": "Precise, systems thinker, a visible grid",
+   "theme": "fog-city",
+   "pairing": "neo-grotesk-mono",
+   "family": "sharp",
+   "hero": "hero-swiss-grid-wordmark",
+   "effect": "features-sticky-scroll-steps",
+   "work": "bento-feature-grid",
+   "footer": "footer-engraved-caravan-strip"
+  },
+  {
+   "id": "night-terminal",
+   "name": "Night terminal",
+   "mood": "Developer, dark, code as craft",
+   "theme": "night-desk",
+   "pairing": "terminal-native",
+   "family": "editorial",
+   "hero": "hero-flashlight-reveal",
+   "effect": "text-scramble-reveal",
+   "work": "stacking-cards-scroll",
+   "footer": "footer-enterprise-sitemap"
+  },
+  {
+   "id": "sakura-notes",
+   "name": "Sakura notes",
+   "mood": "Designer, soft, personal and bright",
+   "theme": "sakura-desk",
+   "pairing": "studio-display",
+   "family": "soft",
+   "hero": "hero-editorial-name-rotator",
+   "effect": "scroll-word-highlight",
+   "work": "features-tabbed-preview",
+   "footer": "footer-giant-wordmark-reveal"
+  },
+  {
+   "id": "paper-ledger",
+   "name": "Paper ledger",
+   "mood": "Product manager, writing first, decisions as documents",
+   "theme": "archive",
+   "pairing": "academic",
+   "family": "editorial",
+   "hero": "portfolio-case-study-long",
+   "effect": "scroll-reading-progress",
+   "work": "features-alternating-rows",
+   "footer": "footer-centered-colophon"
+  },
+  {
+   "id": "lime-lab",
+   "name": "Lime lab",
+   "mood": "AI or infra engineer, fast, lime on black, live demos",
+   "theme": "circuit",
+   "pairing": "signal-mono",
+   "family": "sharp",
+   "hero": "hero-live-browser-card",
+   "effect": "spotlight-hover-grid",
+   "work": "card-article-mix",
+   "footer": "footer-newsletter-split"
+  },
+  {
+   "id": "toy-shelf",
+   "name": "Toy shelf",
+   "mood": "Indie maker, many small apps, a shelf you can tap",
+   "theme": "playroom",
+   "pairing": "indie-maker",
+   "family": "soft",
+   "hero": "app-icon-shelf-gallery",
+   "effect": "spring-deck",
+   "work": "hero-live-browser-card",
+   "footer": "footer-sitemap-columns"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+/* Swiss Precision · display Schibsted Grotesk · text Schibsted Grotesk · mono IBM Plex Mono · numbers mono
+   Grid-first. Tight grotesk, mono for data and captions. */
+/* Swiss Precision · type pairing · Designed using Design Lounge (https://www.designlounge.live) */
+@import url("https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;600;800&family=IBM+Plex+Mono:wght@400;500;600&display=swap");
+
+:root {
+  --font-display: "Schibsted Grotesk", "Helvetica Neue", Arial, sans-serif;
+  --font-text: "Schibsted Grotesk", "Helvetica Neue", Arial, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+h1, h2, h3, .display {
+  font-family: var(--font-display);
+  font-weight: 800;
+  letter-spacing: -0.04em;
+  line-height: 1;
+}
+body {
+  font-family: var(--font-text);
+  font-weight: 400;
+  line-height: 1.55;
+}
+code, kbd, samp, .mono, .num {
+  font-family: var(--font-mono);
+  font-weight: 400;
+}

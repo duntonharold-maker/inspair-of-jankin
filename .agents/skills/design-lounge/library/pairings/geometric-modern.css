@@ -1,0 +1,29 @@
+/* Geometric Modern · display Sora · text Sora · no mono · numbers mono
+   Clean geometric sans in two weights. The safe-but-sharp product default. */
+/* Geometric Modern · type pairing · Designed using Design Lounge (https://www.designlounge.live) */
+@import url("https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&display=swap");
+
+:root {
+  --font-display: "Sora", "Helvetica Neue", Arial, sans-serif;
+  --font-text: "Sora", "Helvetica Neue", Arial, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+h1, h2, h3, .display {
+  font-family: var(--font-display);
+  font-weight: 600;
+  letter-spacing: -0.035em;
+  line-height: 1;
+}
+body {
+  font-family: var(--font-text);
+  font-weight: 400;
+  line-height: 1.55;
+}
+/* No mono in this pairing. Code uses the system mono; amounts stay in the text face with even-width digits. */
+code, kbd, samp, .mono {
+  font-family: var(--font-mono);
+}
+.num {
+  font-family: var(--font-text);
+  font-variant-numeric: tabular-nums;
+}

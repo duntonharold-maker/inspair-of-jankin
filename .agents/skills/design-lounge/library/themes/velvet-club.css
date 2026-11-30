@@ -1,0 +1,67 @@
+/* Velvet Club · dark · pair: matinee
+   Burgundy walls, a gold rail, last orders at two.
+   Best for: Nightlife, Wine, Memberships
+   Tags: luxe, dark, deco */
+/* Colour only. Fonts come from the locked pairing file. Radius and shadow come from the locked family. */
+/* Velvet Club · full palette · Designed using Design Lounge (https://www.designlounge.live)
+   Primary / secondary / tertiary + feedback + surfaces. Match the numbers.
+   Free to use. */
+:root {
+  /* Brand */
+  --primary: #d4a24a;
+  --primary-ink: #141210;
+  --primary-soft: #47321f;
+  --secondary: #8a2a44;
+  --secondary-ink: #fffdf8;
+  --secondary-soft: #35151e;
+  --tertiary: #6a8a7a;
+  --tertiary-ink: #141210;
+  --tertiary-soft: #2d2c2b;
+
+  /* Surface */
+  --bg: #1a0e12;
+  --surface: #26151b;
+  --surface-2: #341e26;
+  --surface-3: #473238;
+  --ink: #f3e6d8;
+  --ink-2: #c4a992;
+  --ink-3: #9a8174;
+  --line: #3d2630;
+  --line-strong: #826f70;
+
+  /* Feedback — reserved for live state, never decoration */
+  --success: #8fbf7a;
+  --success-ink: #141210;
+  --success-soft: #36382b;
+  --success-on-soft: #8fbf7a;
+  --warning: #d4a24a;
+  --warning-ink: #141210;
+  --warning-soft: #47321f;
+  --warning-on-soft: #d4a24a;
+  --danger: #e07070;
+  --danger-ink: #141210;
+  --danger-soft: #4a2629;
+  --danger-on-soft: #e48181;
+  --info: #8aa0c4;
+  --info-ink: #141210;
+  --info-soft: #35313d;
+  --info-on-soft: #8aa0c4;
+
+  /* Chrome */
+  --focus: #d4a24a;
+  --link: #d4a24a;
+  --overlay: #070605;
+  --inverse: #f3e6d8;
+  --inverse-ink: #1a0e12;
+
+  /* Aliases */
+  --accent: var(--primary);
+  --accent-ink: var(--primary-ink);
+  --positive: var(--success);
+
+}
+body {
+  background: var(--bg);
+  color: var(--ink);
+
+}

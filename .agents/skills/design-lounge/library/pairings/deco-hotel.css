@@ -1,0 +1,31 @@
+/* Deco Hotel · display Italiana · text Josefin Sans · no mono · numbers mono
+   Thin, tall, 1920s. Geometric sans for the room numbers. */
+/* Deco Hotel · type pairing · Designed using Design Lounge (https://www.designlounge.live) */
+@import url("https://fonts.googleapis.com/css2?family=Italiana&family=Josefin+Sans:wght@300;400;600&display=swap");
+
+:root {
+  --font-display: "Italiana", Georgia, "Times New Roman", serif;
+  --font-text: "Josefin Sans", "Helvetica Neue", Arial, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+h1, h2, h3, .display {
+  font-family: var(--font-display);
+  font-weight: 400;
+  letter-spacing: 0.06em;
+  line-height: 1;
+  text-transform: uppercase;
+}
+body {
+  font-family: var(--font-text);
+  font-weight: 400;
+  line-height: 1.55;
+  letter-spacing: 0.02em;
+}
+/* No mono in this pairing. Code uses the system mono; amounts stay in the text face with even-width digits. */
+code, kbd, samp, .mono {
+  font-family: var(--font-mono);
+}
+.num {
+  font-family: var(--font-text);
+  font-variant-numeric: tabular-nums;
+}

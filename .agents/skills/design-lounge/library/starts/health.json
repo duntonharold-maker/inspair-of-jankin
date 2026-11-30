@@ -1,0 +1,101 @@
+{
+ "id": "health",
+ "surface": "app",
+ "title": "A health app",
+ "kicker": "Health",
+ "blurb": "The rings, the week, a quiet settings list.",
+ "when": "Fitness, a clinic, or a body people check daily.",
+ "theme": "alpine-clinic",
+ "pairing": "geometric-modern",
+ "shelf": "native-feel",
+ "categories": [
+  "dashboard",
+  "navigation",
+  "settings",
+  "onboarding"
+ ],
+ "pieces": [
+  "ios-health-activity-rings",
+  "phone-tab-plain",
+  "ios-grouped-settings",
+  "ios-onboarding-carousel",
+  "ios-pull-to-refresh",
+  "phone-paywall-plans",
+  "phone-permission-prompt",
+  "phone-workout-timer",
+  "phone-booking-slots",
+  "phone-subscription-manage",
+  "phone-notification-settings",
+  "phone-rating-prompt",
+  "phone-app-lock",
+  "mobile-run-detail",
+  "card-progress-goals",
+  "phone-calendar-agenda",
+  "premium-sleep-breath",
+  "phone-chart-sleep-stages",
+  "app-fitness-set-logger",
+  "style-bauhaus-habit-grid"
+ ],
+ "directions": [
+  {
+   "id": "mint-rings",
+   "name": "Mint rings",
+   "mood": "Clinic calm, the rings, a day in the body",
+   "theme": "alpine-clinic",
+   "pairing": "geometric-modern",
+   "family": "soft",
+   "hero": "ios-health-activity-rings",
+   "effect": "ios-large-title-collapse"
+  },
+  {
+   "id": "glacier-run",
+   "name": "Glacier run",
+   "mood": "A quiet run, one outing, the map of it",
+   "theme": "glacier",
+   "pairing": "academic",
+   "family": "quiet",
+   "hero": "mobile-run-detail",
+   "effect": "staggered-list-reveal"
+  },
+  {
+   "id": "greenhouse-habit",
+   "name": "Greenhouse habit",
+   "mood": "Soft green, a habit you keep, small goals",
+   "theme": "greenhouse",
+   "pairing": "playground",
+   "family": "soft",
+   "hero": "card-progress-goals",
+   "effect": "shared-element-expand"
+  },
+  {
+   "id": "book-clinic",
+   "name": "Book clinic",
+   "mood": "A city clinic, the next free chair",
+   "theme": "fog-city",
+   "pairing": "friendly-saas",
+   "family": "quiet",
+   "hero": "phone-booking-slots",
+   "effect": null
+  },
+  {
+   "id": "night-session",
+   "name": "Night session",
+   "mood": "Training after dark, the timer big enough to see",
+   "theme": "alpine-night",
+   "pairing": "geometric-modern",
+   "family": "glass",
+   "hero": "phone-workout-timer",
+   "effect": "m3-container-transform"
+  },
+  {
+   "id": "week-body",
+   "name": "Week body",
+   "mood": "A pale week, what the body did each day",
+   "theme": "ice-station",
+   "pairing": "swiss-precision",
+   "family": "quiet",
+   "hero": "phone-calendar-agenda",
+   "effect": "ios-pull-to-refresh"
+  }
+ ]
+}

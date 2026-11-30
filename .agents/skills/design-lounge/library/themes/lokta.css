@@ -1,0 +1,67 @@
+/* Lokta · light · pair: lokta-night
+   Lokta paper, flag crimson, navy ink. A Nepali surface, not a Western fintech skin.
+   Best for: Nepal, Personal finance, Civic
+   Tags: paper, warm, editorial */
+/* Colour only. Fonts come from the locked pairing file. Radius and shadow come from the locked family. */
+/* Lokta · full palette · Designed using Design Lounge (https://www.designlounge.live)
+   Primary / secondary / tertiary + feedback + surfaces. Match the numbers.
+   Free to use. */
+:root {
+  /* Brand */
+  --primary: #c8102e;
+  --primary-ink: #fffdf8;
+  --primary-soft: #eecbbe;
+  --secondary: #1c2744;
+  --secondary-ink: #fffdf8;
+  --secondary-soft: #d6cfc2;
+  --tertiary: #8a6232;
+  --tertiary-ink: #fffdf8;
+  --tertiary-soft: #e5d7bf;
+
+  /* Surface */
+  --bg: #f4ead6;
+  --surface: #fbf6ea;
+  --surface-2: #e8dcc4;
+  --surface-3: #dcd1bc;
+  --ink: #1c2744;
+  --ink-2: #3e4a66;
+  --ink-3: #616a81;
+  --line: #d9cbb3;
+  --line-strong: #918d89;
+
+  /* Feedback — reserved for live state, never decoration */
+  --success: #1f6b45;
+  --success-ink: #fffdf8;
+  --success-soft: #d6d8c2;
+  --success-on-soft: #1b5e3d;
+  --warning: #a15c12;
+  --warning-ink: #fffdf8;
+  --warning-soft: #e8d6bb;
+  --warning-on-soft: #7d470e;
+  --danger: #9b1b2e;
+  --danger-ink: #fffdf8;
+  --danger-soft: #e8cdbe;
+  --danger-on-soft: #9b1b2e;
+  --info: #1c2744;
+  --info-ink: #fffdf8;
+  --info-soft: #d6cfc2;
+  --info-on-soft: #1c2744;
+
+  /* Chrome */
+  --focus: #c8102e;
+  --link: #c8102e;
+  --overlay: #141210;
+  --inverse: #1c2744;
+  --inverse-ink: #f4ead6;
+
+  /* Aliases */
+  --accent: var(--primary);
+  --accent-ink: var(--primary-ink);
+  --positive: var(--success);
+
+}
+body {
+  background: var(--bg);
+  color: var(--ink);
+
+}

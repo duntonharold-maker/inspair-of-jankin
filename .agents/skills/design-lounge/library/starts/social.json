@@ -1,0 +1,99 @@
+{
+ "id": "social",
+ "surface": "app",
+ "title": "A social app",
+ "kicker": "Feed",
+ "blurb": "A feed, a story you hold, a tab bar.",
+ "when": "People, posts, or stories. One feed, not a dashboard.",
+ "theme": "playroom",
+ "pairing": "geometric-modern",
+ "shelf": "native-feel",
+ "categories": [
+  "dashboard",
+  "media",
+  "navigation"
+ ],
+ "pieces": [
+  "m3-expressive-home",
+  "mobile-story-viewer",
+  "ios-glass-tab-bar",
+  "m3-fab-menu",
+  "ios-context-menu-lift",
+  "phone-profile-header",
+  "phone-comments-sheet",
+  "phone-photo-picker",
+  "phone-notifications-list",
+  "phone-feed-posts",
+  "phone-search-results",
+  "phone-account-edit",
+  "phone-privacy-data",
+  "phone-delete-account",
+  "phone-composer",
+  "phone-photo-viewer",
+  "coverflow-strip",
+  "app-dating-swipe-deck",
+  "style-y2k-friend-profile"
+ ],
+ "directions": [
+  {
+   "id": "playroom",
+   "name": "Playroom",
+   "mood": "Friends, coral, a story you hold",
+   "theme": "playroom",
+   "pairing": "geometric-modern",
+   "family": "soft",
+   "hero": "mobile-story-viewer",
+   "effect": "optimistic-like-button"
+  },
+  {
+   "id": "neon-feed",
+   "name": "Neon feed",
+   "mood": "Night, glass, the posts",
+   "theme": "neon-alley",
+   "pairing": "indie-maker",
+   "family": "glass",
+   "hero": "phone-feed-posts",
+   "effect": "shared-element-expand"
+  },
+  {
+   "id": "sketchbook",
+   "name": "Sketchbook",
+   "mood": "A small group, photos full screen, notes in a hand",
+   "theme": "sakura-desk",
+   "pairing": "handwritten-notes",
+   "family": "soft",
+   "hero": "phone-photo-viewer",
+   "effect": "text-annotated-underlines"
+  },
+  {
+   "id": "town-square",
+   "name": "Town square",
+   "mood": "A neighbourhood, clay, the replies are the place",
+   "theme": "kiln",
+   "pairing": "garden-journal",
+   "family": "soft",
+   "hero": "phone-comments-sheet",
+   "effect": "ios-pull-to-refresh"
+  },
+  {
+   "id": "desk-club",
+   "name": "Desk club",
+   "mood": "A calm club, cool gray, the home is the people",
+   "theme": "fog-city",
+   "pairing": "geometric-modern",
+   "family": "quiet",
+   "hero": "m3-expressive-home",
+   "effect": "m3-container-transform"
+  },
+  {
+   "id": "night-photos",
+   "name": "Night photos",
+   "mood": "A dark room of pictures, navy, you move through them",
+   "theme": "observatory",
+   "pairing": "cinema",
+   "family": "glass",
+   "hero": "coverflow-strip",
+   "effect": "page-transition-curtain"
+  }
+ ]
+}

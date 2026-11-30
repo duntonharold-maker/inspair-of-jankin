@@ -1,0 +1,94 @@
+{
+ "id": "messages",
+ "surface": "app",
+ "title": "Messages",
+ "kicker": "Mail",
+ "blurb": "The inbox, then one thread. A row can swipe.",
+ "when": "Chat, mail, or a list of conversations.",
+ "theme": "fog-city",
+ "pairing": "geometric-modern",
+ "shelf": "native-feel",
+ "categories": [
+  "messaging",
+  "navigation",
+  "overlays"
+ ],
+ "pieces": [
+  "mobile-inbox-list",
+  "chat-thread",
+  "ios-swipe-row-actions",
+  "phone-tab-plain",
+  "ios-bottom-sheet-detents",
+  "phone-photo-picker",
+  "phone-notifications-list",
+  "phone-search-results",
+  "phone-notification-settings",
+  "m3-list-detail",
+  "phone-composer",
+  "phone-skeleton-list",
+  "phone-feed-posts",
+  "handheld-talk-player"
+ ],
+ "directions": [
+  {
+   "id": "cobalt-inbox",
+   "name": "Cobalt inbox",
+   "mood": "Work mail, a list you can swipe",
+   "theme": "fog-city",
+   "pairing": "geometric-modern",
+   "family": "quiet",
+   "hero": "mobile-inbox-list",
+   "effect": "ios-swipe-row-actions"
+  },
+  {
+   "id": "night-chat",
+   "name": "Night chat",
+   "mood": "A private thread, dark glass, one conversation",
+   "theme": "night-desk",
+   "pairing": "signal-mono",
+   "family": "glass",
+   "hero": "chat-thread",
+   "effect": "ios-pull-to-refresh"
+  },
+  {
+   "id": "sakura-letters",
+   "name": "Sakura letters",
+   "mood": "Friends, blush paper, you are writing",
+   "theme": "sakura-desk",
+   "pairing": "indie-maker",
+   "family": "soft",
+   "hero": "phone-composer",
+   "effect": "shared-element-expand"
+  },
+  {
+   "id": "desk-mail",
+   "name": "Desk mail",
+   "mood": "Android work mail, a row that becomes the letter",
+   "theme": "fog-night",
+   "pairing": "developer-docs",
+   "family": "sharp",
+   "hero": "m3-list-detail",
+   "effect": "staggered-list-reveal"
+  },
+  {
+   "id": "broadcast",
+   "name": "Broadcast",
+   "mood": "A newsroom thread, posts and replies",
+   "theme": "press-room",
+   "pairing": "newsroom",
+   "family": "editorial",
+   "hero": "phone-feed-posts",
+   "effect": "ios-large-title-collapse"
+  },
+  {
+   "id": "voice-notes",
+   "name": "Voice notes",
+   "mood": "A talk you hold, clay, the recording is the message",
+   "theme": "kiln",
+   "pairing": "bookish",
+   "family": "soft",
+   "hero": "handheld-talk-player",
+   "effect": null
+  }
+ ]
+}

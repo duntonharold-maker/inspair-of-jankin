@@ -1,0 +1,127 @@
+{
+ "id": "real-estate",
+ "surface": "web",
+ "title": "Real estate",
+ "kicker": "Live",
+ "blurb": "One home, its plan, a viewing, the monthly cost.",
+ "when": "A property listing, an agent, or a rental site. Marble Hall for a high price, Fog City for city rentals.",
+ "theme": "marble-hall",
+ "pairing": "gallery-wall",
+ "shelf": "website-in-parts",
+ "categories": [
+  "ecommerce",
+  "contact",
+  "gallery"
+ ],
+ "pieces": [
+  "realestate-listing-detail",
+  "hero-search-marketplace",
+  "phone-map-listings",
+  "contact-split-map-form",
+  "faq-category-accordion",
+  "navbar-split-centered-logo",
+  "editorial-landing-hero",
+  "hero-video-loop",
+  "portfolio-architect-index",
+  "gallery-photo-album",
+  "hero-product-window-tilt"
+ ],
+ "directions": [
+  {
+   "id": "stone-listing",
+   "name": "Stone listing",
+   "mood": "One house, white stone, the plan and the price",
+   "theme": "marble-hall",
+   "pairing": "gallery-wall",
+   "family": "editorial",
+   "hero": "realestate-listing-detail",
+   "effect": "parallax-layered-hero",
+   "work": "gallery-photo-album",
+   "footer": "footer-newsletter-split"
+  },
+  {
+   "id": "harbour-homes",
+   "name": "Harbour homes",
+   "mood": "A trusted agent, navy and brass, the story of the street",
+   "theme": "harbour-ledger",
+   "pairing": "magazine-contrast",
+   "family": "quiet",
+   "hero": "editorial-landing-hero",
+   "effect": "scroll-word-highlight",
+   "work": "hero-search-marketplace",
+   "footer": "footer-sitemap-columns"
+  },
+  {
+   "id": "fog-flats",
+   "name": "Fog flats",
+   "mood": "City rentals, cool and plain, search first",
+   "theme": "fog-city",
+   "pairing": "neo-grotesk-mono",
+   "family": "sharp",
+   "hero": "hero-search-marketplace",
+   "effect": "staggered-list-reveal",
+   "work": "contact-split-map-form",
+   "footer": "footer-engraved-caravan-strip"
+  },
+  {
+   "id": "night-viewing",
+   "name": "Night viewing",
+   "mood": "A house after dark, one film of the rooms",
+   "theme": "basalt-hall",
+   "pairing": "maison",
+   "family": "editorial",
+   "hero": "hero-video-loop",
+   "effect": "page-transition-curtain",
+   "work": "portfolio-architect-index",
+   "footer": "footer-enterprise-sitemap"
+  },
+  {
+   "id": "plan-room",
+   "name": "Plan room",
+   "mood": "The drawing is the listing, a strict grid",
+   "theme": "ice-station",
+   "pairing": "swiss-precision",
+   "family": "sharp",
+   "hero": "portfolio-architect-index",
+   "effect": "scroll-split",
+   "work": "faq-category-accordion",
+   "footer": "footer-giant-wordmark-reveal"
+  },
+  {
+   "id": "garden-plot",
+   "name": "Garden plot",
+   "mood": "A house and its land, olive and cream, rooms you turn",
+   "theme": "loam",
+   "pairing": "garden-journal",
+   "family": "soft",
+   "hero": "gallery-photo-album",
+   "effect": "overlap-slider",
+   "work": "masonry-gallery-captions",
+   "footer": "footer-centered-colophon"
+  },
+  {
+   "id": "pin-map",
+   "name": "Pin map",
+   "mood": "A map of prices, the sheet under the pin",
+   "theme": "press-room",
+   "pairing": "newsroom",
+   "family": "editorial",
+   "hero": "phone-map-listings",
+   "effect": "text-mask-line-reveal",
+   "work": "contact-booking-hours",
+   "footer": "footer-newsletter-split"
+  },
+  {
+   "id": "new-block",
+   "name": "New block",
+   "mood": "One new building, a window you can tilt, the unit",
+   "theme": "y2k-chrome",
+   "pairing": "y2k-chrome",
+   "family": "glass",
+   "hero": "hero-product-window-tilt",
+   "effect": "scroll-scrub-product-sequence",
+   "work": "realestate-listing-detail",
+   "footer": "footer-sitemap-columns"
+  }
+ ]
+}

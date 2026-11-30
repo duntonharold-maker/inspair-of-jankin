@@ -1,0 +1,98 @@
+{
+ "id": "news",
+ "surface": "app",
+ "title": "A news app",
+ "kicker": "News",
+ "blurb": "The issue, then the piece. A title that collapses as you read.",
+ "when": "News or a magazine someone reads on a phone.",
+ "theme": "press-room",
+ "pairing": "newsroom",
+ "shelf": "typography-first",
+ "categories": [
+  "reading",
+  "scroll",
+  "loaders"
+ ],
+ "pieces": [
+  "pwa-news-reader",
+  "ios-large-title-collapse",
+  "pwa-app-shell",
+  "pwa-update-toast",
+  "phone-tab-plain",
+  "phone-comments-sheet",
+  "phone-paywall-plans",
+  "pwa-offline-library",
+  "phone-video-player",
+  "phone-search-results",
+  "phone-subscription-manage",
+  "m3-top-app-bar-scroll",
+  "phone-skeleton-list",
+  "paper-article-reader",
+  "book-page-flip",
+  "card-journal-page",
+  "phone-feed-posts",
+  "card-magazine-cover"
+ ],
+ "directions": [
+  {
+   "id": "press-room",
+   "name": "Press room",
+   "mood": "Newsprint and one red, the issue in the hand",
+   "theme": "press-room",
+   "pairing": "newsroom",
+   "family": "editorial",
+   "hero": "pwa-news-reader",
+   "effect": "ios-large-title-collapse"
+  },
+  {
+   "id": "archive-reader",
+   "name": "Archive reader",
+   "mood": "A long read, manila, you sit with the piece",
+   "theme": "archive",
+   "pairing": "classic-garamond",
+   "family": "editorial",
+   "hero": "paper-article-reader",
+   "effect": "ios-pull-to-refresh"
+  },
+  {
+   "id": "night-edition",
+   "name": "Night edition",
+   "mood": "The late edition, press black, a page you turn",
+   "theme": "night-edition",
+   "pairing": "magazine-contrast",
+   "family": "editorial",
+   "hero": "book-page-flip",
+   "effect": "staggered-list-reveal"
+  },
+  {
+   "id": "field-notes",
+   "name": "Field notes",
+   "mood": "A notebook, olive, one page from outside",
+   "theme": "loam",
+   "pairing": "garden-journal",
+   "family": "soft",
+   "hero": "card-journal-page",
+   "effect": "text-marker-highlight-draw"
+  },
+  {
+   "id": "live-desk",
+   "name": "Live desk",
+   "mood": "A city desk, the feed, what just happened",
+   "theme": "fog-city",
+   "pairing": "swiss-precision",
+   "family": "sharp",
+   "hero": "phone-feed-posts",
+   "effect": "shared-element-expand"
+  },
+  {
+   "id": "sunday-issue",
+   "name": "Sunday issue",
+   "mood": "A magazine cover, blush, one issue",
+   "theme": "sakura-desk",
+   "pairing": "literary",
+   "family": "editorial",
+   "hero": "card-magazine-cover",
+   "effect": "text-mask-line-reveal"
+  }
+ ]
+}

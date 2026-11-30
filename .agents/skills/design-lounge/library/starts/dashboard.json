@@ -1,0 +1,120 @@
+{
+ "id": "dashboard",
+ "surface": "web",
+ "title": "A dashboard",
+ "kicker": "Product",
+ "blurb": "Dense tables, one metric, a collapsing rail, a board. A finance palette with a dashboard face, not a docs face.",
+ "when": "An internal tool, analytics home, or ops screen people will live in all day.",
+ "theme": "harbour-ledger",
+ "pairing": "swiss-precision",
+ "shelf": "dashboards-and-data",
+ "categories": [
+  "dashboard",
+  "data",
+  "charts",
+  "navigation"
+ ],
+ "pieces": [
+  "analytics-dashboard-overview",
+  "dense-data-table",
+  "toolbar-selection-swap",
+  "charts-kpi-spark-row",
+  "chart-bar-week",
+  "chart-line-range",
+  "chart-rank-spend",
+  "chart-share-bar",
+  "kpi-delta",
+  "collapsing-sidebar-rail",
+  "audit-activity-log",
+  "upload-file-queue",
+  "account-menu-panel",
+  "record-detail-header",
+  "people-role-list",
+  "billing-plan-summary",
+  "list-empty-plain",
+  "load-failed-retry",
+  "saved-banner",
+  "kanban-board",
+  "sidebar-workspace-switcher",
+  "ai-chat-workspace",
+  "settings-team-members",
+  "file-upload-manager",
+  "calendar-week-planner",
+  "onboarding-workspace-setup",
+  "crypto-exchange-trade",
+  "card-terminal-log",
+  "dashboard-glass-home"
+ ],
+ "directions": [
+  {
+   "id": "harbour-desk",
+   "name": "Harbour desk",
+   "mood": "Finance ops, navy and brass, the numbers first",
+   "theme": "harbour-ledger",
+   "pairing": "swiss-precision",
+   "family": "sharp",
+   "hero": "analytics-dashboard-overview",
+   "effect": null
+  },
+  {
+   "id": "night-ops",
+   "name": "Night ops",
+   "mood": "Engineers, a dark desk, the log of what changed",
+   "theme": "night-desk",
+   "pairing": "developer-docs",
+   "family": "sharp",
+   "hero": "audit-activity-log",
+   "effect": null
+  },
+  {
+   "id": "yard",
+   "name": "Yard",
+   "mood": "Logistics and dispatch: a calm concrete desk, safety orange only on what needs a person",
+   "theme": "cinder",
+   "pairing": "industrial-label",
+   "family": "industrial",
+   "hero": "kanban-board",
+   "effect": null
+  },
+  {
+   "id": "civic",
+   "name": "Civic",
+   "mood": "An admin that lasts, cool gray, the records",
+   "theme": "fog-city",
+   "pairing": "red-hat",
+   "family": "quiet",
+   "hero": "dense-data-table",
+   "effect": null
+  },
+  {
+   "id": "paper-office",
+   "name": "Paper office",
+   "mood": "A quiet office, warm paper, the people and their roles",
+   "theme": "paper-ink",
+   "pairing": "academic",
+   "family": "editorial",
+   "hero": "people-role-list",
+   "effect": null
+  },
+  {
+   "id": "signal-ops",
+   "name": "Signal ops",
+   "mood": "A terminal, phosphor on soot, the log is the screen",
+   "theme": "signal-green",
+   "pairing": "terminal-native",
+   "family": "sharp",
+   "hero": "card-terminal-log",
+   "effect": null
+  },
+  {
+   "id": "skylight-desk",
+   "name": "Skylight desk",
+   "mood": "Frosted panels over one pale sky, a home you glance at, the number first",
+   "theme": "skylight",
+   "pairing": "geometric-modern",
+   "family": "glass",
+   "hero": "dashboard-glass-home",
+   "effect": null
+  }
+ ]
+}

@@ -1,0 +1,81 @@
+{
+ "id": "agency",
+ "surface": "web",
+ "title": "An agency",
+ "kicker": "Studio",
+ "blurb": "The work on the wall, the people, the open roles.",
+ "when": "A studio selling the work, after dark.",
+ "theme": "night-desk",
+ "pairing": "brutal-grotesk",
+ "shelf": "portfolio-sites",
+ "categories": [
+  "landing",
+  "portfolio",
+  "team"
+ ],
+ "pieces": [
+  "landing-agency-case-wall",
+  "brutalist-studio-home",
+  "team-hover-portrait-grid",
+  "portfolio-case-study-long",
+  "careers-role-list",
+  "navbar-vertical-rail",
+  "hamburger-circle-reveal",
+  "contact-project-brief-steps",
+  "logos-grid-case-hover",
+  "testimonials-masonry-wall",
+  "architecture-studio-index",
+  "hero-bauhaus-composition",
+  "hero-swiss-grid-wordmark"
+ ],
+ "directions": [
+  {
+   "id": "night-wall",
+   "name": "Night wall",
+   "mood": "Dark, confident, a case wall",
+   "theme": "night-desk",
+   "pairing": "brutal-grotesk",
+   "family": "sharp",
+   "hero": "landing-agency-case-wall",
+   "effect": "smooth-scroll-inertia",
+   "work": "portfolio-case-study-long",
+   "footer": "footer-newsletter-split"
+  },
+  {
+   "id": "paper-brutal",
+   "name": "Paper brutal",
+   "mood": "Black on white, uppercase, opinionated",
+   "theme": "paper-ink",
+   "pairing": "brutal-grotesk",
+   "family": "sharp",
+   "hero": "brutalist-studio-home",
+   "effect": "kinetic-type-marquee",
+   "work": "case-file-horizontal-scroll",
+   "footer": "footer-sitemap-columns"
+  },
+  {
+   "id": "festival-studio",
+   "name": "Festival studio",
+   "mood": "Colourful, playful, a creative studio",
+   "theme": "festival",
+   "pairing": "studio-display",
+   "family": "soft",
+   "hero": "hero-bauhaus-composition",
+   "effect": "preloader-counter-intro",
+   "work": "logos-grid-case-hover",
+   "footer": "footer-engraved-caravan-strip"
+  },
+  {
+   "id": "copper-works",
+   "name": "Copper works",
+   "mood": "Industrial, warm dark, a product studio",
+   "theme": "copper-works",
+   "pairing": "neo-grotesk-mono",
+   "family": "sharp",
+   "hero": "hero-swiss-grid-wordmark",
+   "effect": "page-transition-tile-wipe",
+   "work": "team-hover-portrait-grid",
+   "footer": "footer-enterprise-sitemap"
+  }
+ ]
+}

@@ -1,0 +1,234 @@
+{
+ "readme": "Numbers for native apps. CSS px = iOS pt = Android dp = Flutter logical px. Pair this with themes/<id>.json and pairings/<id>.json. See native.md.",
+ "families": [
+  {
+   "id": "quiet",
+   "radius": 6,
+   "button": "solid",
+   "density": "regular",
+   "shadow": "0 10px 24px -16px rgba(0,0,0,.18)",
+   "rules": [
+    "Radius 6px on controls, 8px on cards. Never more.",
+    "One solid primary. Secondary is outline, same height (40px web / 44px phone).",
+    "Hairline borders at 1px. No drop shadows on tables.",
+    "Focus ring 2px accent, 3px offset."
+   ]
+  },
+  {
+   "id": "soft",
+   "radius": 14,
+   "button": "soft",
+   "density": "air",
+   "shadow": "0 12px 28px -16px rgba(0,0,0,.16)",
+   "rules": [
+    "Radius 14px on cards, 999px on chips and the primary button.",
+    "Primary is a soft accent wash, not a hard fill, unless contrast needs it.",
+    "Plenty of air: 24px gaps, 20px card pad.",
+    "Phone targets 44px. No hairlines thinner than 1px."
+   ]
+  },
+  {
+   "id": "sharp",
+   "radius": 0,
+   "button": "outline",
+   "density": "dense",
+   "shadow": "none",
+   "rules": [
+    "Radius 0 everywhere. If you round a button you have left the family.",
+    "1px ink rules. No shadows. Alignment is the decoration.",
+    "Primary can be a solid ink block; hover inverts.",
+    "Uppercase 11px labels, 0.12em tracking, on data and nav."
+   ]
+  },
+  {
+   "id": "editorial",
+   "radius": 2,
+   "button": "outline",
+   "density": "air",
+   "shadow": "none",
+   "rules": [
+    "Measure 58–66ch on reading. Headlines can break the grid.",
+    "Buttons are outlined, 40px, no fill until hover.",
+    "Paper grain or warm off-white is allowed; stock photos are not.",
+    "Italic is a voice, used once per viewport."
+   ]
+  },
+  {
+   "id": "glass",
+   "radius": 16,
+   "button": "soft",
+   "density": "regular",
+   "shadow": "0 16px 40px -20px rgba(0,0,0,.28)",
+   "rules": [
+    "Bars use backdrop-filter: blur(16px) at ~72% opacity. Always give a solid fallback.",
+    "Radius 16px on sheets, 999px on tab pills.",
+    "Phone chrome: 44px tab bar, home indicator clearance 10px.",
+    "Do not glass a whole page. One floating layer is enough, unless a Named aesthetic (glassmorphism) lifts that; then surfaces may frost over one image or scene layer."
+   ]
+  },
+  {
+   "id": "industrial",
+   "radius": 2,
+   "button": "solid",
+   "density": "dense",
+   "shadow": "none",
+   "rules": [
+    "Radius 2px. Dense padding (12px). Tables are first-class.",
+    "Primary is a committed fill (accent or ink). 36px on web, 44px on phone.",
+    "Mono for numbers. Tabular nums. No ornament.",
+    "Status colour is reserved for live state, never decoration."
+   ]
+  },
+  {
+   "id": "bold",
+   "radius": 4,
+   "button": "solid",
+   "density": "regular",
+   "shadow": "4px 4px 0 var(--ink)",
+   "rules": [
+    "Radius 0 to 6px: 4px on controls, 6px on cards, 0 on a hero block or a sticker. Never a pill.",
+    "Every card and control has a 2px border in --ink. The offset shadow is the family shadow: 4px 4px 0 var(--ink), no blur, no alpha. A hero card may take 8px 8px 0.",
+    "Hover moves the element into its shadow: translate(4px, 4px) while the shadow collapses to 0, both on one 120ms clock. Nothing lifts.",
+    "Fills are flat: --surface, --primary, --secondary, --tertiary. No gradient, no tint, no blur. Ink is --ink, never pure #000."
+   ]
+  },
+  {
+   "id": "tactile",
+   "radius": 20,
+   "button": "soft",
+   "density": "regular",
+   "shadow": "8px 8px 18px rgba(0,0,0,.14), -8px -8px 18px rgba(255,255,255,.7)",
+   "rules": [
+    "Radius 18 to 24px on cards and controls. 999px only on a knob, a switch, or a round transport button.",
+    "Two shadow tokens, both built from the theme surface: --raise for a control at rest (light top-left, shade bottom-right, outside) and --well for a pressed, inset, or track state (the same pair, inset). Never a drop shadow in a third colour, and never a shadow on --bg that differs from --surface.",
+    "Every control keeps 3:1 non-text contrast against the surface: a 1px edge at --line-strong, or a fill in --primary-soft, on top of the shadow. The shadow alone is decoration, not the boundary.",
+    "A pressed or on state is the inset shadow plus --primary (or --ink in a monochrome theme) on the icon, knob, or label, so the change is visible without the depth."
+   ]
+  },
+  {
+   "id": "lit",
+   "radius": 999,
+   "button": "outline",
+   "density": "air",
+   "shadow": "0 30px 80px -30px rgba(0,0,0,.6)",
+   "rules": [
+    "The drawn scene or object gets light: layered radial gradients, glow, a highlight edge, a cast shadow, grain. Flat fills only on the interface.",
+    "Controls are 999px pills with a 1px line at 12-20% ink. One filled primary.",
+    "The display face runs huge (10-16vw) with one word in italic or in the light colour.",
+    "Small mono readouts are allowed when they are live and belong to the idea: a clock, a distance, a countdown. Never more than four on screen."
+   ]
+  }
+ ],
+ "density": {
+  "air": {
+   "pagePadding": 20,
+   "stackGap": 24,
+   "cardPadding": 20,
+   "controlHeight": 48
+  },
+  "regular": {
+   "pagePadding": 20,
+   "stackGap": 16,
+   "cardPadding": 16,
+   "controlHeight": 44
+  },
+  "dense": {
+   "pagePadding": 16,
+   "stackGap": 12,
+   "cardPadding": 12,
+   "controlHeight": 44
+  }
+ },
+ "type": {
+  "body": 17,
+  "label": 12,
+  "caption": 13,
+  "title": 22,
+  "display": 34,
+  "lineHeightBody": 1.5,
+  "note": "Phone sizes. Display is one per screen. Sizes scale with the user text size setting."
+ },
+ "touchTarget": {
+  "ios": 44,
+  "android": 48
+ },
+ "motion": {
+  "durations": {
+   "micro": 120,
+   "fast": 160,
+   "ui": 200,
+   "layout": 320,
+   "sheet": 400,
+   "hero": 640,
+   "cinematic": 900
+  },
+  "easings": {
+   "standard": [
+    0.2,
+    0.7,
+    0.2,
+    1
+   ],
+   "expo-out": [
+    0.16,
+    1,
+    0.3,
+    1
+   ],
+   "ios-sheet": [
+    0.32,
+    0.72,
+    0,
+    1
+   ],
+   "enter": [
+    0.16,
+    1,
+    0.3,
+    1
+   ],
+   "exit": [
+    0.4,
+    0,
+    1,
+    1
+   ],
+   "emphasized": [
+    0.2,
+    0,
+    0,
+    1
+   ],
+   "emphasized-decel": [
+    0.05,
+    0.7,
+    0.1,
+    1
+   ],
+   "emphasized-accel": [
+    0.3,
+    0,
+    0.8,
+    0.15
+   ],
+   "spring-soft": [
+    0.22,
+    1.2,
+    0.36,
+    1
+   ],
+   "spring-snappy": [
+    0.34,
+    1.4,
+    0.64,
+    1
+   ],
+   "in-out": [
+    0.65,
+    0,
+    0.35,
+    1
+   ]
+  }
+ }
+}

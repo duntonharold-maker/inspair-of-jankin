@@ -1,0 +1,128 @@
+{
+ "id": "nonprofit",
+ "surface": "web",
+ "title": "A nonprofit",
+ "kicker": "Give",
+ "blurb": "The story, what each amount does, the goal.",
+ "when": "A charity, a fundraiser, or a community group asking for money or time.",
+ "theme": "kiln",
+ "pairing": "garden-journal",
+ "shelf": "website-in-parts",
+ "categories": [
+  "landing",
+  "stats",
+  "cta"
+ ],
+ "pieces": [
+  "donation-page-impact",
+  "stats-count-up-band",
+  "scroll-word-highlight",
+  "testimonials-masonry-wall",
+  "newsletter-fold-inline",
+  "sticky-split-story",
+  "hero-asymmetric-type-lockup",
+  "editorial-landing-hero",
+  "paper-article-reader",
+  "hero-bauhaus-composition",
+  "hero-engraved-moonrise-plate",
+  "hero-swiss-grid-wordmark"
+ ],
+ "directions": [
+  {
+   "id": "warm-lunch",
+   "name": "Warm lunch",
+   "mood": "A kitchen, terracotta, what one amount buys",
+   "theme": "kiln",
+   "pairing": "garden-journal",
+   "family": "soft",
+   "hero": "donation-page-impact",
+   "effect": "scroll-word-highlight",
+   "work": "sticky-split-story",
+   "footer": "footer-newsletter-split"
+  },
+  {
+   "id": "greenhouse-fund",
+   "name": "Greenhouse fund",
+   "mood": "A garden growing, the story beside the picture",
+   "theme": "greenhouse",
+   "pairing": "the-lounge",
+   "family": "soft",
+   "hero": "sticky-split-story",
+   "effect": "parallax-layered-hero",
+   "work": "paper-article-reader",
+   "footer": "footer-sitemap-columns"
+  },
+  {
+   "id": "lokta-seva",
+   "name": "Lokta seva",
+   "mood": "Lokta paper, crimson, a community letter",
+   "theme": "lokta",
+   "pairing": "devanagari",
+   "family": "editorial",
+   "hero": "hero-asymmetric-type-lockup",
+   "effect": "text-marker-highlight-draw",
+   "work": "stats-count-up-band",
+   "footer": "footer-engraved-caravan-strip"
+  },
+  {
+   "id": "night-letter",
+   "name": "Night letter",
+   "mood": "A long letter after dark, one cause, no countdown",
+   "theme": "night-desk",
+   "pairing": "classic-garamond",
+   "family": "editorial",
+   "hero": "editorial-landing-hero",
+   "effect": "text-mask-line-reveal",
+   "work": "testimonials-masonry-wall",
+   "footer": "footer-enterprise-sitemap"
+  },
+  {
+   "id": "field-report",
+   "name": "Field report",
+   "mood": "A report you read, olive paper, the work in the field",
+   "theme": "loam",
+   "pairing": "academic",
+   "family": "quiet",
+   "hero": "paper-article-reader",
+   "effect": "scroll-reading-progress",
+   "work": "newsletter-fold-inline",
+   "footer": "footer-giant-wordmark-reveal"
+  },
+  {
+   "id": "march",
+   "name": "March",
+   "mood": "A poster, two inks, a day people show up",
+   "theme": "festival",
+   "pairing": "brutal-grotesk",
+   "family": "sharp",
+   "hero": "hero-bauhaus-composition",
+   "effect": "kinetic-type-marquee",
+   "work": "newsletter-close-band",
+   "footer": "footer-centered-colophon"
+  },
+  {
+   "id": "marble-trust",
+   "name": "Marble trust",
+   "mood": "A foundation, a brass plaque, the number on the wall",
+   "theme": "marble-hall",
+   "pairing": "monumental",
+   "family": "editorial",
+   "hero": "hero-engraved-moonrise-plate",
+   "effect": "stats-count-up-band",
+   "work": "people-role-list",
+   "footer": "footer-newsletter-split"
+  },
+  {
+   "id": "mutual-aid",
+   "name": "Mutual aid",
+   "mood": "A board of what is needed this week, stamped paper",
+   "theme": "archive",
+   "pairing": "slab-ledger",
+   "family": "editorial",
+   "hero": "hero-swiss-grid-wordmark",
+   "effect": "split-flap-board",
+   "work": "donation-page-impact",
+   "footer": "footer-sitemap-columns"
+  }
+ ]
+}

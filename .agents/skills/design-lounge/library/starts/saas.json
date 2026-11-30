@@ -1,0 +1,113 @@
+{
+ "id": "saas",
+ "surface": "web",
+ "title": "A SaaS site",
+ "kicker": "Product",
+ "blurb": "A tool people subscribe to. One product window, the price, the questions.",
+ "when": "A software product needs a public page. Fog City, because this is SaaS. Atelier Noir is a fashion room, so it loses.",
+ "theme": "fog-city",
+ "pairing": "friendly-saas",
+ "shelf": "website-in-parts",
+ "categories": [
+  "landing",
+  "hero",
+  "features",
+  "pricing",
+  "faq"
+ ],
+ "pieces": [
+  "landing-devtool-dark",
+  "hero-product-window-tilt",
+  "features-tabbed-preview",
+  "pricing-annual-toggle-roll",
+  "faq-two-column-search",
+  "integrations-connect",
+  "mega-menu-product-grid",
+  "navbar-hide-on-scroll",
+  "hamburger-circle-reveal",
+  "hero-split-ui-stack",
+  "testimonials-metric-tabs",
+  "logos-grid-case-hover",
+  "pricing-usage-slider",
+  "faq-category-accordion",
+  "footer-sitemap-columns",
+  "fintech-invoice-builder",
+  "hero-ai-prompt-cycle",
+  "hero-live-browser-card",
+  "hero-asymmetric-type-lockup"
+ ],
+ "directions": [
+  {
+   "id": "ledger-paper",
+   "name": "Ledger paper",
+   "mood": "Money, trust, professional services: the real document is the hero",
+   "theme": "harbour-ledger",
+   "pairing": "lettera",
+   "family": "editorial",
+   "hero": "fintech-invoice-builder",
+   "effect": null,
+   "work": "features-tabbed-preview",
+   "footer": "footer-enterprise-sitemap"
+  },
+  {
+   "id": "calm-cobalt",
+   "name": "Calm cobalt",
+   "mood": "Enterprise IT, security, a team tool that lives in a browser",
+   "theme": "fog-city",
+   "pairing": "swiss-precision",
+   "family": "quiet",
+   "hero": "hero-split-ui-stack",
+   "effect": "features-sticky-scroll-steps",
+   "work": "features-sticky-scroll-steps",
+   "footer": "footer-giant-wordmark-reveal"
+  },
+  {
+   "id": "dev-night",
+   "name": "Dev night",
+   "mood": "Technical, dark, for developers",
+   "theme": "night-desk",
+   "pairing": "developer-docs",
+   "family": "sharp",
+   "hero": "landing-devtool-dark",
+   "effect": "webgl-shader-hero",
+   "work": "bento-feature-grid",
+   "footer": "footer-centered-colophon"
+  },
+  {
+   "id": "lime-engine",
+   "name": "Lime engine",
+   "mood": "AI, infrastructure, fast and expensive",
+   "theme": "circuit",
+   "pairing": "signal-mono",
+   "family": "sharp",
+   "hero": "hero-ai-prompt-cycle",
+   "effect": "spotlight-hover-grid",
+   "work": "features-alternating-rows",
+   "footer": "footer-newsletter-split"
+  },
+  {
+   "id": "butter-tool",
+   "name": "Butter tool",
+   "mood": "Playful, consumer, small teams",
+   "theme": "playroom",
+   "pairing": "indie-maker",
+   "family": "soft",
+   "hero": "hero-live-browser-card",
+   "effect": "stacking-cards-scroll",
+   "work": "stacking-cards-scroll",
+   "footer": "footer-sitemap-columns"
+  },
+  {
+   "id": "printed-saas",
+   "name": "Printed SaaS",
+   "mood": "Editorial, opinionated, founder-led",
+   "theme": "paper-ink",
+   "pairing": "neo-grotesk-mono",
+   "family": "editorial",
+   "hero": "hero-asymmetric-type-lockup",
+   "effect": "text-marker-highlight-draw",
+   "work": "features-tabbed-preview",
+   "footer": "footer-engraved-caravan-strip"
+  }
+ ]
+}
