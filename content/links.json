@@ -70,6 +70,7 @@
     "url": "https://nexbitstudio.webflow.io",
     "name": "Nexbit Studio",
     "category": "components",
+    "pitch": "面向设计工作室和代理公司的 Webflow 网站模板",
     "pros": [
       "页面齐全：作品集、服务、团队、价格方案、用户评价、FAQ",
       "粗体大字的版式，适合做有存在感的工作室官网",
@@ -82,20 +83,31 @@
     ],
     "icon": "/media/link-20261127-rnohv1.png",
     "createdAt": "2026-11-27T07:14:16.686Z",
-    "updatedAt": "2026-11-30T05:56:44.274Z",
-    "pitch": "面向设计工作室和代理公司的 Webflow 网站模板"
+    "updatedAt": "2026-11-30T05:56:44.274Z"
   },
   {
     "id": "20261127-utzp3e",
     "url": "https://shadcnuikit.com",
     "name": "Shadcn UI Kit",
     "category": "components",
-    "pros": [],
-    "tags": [],
+    "pros": [
+      "1070+ 组件、650+ 区块、70+ 现成示例",
+      "18 套后台仪表盘和 17 个 Web 应用模板",
+      "配套 Figma 设计系统，带变量、变体和暗色模式",
+      "基于 Tailwind CSS 和 React，可复制粘贴或用 CLI 安装",
+      "带动效的 bento 卡片和交互插画"
+    ],
+    "tags": [
+      "shadcn/ui",
+      "后台模板",
+      "Tailwind",
+      "Figma"
+    ],
     "icon": "/media/link-20261127-utzp3e.png",
-    "excerpt": "标题：Shadcn UI Kit: Admin Dashboards, UI Blocks, Components & Website Templates\n简介：Shadcn UI Kit is a collection of admin dashboards, website templates, components, UI blocks and Figma UI kit. Built with Tailwind CSS and React. It helps save time by minimizing development time.\nAdmin Dashboards Figma Kit Blocks Components Templates Tools Resources # Build your next admin dashboard, SaaS app, landing page or online store in hours with Shadcn UI Kit. 1,073 0 1 2 3 4 5 6 7 8 9 0 , 0 1 2 3 4 5 6 7 8 9 0 0 1 2 3 4 5 6 7 8 9 0 0 1 2 3 4 5 6 7 8 9 0 components 655 0 1 2 3 4 5 6 7 8 9 0 0 1 2 3 4 5 6 7 8 9 0 0 1 2 3 4 5 6 7 8 9 0 blocks 18 0 1 2 3 4 5 6 7 8 9 0 0 1 2 3 4 5 6 7 8 9 0 admin dashboards 6 0 1 2 3 4 5 6 7 8 9 0 templates # Everything You Need to Ship Your Next Project Admin dashboards, website templates, components, blocks and real-world examples in one kit. Pick what you need and launch in days instead of weeks. # Admin Dashboards and Apps 18 dashboards, 17 web apps and 40+ pages built on shadcn/ui. # Components, Blocks and Examples 1070+ components, 650+ blocks and 70+ ready-to-use examples. # Shadcn UI Kit for Figma Every component, block and dashboard as a Figma design system with variables, variants and dark mode. Design in Figma, ship the same UI in code. Pro plan Unlock every block Button # Beautiful & Functional Website Templates # Admin Dashboard Templates # Hundreds of Production-Ready Blocks & Components # Ready-to-Use UI Illustrations A growing collection of animated bento cards, motion effects, and interactive UI illustrations. Built with shadcn/ui, Motion, and Tailwind CSS. Copy and paste or install via the CLI. # KYC Submitted STEVEN KIRK, LONDON, UK # USD Deposit (ACH) $500,000 FROM J. KIRK # +$500 PYUSD FROM U80A...7D0A # 1,000,000 USDC TO EXTERNAL WALLET CREDIT SCORE # Credit Score Growth # Build with the Kit from Your AI Edi",
-    "inbox": true,
-    "createdAt": "2026-11-27T06:58:17.185Z"
+    "createdAt": "2026-11-27T06:58:17.185Z",
+    "updatedAt": "2026-11-30T05:56:46.638Z",
+    "price": "freemium",
+    "pitch": "基于 shadcn/ui 的后台模板、区块和组件合集，附 Figma 设计稿"
   },
   {
     "id": "20261127-bztilq",
