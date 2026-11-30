@@ -300,7 +300,9 @@
       "type": "video",
       "width": 1440,
       "height": 1440,
-      "duration": 14
+      "duration": 14,
+      "thumb": "/media/20261128-2qlfgl.thumb.webp",
+      "small": "/media/20261128-2qlfgl.small.mp4"
     },
     "source": "https://www.nickstudio.cn/en/one-shape-ui-loop.html?lang=en",
     "note": "14 秒循环动效：一个形状不断变成按钮、加载、音乐播放器、开关、图表、命令面板等 UI 状态。",
