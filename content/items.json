@@ -1,29 +1,40 @@
 [
   {
     "id": "20261130-ktzwqy",
-    "title": "Deleting should be hard to do by accident.",
-    "category": "ui",
-    "note": "作者：ozkan (@ozkanhancioglu)\n采集自「History / X」\n原文：Deleting should be hard to do by accident.",
-    "source": "https://x.com/ozkanhancioglu/status/2126973093071724560",
-    "createdAt": "2026-11-30T00:46:12.125Z",
-    "tags": [],
+    "title": "防误删的删除按钮",
+    "category": "motion",
+    "tags": [
+      "微交互",
+      "按钮动效",
+      "危险操作",
+      "浅色界面"
+    ],
     "media": {
       "src": "/media/20261130-ktzwqy.mp4",
       "type": "video",
       "width": 1080,
       "height": 1080,
-      "duration": 7.6,
       "thumb": "/media/20261130-ktzwqy.thumb.webp",
-      "small": "/media/20261130-ktzwqy.small.mp4"
+      "small": "/media/20261130-ktzwqy.small.mp4",
+      "duration": 7.6
     },
+    "source": "https://x.com/ozkanhancioglu/status/2126973093071724560",
+    "note": "「删除」不该一不小心就点到：这颗删除按钮把防误触做进了按钮自己的交互里，而不是事后弹一个确认框。值得看它怎样用按钮状态的变化告诉用户「再确认一次」。作者 ozkan（@ozkanhancioglu）。",
     "imageUrl": "https://video.twimg.com/amplify_video/2126973062624968704/vid/avc1/1080x1080/M1XUJGM83zn5hEyF.mp4",
-    "inbox": true
+    "createdAt": "2026-11-30T00:46:12.125Z",
+    "updatedAt": "2026-11-30T05:56:25.018Z"
   },
   {
     "id": "20261130-b5sgzd",
-    "title": "\"Split\" is now in our curated free library: Design score: 8.",
+    "title": "Split 服装电商主题首页",
     "category": "interface",
-    "tags": [],
+    "tags": [
+      "网页设计",
+      "电商",
+      "首屏设计",
+      "分屏布局",
+      "极简现代"
+    ],
     "media": {
       "src": "/media/20261130-b5sgzd.mp4",
       "type": "video",
@@ -34,10 +45,11 @@
       "duration": 31.7
     },
     "source": "https://x.com/Website_tmplts/status/2126745545129542077",
-    "note": "作者：Best Website Templates (@Website_tmplts)\n采集自「History / X」\n原文：\"Split\" is now in our curated free library: Design score: 8.45/10 Dev score: 7.70/10 Overall score: 8.07/10 Link: Built with @Shopify by @KrownThemes",
-    "inbox": true,
+    "note": "Krown Themes 为 Shopify 做的服装店主题 Split：首屏左右分屏，左侧大标题配黑色胶囊按钮，右侧整幅模特图；导航极简，留白充足。被 Best Website Templates 收录进免费主题库（设计评分 8.45/10）。",
     "imageUrl": "https://video.twimg.com/ext_tw_video/2126745520127242240/pu/vid/avc1/854x480/cnKeV8G_QDuvsDWx.mp4?tag=12",
-    "createdAt": "2026-11-30T00:46:05.899Z"
+    "createdAt": "2026-11-30T00:46:05.899Z",
+    "color": "#5E6B4E",
+    "updatedAt": "2026-11-30T05:56:25.018Z"
   },
   {
     "id": "20261129-o8aqx8",
@@ -62,9 +74,15 @@
   },
   {
     "id": "20261128-jz1h4i",
-    "title": "Stamp book component",
-    "category": "ui",
-    "tags": [],
+    "title": "集邮册卡片组件",
+    "category": "motion",
+    "tags": [
+      "组件设计",
+      "卡片设计",
+      "微交互",
+      "拟物",
+      "日式插画"
+    ],
     "media": {
       "src": "/media/20261128-jz1h4i.mp4",
       "type": "video",
@@ -75,16 +93,22 @@
       "duration": 22.5
     },
     "source": "https://x.com/AdityaSur11/status/2126322654156050800",
-    "note": "作者：Adi (@AdityaSur11)\n采集自「Home / X」\n原文：Stamp book component",
-    "inbox": true,
+    "note": "一本集邮册做成的卡片组件：封面后面藏着邮票，下方三个色点切换封面颜色。纸张质感和日式邮票插画让一个小组件有了收藏的乐趣。作者 Adi（@AdityaSur11）。",
     "imageUrl": "https://video.twimg.com/amplify_video/2037803953036165120/vid/avc1/1080x1080/TLB9jAiBhUc0-vbf.mp4",
-    "createdAt": "2026-11-28T09:11:31.581Z"
+    "createdAt": "2026-11-28T09:11:31.581Z",
+    "color": "#E2B23C",
+    "updatedAt": "2026-11-30T05:56:25.018Z"
   },
   {
     "id": "20261128-pim3n1",
-    "title": "Verify Email⋆｡°✩",
-    "category": "ui",
-    "tags": [],
+    "title": "「验证邮箱」按钮动效",
+    "category": "motion",
+    "tags": [
+      "微交互",
+      "按钮动效",
+      "胶囊按钮",
+      "暗黑模式"
+    ],
     "media": {
       "src": "/media/20261128-pim3n1.mp4",
       "type": "video",
@@ -94,16 +118,22 @@
       "duration": 12.8
     },
     "source": "https://x.com/wtfdivyansh/status/2126578726364418223",
-    "note": "作者：Divyansh (@wtfdivyansh)\n采集自「Home / X」\n原文：Verify Email⋆｡°✩",
-    "inbox": true,
+    "note": "黑底上一颗「Verify email」胶囊按钮，点下后用按钮自己的变化交代发送的过程，不另外弹提示。作者 Divyansh（@wtfdivyansh）。",
     "imageUrl": "https://video.twimg.com/amplify_video/2126578655166173184/vid/avc1/720x720/LzkA-JJdMpeBQIMQ.mp4?tag=14",
-    "createdAt": "2026-11-28T09:10:58.026Z"
+    "createdAt": "2026-11-28T09:10:58.026Z",
+    "color": "#111111",
+    "updatedAt": "2026-11-30T05:56:25.018Z"
   },
   {
     "id": "20261128-mkug72",
-    "title": "this button has more due diligence than my CA",
-    "category": "ui",
-    "tags": [],
+    "title": "「提交报销」按钮动效",
+    "category": "motion",
+    "tags": [
+      "微交互",
+      "按钮动效",
+      "胶囊按钮",
+      "金额展示"
+    ],
     "media": {
       "src": "/media/20261128-mkug72.mp4",
       "type": "video",
@@ -114,16 +144,23 @@
       "duration": 6.8
     },
     "source": "https://x.com/kshvbgde/status/2126561365318066473",
-    "note": "作者：keshav (@kshvbgde)\n采集自「Home / X」\n原文：this button has more due diligence than my CA",
-    "inbox": true,
+    "note": "按钮里直接带上金额（Submit expense ₹4,820），提交的确认都在按钮里完成；作者调侃它「比我的会计还谨慎」。适合参考付款、提交类操作怎样用几步小动画给出确认感。作者 keshav（@kshvbgde）。",
     "imageUrl": "https://video.twimg.com/amplify_video/2126560082620268544/vid/avc1/1256x1256/C0IT5La2FO_o8RZr.mp4",
-    "createdAt": "2026-11-28T09:08:07.589Z"
+    "createdAt": "2026-11-28T09:08:07.589Z",
+    "color": "#1C1C1E",
+    "updatedAt": "2026-11-30T05:56:25.018Z"
   },
   {
     "id": "20261128-k0a8lz",
-    "title": "this jacket store has no product grid 🤯 the jackets spin in",
+    "title": "夹克在环上旋转的服装网站",
     "category": "interface",
-    "tags": [],
+    "tags": [
+      "网页设计",
+      "电商",
+      "产品展示",
+      "3D",
+      "交互网站"
+    ],
     "media": {
       "src": "/media/20261128-k0a8lz.mp4",
       "type": "video",
@@ -134,10 +171,11 @@
       "duration": 6.3
     },
     "source": "https://x.com/viktoroddy/status/2126466135470338404",
-    "note": "作者：Viktor Oddy (@viktoroddy)\n采集自「Home / X」\n原文：this jacket store has no product grid 🤯 the jackets spin in a ring, and the one you pick shows up on a model next to it it's a real working website you can click through, not a video",
-    "inbox": true,
+    "note": "没有商品网格：夹克排成一圈旋转，选中的一件同时穿到右侧模特身上，而且是能点的真网站。用空间排布代替列表，挑选变成了把玩。作者 Viktor Oddy（@viktoroddy）。",
     "imageUrl": "https://video.twimg.com/amplify_video/2126466001546137600/vid/avc1/1440x810/yEiiq6WqXYAb9P7X.mp4",
-    "createdAt": "2026-11-28T06:07:15.562Z"
+    "createdAt": "2026-11-28T06:07:15.562Z",
+    "color": "#3A4048",
+    "updatedAt": "2026-11-30T05:56:25.018Z"
   },
   {
     "id": "20261128-2qlfgl",
@@ -162,9 +200,15 @@
   },
   {
     "id": "20261128-ebgzaz",
-    "title": "A non minimalist dashboard",
+    "title": "Flowline 冲刺看板仪表盘",
     "category": "ui",
-    "tags": [],
+    "tags": [
+      "仪表盘",
+      "数据展示",
+      "看板",
+      "卡片设计",
+      "浅色界面"
+    ],
     "media": {
       "src": "/media/20261128-ebgzaz.mp4",
       "type": "video",
@@ -175,16 +219,22 @@
       "duration": 13
     },
     "source": "https://x.com/seanaiux/status/2126369964320084049",
-    "note": "作者：Sean Galt (@seanaiux)\n采集自「Home / X」\n原文：A non minimalist dashboard",
-    "inbox": true,
+    "note": "一个「不极简」的仪表盘：顶部三张指标卡带迷你图表，下面三列看板卡片带进度条和彩色标签，信息密而不乱，靠统一的卡片和细线分隔撑住层级。作者 Sean Galt（@seanaiux）。",
     "imageUrl": "https://video.twimg.com/amplify_video/2126313104074215424/vid/avc1/1440x900/RXOQG_t-GfU9U_J3.mp4",
-    "createdAt": "2026-11-28T03:01:27.281Z"
+    "createdAt": "2026-11-28T03:01:27.281Z",
+    "color": "#E5533C",
+    "updatedAt": "2026-11-30T05:56:25.018Z"
   },
   {
     "id": "20261127-a1rzy6",
-    "title": "看点丝滑小动画吧",
-    "category": "ui",
-    "tags": [],
+    "title": "「4 routines are listening」录音助手动效",
+    "category": "motion",
+    "tags": [
+      "移动端UI",
+      "微交互",
+      "浅色界面",
+      "底部导航栏"
+    ],
     "media": {
       "src": "/media/20261127-a1rzy6.mp4",
       "type": "video",
@@ -195,16 +245,23 @@
       "duration": 4.7
     },
     "source": "https://x.com/ktiays/status/2125866738202100123",
-    "note": "作者：ktiays (@ktiays)\n采集自「Home / X」\n原文：看点丝滑小动画吧",
-    "inbox": true,
+    "note": "录音时的状态卡片：一排小图标表示正在「听」的几个例程，底部悬浮栏放停止按钮；动画很短，却交代清楚了后台在做什么。作者 ktiays（@ktiays）。",
     "imageUrl": "https://video.twimg.com/amplify_video/2125866699060834304/vid/avc1/720x1400/sk1m00JckaKJuDQ1.mp4?tag=14",
-    "createdAt": "2026-11-27T07:26:33.985Z"
+    "createdAt": "2026-11-27T07:26:33.985Z",
+    "color": "#EEE9E2",
+    "updatedAt": "2026-11-30T05:56:25.018Z"
   },
   {
     "id": "20261127-bvw1g4",
-    "title": "Had way too much fun building this vinyl shop watch with sou",
+    "title": "能拖音高的黑胶唱片店网站",
     "category": "interface",
-    "tags": [],
+    "tags": [
+      "网页设计",
+      "交互网站",
+      "拟物",
+      "音乐",
+      "声音交互"
+    ],
     "media": {
       "src": "/media/20261127-bvw1g4.mp4",
       "type": "video",
@@ -215,10 +272,11 @@
       "duration": 20
     },
     "source": "https://x.com/abhay8769/status/2126186253783830748",
-    "note": "作者：abhay solanki (@abhay8769)\n采集自「Home / X」\n原文：Had way too much fun building this vinyl shop watch with sound on 🔊 pull a record from the shelf, drop the needle, and drag the pitch fader - it slows down both the spinning vinyl and the real audio.",
-    "inbox": true,
+    "note": "一整面墙的唱片按书脊排开，抽出一张、放下唱针就能播放，拖动音高推子时唱片转速和真实音频一起变慢；把实物的操作搬进了网页。屏幕录自 prettysites.io 的 lockgroove。作者 abhay solanki（@abhay8769）。",
     "imageUrl": "https://video.twimg.com/amplify_video/2126171728414130176/vid/avc1/1280x720/phZw-w6hz-_rCAuH.mp4",
-    "createdAt": "2026-11-27T07:16:45.074Z"
+    "createdAt": "2026-11-27T07:16:45.074Z",
+    "color": "#6B4A2B",
+    "updatedAt": "2026-11-30T05:56:25.018Z"
   },
   {
     "id": "20261127-205y8k",
