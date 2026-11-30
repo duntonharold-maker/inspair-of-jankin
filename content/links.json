@@ -50,6 +50,7 @@
     "url": "https://bestdesignsonx.com",
     "name": "Best Designs on X.com",
     "category": "inspiration",
+    "pitch": "从 X 上挑出来的优秀设计作品合集",
     "pros": [
       "每小时更新",
       "人工挑选，来自 X 上的设计师和创作者",
@@ -62,20 +63,27 @@
     ],
     "icon": "/media/link-20261128-61kqoa.png",
     "createdAt": "2026-11-28T09:08:42.012Z",
-    "updatedAt": "2026-11-30T05:56:41.657Z",
-    "pitch": "从 X 上挑出来的优秀设计作品合集"
+    "updatedAt": "2026-11-30T05:56:41.657Z"
   },
   {
     "id": "20261127-rnohv1",
     "url": "https://nexbitstudio.webflow.io",
     "name": "Nexbit Studio",
-    "category": "learn",
-    "pros": [],
-    "tags": [],
+    "category": "components",
+    "pros": [
+      "页面齐全：作品集、服务、团队、价格方案、用户评价、FAQ",
+      "粗体大字的版式，适合做有存在感的工作室官网",
+      "基于 Webflow，可直接在可视化编辑器里修改"
+    ],
+    "tags": [
+      "Webflow",
+      "网站模板",
+      "工作室官网"
+    ],
     "icon": "/media/link-20261127-rnohv1.png",
-    "excerpt": "标题：Nexbit Studio - Webflow HTML website template\n简介：Nexbit Studio is a modern Webflow template designed for creative studios, agencies, startups, and digital businesses seeking a bold online presence.\n# NEXBIT # STUDIO 8+ years experience in digital design, ui/ux, and brand strategy. worked with startups, saas products. From early-stage startups to growing companies, we partner closely with teams to design experiences that feel intuitive, purposeful, and built for long-term growth. we work as an extension of your team, not just a service provider. # SELECTED WORKS # ARCLUNE # QUANTIS # VEXORA # ZENTROVA # STUDIO SERVICES # Web Design We design purposeful websites that turn attention into action. From positioning and interaction, every detail is crafted to memorable digital experience. # Mobile App Design Our mobile app designs prioritize user engagement, combining intuitive interfaces with robust functionality to ensure seamless experiences across devices. # Brand Identity We build strong brand identities that resonate with your audience, from logo design to comprehensive brand guidelines, ensuring consistency across all platforms. # CREATIVE MINDS # PRICING PLANS # Professional Package Designed for growing businesses that need advanced features, reliable support, and greater flexibility to scale. # $6,500 All Basic Package features SEO optimization Enhanced security features Social media integration Five revision rounds 24/7 customer support # Enterprise Package Tailored for large organizations requiring comprehensive solutions and advanced customization. # $8,500 All Professional Package features Advanced analytics and reporting Custom API development Unlimited revision rounds Onboarding and training sessions Dedicated account manager # USER REVIEWS # QUESTIONS & ANSWE",
-    "inbox": true,
-    "createdAt": "2026-11-27T07:14:16.686Z"
+    "createdAt": "2026-11-27T07:14:16.686Z",
+    "updatedAt": "2026-11-30T05:56:44.274Z",
+    "pitch": "面向设计工作室和代理公司的 Webflow 网站模板"
   },
   {
     "id": "20261127-utzp3e",
