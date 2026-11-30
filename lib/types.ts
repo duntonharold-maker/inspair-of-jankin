@@ -127,3 +127,57 @@ export const LinkSchema = z.object({
   updatedAt: z.string().optional(),
 });
 export type Link = z.infer<typeof LinkSchema>;
+
+/** The shelf (/shelf): study methods, my own articles and AI tutorials, each one article. */
+export const SHELF_KINDS = ["writing", "method", "tutorial"] as const;
+export type ShelfKind = (typeof SHELF_KINDS)[number];
+export const SHELF_LABEL: Record<ShelfKind, string> = { writing: "我的文章", method: "学习方法", tutorial: "AI 教程" };
+export const SHELF_LEVELS = ["入门", "进阶"] as const;
+
+export const PostImageSchema = z.object({
+  /** Public path, e.g. /media/20261130-k3x9qa-s1a2b.webp */
+  src: z.string(),
+  width: z.number().int().positive().optional(),
+  height: z.number().int().positive().optional(),
+  /** An 800px wide copy, for screens that don't need the whole file. */
+  thumb: z.string().optional(),
+});
+export type PostImage = z.infer<typeof PostImageSchema>;
+
+/**
+ * One article on the shelf. A post is made from exactly one link (`url`): two posts never become one,
+ * even when they cover the same thing; what both quote goes in `refs`. My own articles have no link.
+ */
+export const PostSchema = z.object({
+  id: z.string(),
+  kind: z.enum(SHELF_KINDS),
+  /** The problem it solves, as the reader would put it, e.g. 「跟 AI 说『做简洁一点』，界面还是又乱又花」. */
+  title: z.string(),
+  /** One line under the title in the list: what it gives, e.g. 「五条前端规范，写进 DESIGN.md」. */
+  summary: z.string().optional(),
+  /** The standfirst under the article's title. */
+  dek: z.string().optional(),
+  /** The one link this post is made from. */
+  url: z.string().optional(),
+  /** Who made it, e.g. 「Leo（@double_burger_2）」. */
+  author: z.string().optional(),
+  /** What it is: 图解, 卡片, 文章, 长文, 视频, 课程… */
+  format: z.string().optional(),
+  level: z.enum(SHELF_LEVELS).optional(),
+  tags: z.array(z.string()).default([]),
+  /** When it was published, YYYY-MM-DD. */
+  date: z.string().optional(),
+  /** The article itself, in the shelf's markdown (lib/markdown.ts). Without it the list opens `url`. */
+  body: z.string().optional(),
+  /** The pictures the body shows. */
+  images: z.array(PostImageSchema).default([]),
+  /** The article's main button: a prompt or a spec, ready to paste. */
+  copy: z.object({ label: z.string(), text: z.string() }).optional(),
+  /** Originals the post quotes or is built on, listed under 出处 as 引用原文. */
+  refs: z.array(z.object({ name: z.string(), url: z.string(), note: z.string().optional() })).default([]),
+  /** A method's steps, shown on its card. */
+  steps: z.array(z.string()).default([]),
+  createdAt: z.string(),
+  updatedAt: z.string().optional(),
+});
+export type Post = z.infer<typeof PostSchema>;

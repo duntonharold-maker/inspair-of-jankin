@@ -2,7 +2,7 @@ import { ArrowUpRight } from "lucide-react";
 import Mark from "./Mark";
 import type { Site } from "@/lib/types";
 
-export default function Footer({ site, repoUrl }: { site: Site; repoUrl?: string }) {
+export default function Footer({ site, repoUrl, current }: { site: Site; repoUrl?: string; current?: "shelf" }) {
   return (
     <footer className="footer">
       <div className="footer-top">
@@ -24,6 +24,10 @@ export default function Footer({ site, repoUrl }: { site: Site; repoUrl?: string
           </div>
           <div>
             <h2>更多</h2>
+            {/* the shelf's only way in */}
+            <a href="/shelf" aria-current={current === "shelf" ? "page" : undefined}>
+              书架
+            </a>
             {repoUrl && (
               <a href={repoUrl} target="_blank" rel="noopener noreferrer">
                 GitHub

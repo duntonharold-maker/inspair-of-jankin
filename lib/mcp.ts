@@ -20,6 +20,7 @@ import {
   upsertCategory,
 } from "./ops";
 import { LinkFields, LinkUpdate, addLink, deleteLinks, searchLinks, updateLink, upsertLinkCategory } from "./links";
+import { PostFields, PostUpdate, addPost, deletePosts, searchPosts, updatePost } from "./shelf";
 import { getStore } from "./store";
 import { picturesOf, type Item } from "./types";
 
@@ -43,6 +44,18 @@ Websites worth keeping (the /links page, separate from the pictures; never on th
   freemium / paid) and a few tags — all in Chinese, product names kept. Look at the site first (fetch the
   page) so the strengths are true; the user's own words go in "note".
 - update_link changes one; search_links finds them; delete_links removes them (confirm first).
+
+The shelf (/shelf, 书架: study methods, the user's own articles, AI tutorials; reached from the footer only):
+the user pastes links into the chat and each becomes an article.
+- ONE LINK IS ONE ARTICLE. Every link pasted becomes its own post, never merged with another, even when
+  two posts cover the same thing or quote the same original. What they quote goes in "refs" of each.
+- Read the whole source first (an X post: its text and every picture; fetch the page), then add_post:
+  kind, a title that names the reader's problem (not the source's title), a one-line summary, a dek, the
+  url, author, format, date, and the body written from what the source actually says, in Chinese, with the
+  source's own pictures under the sections they explain. A prompt or spec the reader came for goes in a
+  copy block in the body and in "copy". Show the user the result's page.
+- search_posts finds posts, get_post reads one whole, update_post changes one, delete_posts removes
+  posts (confirm first).
 
 Sets (several pictures of one design in one item): search results show "pictures" when there is more
 than one; view_items with all_pictures: true shows each. group_items makes one set of several items (the
@@ -486,6 +499,96 @@ export function registerTools(server: McpServer, ctx: Ctx) {
     ({ ids }) =>
       guard(async () => {
         const { result } = await deleteLinks(ids);
+        return { ...result, note: liveNote() };
+      }),
+  );
+
+  const pageOf = (id: string) => `${ctx.origin}/shelf/${id}`;
+  const postBrief = ({ body: _b, images, copy, ...p }: Awaited<ReturnType<typeof addPost>>["result"]) => ({
+    ...p,
+    pictures: images.length,
+    ...(copy ? { copy_label: copy.label } : {}),
+    page: p.url && !_b ? p.url : pageOf(p.id),
+  });
+
+  server.registerTool(
+    "add_post",
+    {
+      title: "Put an article on the shelf",
+      description:
+        "Adds one article to the shelf (/shelf) from one link the user pasted. One link is one article: never combine two links into one post, and a link already on the shelf is refused. Pictures in the body are downloaded and kept on the site.",
+      inputSchema: PostFields.strict(),
+      annotations: { readOnlyHint: false, destructiveHint: false },
+    },
+    (args) =>
+      guard(async () => {
+        const { result } = await addPost(args);
+        return { added: postBrief(result), note: liveNote() };
+      }),
+  );
+
+  server.registerTool(
+    "update_post",
+    {
+      title: "Change a shelf article",
+      description:
+        "Changes an article on the shelf: only the fields passed change (an empty string clears a line of text, copy: null removes the main button; tags, refs and steps replace the lists; a new body replaces the whole article — get_post first to edit it).",
+      inputSchema: PostUpdate,
+      annotations: { readOnlyHint: false, destructiveHint: false },
+    },
+    (args) =>
+      guard(async () => {
+        const { result } = await updatePost(args);
+        return { updated: postBrief(result), note: liveNote() };
+      }),
+  );
+
+  server.registerTool(
+    "get_post",
+    {
+      title: "Read a shelf article",
+      description: "Returns one article of the shelf whole, with its body, pictures and copy text.",
+      inputSchema: z.object({ id: z.string() }).strict(),
+      annotations: { readOnlyHint: true },
+    },
+    ({ id }) =>
+      guard(async () => {
+        const post = (await getStore().read()).posts.find((p) => p.id === id);
+        if (!post) throw new Error(`No post with id "${id}".`);
+        return { ...post, page: pageOf(post.id) };
+      }),
+  );
+
+  server.registerTool(
+    "search_posts",
+    {
+      title: "Search the shelf",
+      description: "Searches the shelf's articles by text (title, summary, link, author, tags, body) and kind.",
+      inputSchema: z.object({
+        query: z.string().optional(),
+        kind: PostFields.shape.kind.optional(),
+        limit: z.number().int().min(1).max(100).optional(),
+      }).strict(),
+      annotations: { readOnlyHint: true },
+    },
+    (q) =>
+      guard(async () => {
+        const out = searchPosts(await getStore().read(), q);
+        return { total: out.total, posts: out.posts.map(postBrief) };
+      }),
+  );
+
+  server.registerTool(
+    "delete_posts",
+    {
+      title: "Take articles off the shelf",
+      description: "Permanently removes articles from the shelf, with their pictures. Confirm with the user before calling.",
+      inputSchema: z.object({ ids: z.array(z.string()).min(1).max(100) }).strict(),
+      annotations: { readOnlyHint: false, destructiveHint: true },
+    },
+    ({ ids }) =>
+      guard(async () => {
+        const { result } = await deletePosts(ids);
         return { ...result, note: liveNote() };
       }),
   );
