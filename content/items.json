@@ -1,10 +1,155 @@
 [
   {
+    "id": "20261201-azqqij",
+    "tags": [
+      "PPT 版式",
+      "极简",
+      "米白底",
+      "珊瑚橘",
+      "编号系统",
+      "版式设计",
+      "教育",
+      "网格对齐"
+    ],
+    "title": "Today's Lesson 极简教学 PPT 版式",
+    "category": "slides",
+    "model": "MiriCanvas · Beige Minimalist Education Guide",
+    "source": "https://www.miricanvas.com/v2/en/design2/ceb181bc-e0bd-408a-8612-96adb8d7c5d7?templateIdx=OTg2NDk4",
+    "note": "17 页的教学演示模板，封面是整套的拼版，组里按顺序是每一页的原图。\n\n值得留的是它那套贯穿全场的框架：每页顶部都是同一条细线，线上左边分类标签、右边日期，全大写、字距拉开；每页底部也是同一条线，线下左边作者名（珊瑚橘）加全大写职务和一个箭头，右下角一个巨大的浅灰页码，只有封面那个 01 是珊瑚橘。十七页换的只是中间那块内容，壳子一动不动，所以整套看起来像一本书而不是一叠散页。\n\n内容块的做法也很克制：三件事就是三个浅灰圆圈配图标，四件事就是 2×2，步骤就是三条浅灰长条加右端箭头，对比就是左右两个圆圈。编号一律用珊瑚橘的 01 / 02 / 03 起头，正文灰黑小字，字号只有三档。图片全部黑白，彩色只留给那一个橘。\n\n配色：米白 #F5F3EF 打底，近黑写字，珊瑚橘 #E24C2D 只做编号、作者名和引号。和站上的配色逻辑几乎是一套。",
+    "color": "#E24C2D",
+    "media": {
+      "src": "/media/20261201-azqqij.webp",
+      "type": "image",
+      "width": 3800,
+      "height": 4370,
+      "thumb": "/media/20261201-azqqij.thumb.webp"
+    },
+    "gallery": [
+      {
+        "src": "/media/20261201-azqqij-p9cd2.webp",
+        "type": "image",
+        "width": 1280,
+        "height": 720,
+        "thumb": "/media/20261201-azqqij-p9cd2.thumb.webp"
+      },
+      {
+        "src": "/media/20261201-azqqij-p26ad.webp",
+        "type": "image",
+        "width": 1280,
+        "height": 720,
+        "thumb": "/media/20261201-azqqij-p26ad.thumb.webp"
+      },
+      {
+        "src": "/media/20261201-azqqij-p30c8.webp",
+        "type": "image",
+        "width": 1280,
+        "height": 720,
+        "thumb": "/media/20261201-azqqij-p30c8.thumb.webp"
+      },
+      {
+        "src": "/media/20261201-azqqij-p0124.webp",
+        "type": "image",
+        "width": 1280,
+        "height": 720,
+        "thumb": "/media/20261201-azqqij-p0124.thumb.webp"
+      },
+      {
+        "src": "/media/20261201-azqqij-p28ad.webp",
+        "type": "image",
+        "width": 1280,
+        "height": 720,
+        "thumb": "/media/20261201-azqqij-p28ad.thumb.webp"
+      },
+      {
+        "src": "/media/20261201-azqqij-pad8b.webp",
+        "type": "image",
+        "width": 1280,
+        "height": 720,
+        "thumb": "/media/20261201-azqqij-pad8b.thumb.webp"
+      },
+      {
+        "src": "/media/20261201-azqqij-p1835.webp",
+        "type": "image",
+        "width": 1280,
+        "height": 720,
+        "thumb": "/media/20261201-azqqij-p1835.thumb.webp"
+      },
+      {
+        "src": "/media/20261201-azqqij-p1349.webp",
+        "type": "image",
+        "width": 1280,
+        "height": 720,
+        "thumb": "/media/20261201-azqqij-p1349.thumb.webp"
+      },
+      {
+        "src": "/media/20261201-azqqij-p6c25.webp",
+        "type": "image",
+        "width": 1280,
+        "height": 720,
+        "thumb": "/media/20261201-azqqij-p6c25.thumb.webp"
+      },
+      {
+        "src": "/media/20261201-azqqij-p73d6.webp",
+        "type": "image",
+        "width": 1280,
+        "height": 720,
+        "thumb": "/media/20261201-azqqij-p73d6.thumb.webp"
+      },
+      {
+        "src": "/media/20261201-azqqij-p67f7.webp",
+        "type": "image",
+        "width": 1280,
+        "height": 720,
+        "thumb": "/media/20261201-azqqij-p67f7.thumb.webp"
+      },
+      {
+        "src": "/media/20261201-azqqij-pf09a.webp",
+        "type": "image",
+        "width": 1280,
+        "height": 720,
+        "thumb": "/media/20261201-azqqij-pf09a.thumb.webp"
+      },
+      {
+        "src": "/media/20261201-azqqij-p2bf7.webp",
+        "type": "image",
+        "width": 1280,
+        "height": 720,
+        "thumb": "/media/20261201-azqqij-p2bf7.thumb.webp"
+      },
+      {
+        "src": "/media/20261201-azqqij-pd609.webp",
+        "type": "image",
+        "width": 1280,
+        "height": 720,
+        "thumb": "/media/20261201-azqqij-pd609.thumb.webp"
+      },
+      {
+        "src": "/media/20261201-azqqij-p5989.webp",
+        "type": "image",
+        "width": 1280,
+        "height": 720,
+        "thumb": "/media/20261201-azqqij-p5989.thumb.webp"
+      },
+      {
+        "src": "/media/20261201-azqqij-p773c.webp",
+        "type": "image",
+        "width": 1280,
+        "height": 720,
+        "thumb": "/media/20261201-azqqij-p773c.thumb.webp"
+      },
+      {
+        "src": "/media/20261201-azqqij-pfd48.webp",
+        "type": "image",
+        "width": 1280,
+        "height": 720,
+        "thumb": "/media/20261201-azqqij-pfd48.thumb.webp"
+      }
+    ],
+    "createdAt": "2026-12-01T03:50:31.419Z"
+  },
+  {
     "id": "20261201-f2rgoe",
     "title": "Beige Red Minimalistic Apartment Design Presentation",
-    "note": "采集自「Beige Red Minimalistic Apartment Design Presentation」",
-    "source": "https://www.pinterest.com/pin/262968065738458566/",
-    "createdAt": "2026-12-01T03:34:03.812Z",
     "category": "",
     "tags": [],
     "media": {
@@ -14,8 +159,11 @@
       "height": 1500,
       "thumb": "/media/20261201-f2rgoe.thumb.webp"
     },
+    "source": "https://www.pinterest.com/pin/262968065738458566/",
+    "note": "采集自「Beige Red Minimalistic Apartment Design Presentation」",
+    "inbox": true,
     "imageUrl": "https://i.pinimg.com/originals/b4/e7/88/b4e7888a7a7c8d26f91104cf9380454a.jpg",
-    "inbox": true
+    "createdAt": "2026-12-01T03:34:03.812Z"
   },
   {
     "id": "20261130-usd10w",
