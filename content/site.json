@@ -24,11 +24,6 @@
       "label": "UI 设计"
     },
     {
-      "id": "icon",
-      "name": "Icons",
-      "label": "图标"
-    },
-    {
       "id": "motion",
       "name": "Motion",
       "label": "动效"

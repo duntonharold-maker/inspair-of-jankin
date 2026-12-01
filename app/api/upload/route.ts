@@ -2,7 +2,7 @@
  * File upload for agents with a shell (and for scripts / iOS Shortcuts).
  *
  *   curl -F token=<from prepare_upload> -F file=@shot.png https://<site>/api/upload
- *   curl -H "Authorization: Bearer $MCP_SECRET" -F 'meta={"title":"…","category":"icon"}' -F file=@icon.svg https://<site>/api/upload
+ *   curl -H "Authorization: Bearer $MCP_SECRET" -F 'meta={"title":"…","category":"ui"}' -F file=@icon.svg https://<site>/api/upload
  */
 import { isAuthorized, readUploadToken } from "@/lib/auth";
 import { ingest } from "@/lib/media";
