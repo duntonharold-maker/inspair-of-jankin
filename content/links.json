@@ -1,5 +1,29 @@
 [
   {
+    "id": "20261201-stvi0u",
+    "url": "https://sleek.design",
+    "name": "Sleek",
+    "category": "ai",
+    "pitch": "用 AI 设计 iOS / Android App 界面的工具，一句话或一份需求就能出整套屏幕",
+    "pros": [
+      "一句话、一份需求文档或一张参考截图都能开始，先定字体和配色，再规划要哪些屏幕",
+      "每个 App 生成专属风格，整套屏幕风格统一，也能一次出几种风格对比",
+      "可以手动改任意屏幕，或在对话里让它改",
+      "每屏都能导出 React + Tailwind 或纯 HTML，也能直接粘进 Figma 成为可编辑图层",
+      "自动写好给 Claude Code、Cursor、Codex 的搭建提示词；Pro 版有 REST API，能让编程智能体直接调用它设计"
+    ],
+    "price": "freemium",
+    "tags": [
+      "AI 设计",
+      "移动端UI",
+      "App 设计",
+      "导出代码",
+      "Figma"
+    ],
+    "icon": "/media/link-20261201-stvi0u.png",
+    "createdAt": "2026-12-01T03:25:46.580Z"
+  },
+  {
     "id": "20261130-y530id",
     "url": "https://www.scrolltide.co",
     "name": "Scrolltide",
@@ -90,6 +114,7 @@
     "url": "https://shadcnuikit.com",
     "name": "Shadcn UI Kit",
     "category": "components",
+    "pitch": "基于 shadcn/ui 的后台模板、区块和组件合集，附 Figma 设计稿",
     "pros": [
       "1070+ 组件、650+ 区块、70+ 现成示例",
       "18 套后台仪表盘和 17 个 Web 应用模板",
@@ -97,6 +122,7 @@
       "基于 Tailwind CSS 和 React，可复制粘贴或用 CLI 安装",
       "带动效的 bento 卡片和交互插画"
     ],
+    "price": "freemium",
     "tags": [
       "shadcn/ui",
       "后台模板",
@@ -105,9 +131,7 @@
     ],
     "icon": "/media/link-20261127-utzp3e.png",
     "createdAt": "2026-11-27T06:58:17.185Z",
-    "updatedAt": "2026-11-30T05:56:46.638Z",
-    "price": "freemium",
-    "pitch": "基于 shadcn/ui 的后台模板、区块和组件合集，附 Figma 设计稿"
+    "updatedAt": "2026-11-30T05:56:46.638Z"
   },
   {
     "id": "20261127-bztilq",
