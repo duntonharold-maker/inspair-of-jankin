@@ -1,6 +1,28 @@
 [
   {
+    "id": "20261201-vrt96j",
+    "tags": [
+      "动效",
+      "网页设计",
+      "移动端UI",
+      "微交互"
+    ],
+    "title": "Dark motion shot gallery — Framewell micro-interaction library",
+    "category": "motion",
+    "source": "https://www.designlounge.live/p/motion-shot-gallery-dark",
+    "note": "深色微交互动效画廊：24 张手机截图卡片，每张 3 秒循环一个微交互，只有 60% 进入视口时才播放；可按手势/模式/效果筛选。",
+    "media": {
+      "src": "/media/20261201-vrt96j.webp",
+      "type": "image",
+      "width": 640,
+      "height": 400
+    },
+    "createdAt": "2026-12-01T13:11:23.818Z"
+  },
+  {
     "id": "20261201-azqqij",
+    "title": "Today's Lesson 极简教学 PPT 版式",
+    "category": "slides",
     "tags": [
       "PPT 版式",
       "极简",
@@ -11,12 +33,6 @@
       "教育",
       "网格对齐"
     ],
-    "title": "Today's Lesson 极简教学 PPT 版式",
-    "category": "slides",
-    "model": "MiriCanvas · Beige Minimalist Education Guide",
-    "source": "https://www.miricanvas.com/v2/en/design2/ceb181bc-e0bd-408a-8612-96adb8d7c5d7?templateIdx=OTg2NDk4",
-    "note": "17 页的教学演示模板，封面是整套的拼版，组里按顺序是每一页的原图。\n\n值得留的是它那套贯穿全场的框架：每页顶部都是同一条细线，线上左边分类标签、右边日期，全大写、字距拉开；每页底部也是同一条线，线下左边作者名（珊瑚橘）加全大写职务和一个箭头，右下角一个巨大的浅灰页码，只有封面那个 01 是珊瑚橘。十七页换的只是中间那块内容，壳子一动不动，所以整套看起来像一本书而不是一叠散页。\n\n内容块的做法也很克制：三件事就是三个浅灰圆圈配图标，四件事就是 2×2，步骤就是三条浅灰长条加右端箭头，对比就是左右两个圆圈。编号一律用珊瑚橘的 01 / 02 / 03 起头，正文灰黑小字，字号只有三档。图片全部黑白，彩色只留给那一个橘。\n\n配色：米白 #F5F3EF 打底，近黑写字，珊瑚橘 #E24C2D 只做编号、作者名和引号。和站上的配色逻辑几乎是一套。",
-    "color": "#E24C2D",
     "media": {
       "src": "/media/20261201-azqqij.webp",
       "type": "image",
@@ -145,6 +161,10 @@
         "thumb": "/media/20261201-azqqij-pfd48.thumb.webp"
       }
     ],
+    "model": "MiriCanvas · Beige Minimalist Education Guide",
+    "source": "https://www.miricanvas.com/v2/en/design2/ceb181bc-e0bd-408a-8612-96adb8d7c5d7?templateIdx=OTg2NDk4",
+    "note": "17 页的教学演示模板，封面是整套的拼版，组里按顺序是每一页的原图。\n\n值得留的是它那套贯穿全场的框架：每页顶部都是同一条细线，线上左边分类标签、右边日期，全大写、字距拉开；每页底部也是同一条线，线下左边作者名（珊瑚橘）加全大写职务和一个箭头，右下角一个巨大的浅灰页码，只有封面那个 01 是珊瑚橘。十七页换的只是中间那块内容，壳子一动不动，所以整套看起来像一本书而不是一叠散页。\n\n内容块的做法也很克制：三件事就是三个浅灰圆圈配图标，四件事就是 2×2，步骤就是三条浅灰长条加右端箭头，对比就是左右两个圆圈。编号一律用珊瑚橘的 01 / 02 / 03 起头，正文灰黑小字，字号只有三档。图片全部黑白，彩色只留给那一个橘。\n\n配色：米白 #F5F3EF 打底，近黑写字，珊瑚橘 #E24C2D 只做编号、作者名和引号。和站上的配色逻辑几乎是一套。",
+    "color": "#E24C2D",
     "createdAt": "2026-12-01T03:50:31.419Z"
   },
   {
