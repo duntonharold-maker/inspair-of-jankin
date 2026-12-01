@@ -2,6 +2,7 @@
  * The shelf's article format: a small markdown, read line by line. Nothing in it becomes raw HTML.
  *
  *   ## 小标题                      starts a section
+ *   ### 小标题                     a heading inside a section
  *   正文，**加粗**、`代码`、[链接](https://…)
  *   - 条目                         a list
  *   1. 条目                        numbered steps
@@ -15,6 +16,7 @@
 
 export type Block =
   | { t: "h2"; text: string }
+  | { t: "h3"; text: string }
   | { t: "p"; text: string }
   | { t: "ul" | "ol" | "ban"; items: string[] }
   | { t: "spec"; rows: [string, string][] }
@@ -61,6 +63,11 @@ export function parseBlocks(md: string): Block[] {
       i++;
       continue;
     }
+    if (line.startsWith("### ")) {
+      out.push({ t: "h3", text: line.slice(4).trim() });
+      i++;
+      continue;
+    }
     const img = line.match(IMG);
     if (img) {
       out.push({ t: "img", alt: img[1].trim(), src: img[2], small: img[3]?.trim() === "small" });
@@ -95,7 +102,7 @@ export function parseBlocks(md: string): Block[] {
     i++;
     while (i < lines.length) {
       const l = lines[i].trim();
-      if (!l || l.startsWith("```") || l.startsWith("## ") || l.startsWith(">") || l.startsWith("!- ") || /^[-*]\s+/.test(l) || OL.test(l) || IMG.test(l) || l.includes(" :: ")) break;
+      if (!l || l.startsWith("```") || l.startsWith("## ") || l.startsWith("### ") || l.startsWith(">") || l.startsWith("!- ") || /^[-*]\s+/.test(l) || OL.test(l) || IMG.test(l) || l.includes(" :: ")) break;
       para.push(l);
       i++;
     }

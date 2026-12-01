@@ -16,6 +16,7 @@ const text = (max: number) => z.string().trim().max(max);
 
 export const BODY_HELP = `The article, in Chinese, in this small markdown (no HTML):
 ## 小标题 — starts a section; write the sections around what the reader gets, not the source's layout
+### 小标题 — a heading inside a section, e.g. one item of a list of patterns
 plain paragraphs, with **加粗**, \`代码\` and [文字](https://…)
 - 条目 — a list;  1. 条目 — numbered steps;  !- 条目 — things not to do
 名称 :: 说明 — one row of a parameter table per line

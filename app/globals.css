@@ -732,6 +732,8 @@ input { font: inherit; color: inherit; }
 .art-prose section { scroll-margin-top: 6rem; }
 .art-prose section + section, .art-prose section:first-child:has(h2) { margin-top: 3.25rem; }
 .art-prose h2 { display: flex; align-items: center; gap: 0.75rem; margin-bottom: 1.3rem; padding-bottom: 0.6875rem; border-bottom: 1px solid var(--hairline); font-size: 1.375rem; font-weight: 700; line-height: 1.42; letter-spacing: -0.01em; text-wrap: balance; }
+.art-prose h3 { margin: 2.25rem 0 0.75rem; padding-left: 0.75rem; border-left: 3px solid var(--coral); font-size: 1.15625rem; font-weight: 600; line-height: 1.5; }
+.art-prose h2 + h3 { margin-top: 0; }
 .art-sec-n { flex: none; display: inline-grid; place-items: center; height: 1.375rem; padding: 0 0.4375rem; border-radius: 0.3125rem; background: var(--field); border: 1px solid var(--border); font: 600 0.75rem/1 var(--mono); color: var(--fg-2); }
 /* values in a sentence (18px, #181818) read as text, not code */
 .art-prose code { padding: 0.1em 0.36em; border-radius: 0.3125rem; background: var(--field); border: 1px solid var(--border); box-shadow: 0 1px 0 var(--border); font-family: var(--font); font-size: 0.86em; font-weight: 600; font-variant-numeric: tabular-nums; }
@@ -757,7 +759,7 @@ input { font: inherit; color: inherit; }
 .art-code { margin: 1.5rem 0 2rem; border-radius: 0.75rem; background: var(--bg); border: 1px solid var(--border); overflow: hidden; }
 .art-code-head { display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding: 0.5rem 0.5rem 0.5rem 1rem; border-bottom: 1px solid var(--border); font-size: 0.8125rem; color: var(--muted); }
 .art-code pre { margin: 0; padding: 1rem 1.125rem; font: 400 0.8125rem/1.8 var(--mono); color: var(--fg); white-space: pre-wrap; word-break: break-word; }
-.art-code code { font: inherit; }
+.art-code code { padding: 0; border: 0; background: none; box-shadow: none; font: inherit; }
 .copy-btn--quiet { background: var(--surface); border: 1px solid var(--border); color: var(--fg); }
 
 .paper-end { margin-top: 3.5rem; padding-top: 1.75rem; border-top: 1px solid var(--hairline); }

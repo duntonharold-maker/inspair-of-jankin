@@ -70,6 +70,12 @@ function Blocks({ blocks, images }: { blocks: Block[]; images: PostImage[] }) {
             <Inline text={b.text} />
           </p>
         );
+      case "h3":
+        return (
+          <h3 key={n}>
+            <Inline text={b.text} />
+          </h3>
+        );
       case "ul":
         return (
           <ul key={n} className="art-list">
