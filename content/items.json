@@ -2,9 +2,6 @@
   {
     "id": "20261130-kjg9yt",
     "title": "Travel Itinerary Planner Mobile App Design by Ronas IT | UI/UX Team on Dribbble",
-    "note": "采集自「Travel Itinerary Planner Mobile App Design by Ronas IT | UI/UX Team on Dribbble」",
-    "source": "https://dribbble.com/shots/26974236-Travel-Itinerary-Planner-Mobile-App-Design?utm_source=Pinterest&utm_medium=organic",
-    "createdAt": "2026-11-30T07:43:03.280Z",
     "category": "",
     "tags": [],
     "media": {
@@ -14,26 +11,11 @@
       "height": 1920,
       "thumb": "/media/20261130-kjg9yt.thumb.webp"
     },
-    "imageUrl": "https://cdn.dribbble.com/userupload/46354377/file/716ecb003d993c98e7c5825820716a69.png",
-    "inbox": true
-  },
-  {
-    "id": "20261130-hygbjw",
-    "title": "Travel Itinerary Planner Mobile App Design by Ronas IT | UI/UX Team on Dribbble",
-    "category": "",
-    "tags": [],
-    "media": {
-      "src": "/media/20261130-hygbjw.webp",
-      "type": "image",
-      "width": 2560,
-      "height": 1920,
-      "thumb": "/media/20261130-hygbjw.thumb.webp"
-    },
     "source": "https://dribbble.com/shots/26974236-Travel-Itinerary-Planner-Mobile-App-Design?utm_source=Pinterest&utm_medium=organic",
     "note": "采集自「Travel Itinerary Planner Mobile App Design by Ronas IT | UI/UX Team on Dribbble」",
     "inbox": true,
-    "imageUrl": "https://cdn.dribbble.com/userupload/46354374/file/09e8b847f39fb5d70de2fe6e90a2d2ca.png",
-    "createdAt": "2026-11-30T07:42:50.335Z"
+    "imageUrl": "https://cdn.dribbble.com/userupload/46354377/file/716ecb003d993c98e7c5825820716a69.png",
+    "createdAt": "2026-11-30T07:43:03.280Z"
   },
   {
     "id": "20261130-usd10w",
@@ -45,13 +27,36 @@
       "type": "image",
       "width": 2560,
       "height": 1920,
-      "thumb": "/media/20261130-usd10w.thumb.webp"
+      "thumb": "/media/20261130-usd10w.thumb.webp",
+      "origin": {
+        "title": "Travel Itinerary Planner Mobile App Design by Ronas IT | UI/UX Team on Dribbble",
+        "note": "采集自「Travel Itinerary Planner Mobile App Design by Ronas IT | UI/UX Team on Dribbble」",
+        "source": "https://dribbble.com/shots/26974236-Travel-Itinerary-Planner-Mobile-App-Design?utm_source=Pinterest&utm_medium=organic",
+        "createdAt": "2026-11-30T07:42:50.343Z"
+      }
     },
     "source": "https://dribbble.com/shots/26974236-Travel-Itinerary-Planner-Mobile-App-Design?utm_source=Pinterest&utm_medium=organic",
     "note": "采集自「Travel Itinerary Planner Mobile App Design by Ronas IT | UI/UX Team on Dribbble」",
     "inbox": true,
     "imageUrl": "https://cdn.dribbble.com/userupload/46354378/file/52b53454c9393f8e6084eee029d6bb55.png",
-    "createdAt": "2026-11-30T07:42:50.343Z"
+    "createdAt": "2026-11-30T07:42:50.343Z",
+    "gallery": [
+      {
+        "src": "/media/20261130-hygbjw.webp",
+        "type": "image",
+        "width": 2560,
+        "height": 1920,
+        "thumb": "/media/20261130-hygbjw.thumb.webp",
+        "imageUrl": "https://cdn.dribbble.com/userupload/46354374/file/09e8b847f39fb5d70de2fe6e90a2d2ca.png",
+        "origin": {
+          "title": "Travel Itinerary Planner Mobile App Design by Ronas IT | UI/UX Team on Dribbble",
+          "note": "采集自「Travel Itinerary Planner Mobile App Design by Ronas IT | UI/UX Team on Dribbble」",
+          "source": "https://dribbble.com/shots/26974236-Travel-Itinerary-Planner-Mobile-App-Design?utm_source=Pinterest&utm_medium=organic",
+          "createdAt": "2026-11-30T07:42:50.335Z"
+        }
+      }
+    ],
+    "updatedAt": "2026-12-01T03:03:52.079Z"
   },
   {
     "id": "20261130-5ymjk1",
@@ -300,9 +305,9 @@
       "type": "video",
       "width": 1440,
       "height": 1440,
-      "duration": 14,
       "thumb": "/media/20261128-2qlfgl.thumb.webp",
-      "small": "/media/20261128-2qlfgl.small.mp4"
+      "small": "/media/20261128-2qlfgl.small.mp4",
+      "duration": 14
     },
     "source": "https://www.nickstudio.cn/en/one-shape-ui-loop.html?lang=en",
     "note": "14 秒循环动效：一个形状不断变成按钮、加载、音乐播放器、开关、图表、命令面板等 UI 状态。",
