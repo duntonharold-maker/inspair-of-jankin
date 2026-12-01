@@ -1,22 +1,42 @@
 [
   {
+    "id": "20261201-pwyg5b",
+    "tags": [
+      "UI设计",
+      "网页设计",
+      "Bento",
+      "极简现代"
+    ],
+    "title": "Bento feature grid — Tessel developer platform features",
+    "category": "ui",
+    "source": "https://www.designlounge.live/p/bento-feature-grid",
+    "note": "开发者平台功能区 Bento 网格：4 列 3 行六格，每格一个纯 CSS 小插画，克制、细线无阴影。",
+    "media": {
+      "src": "/media/20261201-pwyg5b.webp",
+      "type": "image",
+      "width": 640,
+      "height": 400
+    },
+    "createdAt": "2026-12-01T13:13:13.138Z"
+  },
+  {
     "id": "20261201-vrt96j",
+    "title": "Dark motion shot gallery — Framewell micro-interaction library",
+    "category": "motion",
     "tags": [
       "动效",
       "网页设计",
       "移动端UI",
       "微交互"
     ],
-    "title": "Dark motion shot gallery — Framewell micro-interaction library",
-    "category": "motion",
-    "source": "https://www.designlounge.live/p/motion-shot-gallery-dark",
-    "note": "深色微交互动效画廊：24 张手机截图卡片，每张 3 秒循环一个微交互，只有 60% 进入视口时才播放；可按手势/模式/效果筛选。",
     "media": {
       "src": "/media/20261201-vrt96j.webp",
       "type": "image",
       "width": 640,
       "height": 400
     },
+    "source": "https://www.designlounge.live/p/motion-shot-gallery-dark",
+    "note": "深色微交互动效画廊：24 张手机截图卡片，每张 3 秒循环一个微交互，只有 60% 进入视口时才播放；可按手势/模式/效果筛选。",
     "createdAt": "2026-12-01T13:11:23.818Z"
   },
   {
