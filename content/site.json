@@ -37,6 +37,11 @@
       "id": "interface",
       "name": "Web Design",
       "label": "网页设计"
+    },
+    {
+      "id": "slides",
+      "name": "Slides",
+      "label": "PPT 版式"
     }
   ],
   "linkCategories": [
