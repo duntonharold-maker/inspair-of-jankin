@@ -1,8 +1,10 @@
-import { ArrowLeft, ArrowRight, ArrowUpRight, Ban } from "lucide-react";
+import { ArrowLeft, ArrowUpRight, Ban } from "lucide-react";
+import BookCover from "./BookCover";
 import CopyButton from "./CopyButton";
 import ShelfReader from "./ShelfReader";
+import type { ShelfPost } from "@/lib/content";
 import { parseBlocks, parseInline, readMinutes, sectionsOf, type Block } from "@/lib/markdown";
-import { SHELF_LABEL, type Post, type PostImage } from "@/lib/types";
+import type { PostImage } from "@/lib/types";
 
 const hostOf = (url: string) => {
   try {
@@ -11,6 +13,7 @@ const hostOf = (url: string) => {
     return url;
   }
 };
+const pad = (n: number) => String(n).padStart(2, "0");
 
 function Inline({ text }: { text: string }) {
   return (
@@ -39,7 +42,7 @@ function Inline({ text }: { text: string }) {
 function Figure({ block, image }: { block: Extract<Block, { t: "img" }>; image?: PostImage }) {
   const w = image?.width ?? 4;
   const h = image?.height ?? 3;
-  const cap = block.small ? "min(56vh, 30rem)" : "min(84vh, 60rem)";
+  const cap = block.small ? "min(52vh, 26rem)" : "min(80vh, 46rem)";
   return (
     <figure className="art-figure">
       <button className="art-zoom" type="button" data-zoom={block.src} style={{ width: `min(100%, calc(${cap} * ${w} / ${h}))` }} aria-label={`放大看：${block.alt || "图片"}`}>
@@ -82,7 +85,10 @@ function Blocks({ blocks, images }: { blocks: Block[]; images: PostImage[] }) {
           <ol key={n} className="art-steps">
             {b.items.map((t, k) => (
               <li key={k}>
-                <Inline text={t} />
+                <span className="art-step-n">{k + 1}</span>
+                <span>
+                  <Inline text={t} />
+                </span>
               </li>
             ))}
           </ol>
@@ -142,45 +148,83 @@ function Blocks({ blocks, images }: { blocks: Block[]; images: PostImage[] }) {
   });
 }
 
-/** One article of the shelf, set for reading: one column at a reading measure on a white page. */
-export default function ShelfArticle({ post, next }: { post: Post; next?: Post }) {
-  const parts = sectionsOf(parseBlocks(post.body ?? ""));
+/**
+ * One article of the shelf, read on a sheet of paper (after book.oiloil.org's reading pages): the contents
+ * in the margin on wide screens, the cover and title at the top of the page, then the article at 16px on
+ * 30px lines, its sources, what to read next and the way back.
+ */
+export default function ShelfArticle({ post, more }: { post: ShelfPost; more: ShelfPost[] }) {
+  let n = 0;
+  const parts = sectionsOf(parseBlocks(post.body ?? "")).map((part) => ({ ...part, id: part.title ? `s${pad(++n)}` : undefined, n }));
   const date = (post.date ?? post.createdAt.slice(0, 10)).replaceAll("-", ".");
-  const kicker = [SHELF_LABEL[post.kind], post.format].filter(Boolean).join(" · ");
   const sources = [
     ...(post.url ? [{ role: "出处", name: post.author || hostOf(post.url), note: [hostOf(post.url), post.format].filter(Boolean).join(" · "), url: post.url }] : []),
     ...post.refs.map((r) => ({ role: "引用原文", name: r.name, note: r.note ?? hostOf(r.url), url: r.url })),
   ];
+  const back = (
+    <>
+      <ArrowLeft className="ic-back" />
+      返回 Shelf
+    </>
+  );
   return (
-    <article className="art">
+    <div className="read">
       <ShelfReader />
-      <header className="art-head">
-        <a className="back art-back" href="/shelf">
+      <aside className="read-rail">
+        <a className="back read-back" href="/shelf">
           <ArrowLeft className="ic-back" />
           Shelf
         </a>
-        <div className="art-meta">
-          <span>{kicker}</span>
-          <time dateTime={post.date}>{date}</time>
-          <span>阅读约 {readMinutes(post.body ?? "")} 分钟</span>
-          {post.copy && <CopyButton className="copy-btn--prompt art-copy" text={post.copy.text} label={post.copy.label} what={post.copy.label.replace(/^复制(为)?\s*/, "") || "内容"} />}
-        </div>
-        <h1 className="art-title">{post.title}</h1>
-        {post.dek && <p className="art-dek">{post.dek}</p>}
-        {post.author && <p className="art-credit">{post.kind === "writing" ? post.author : `整理自 ${post.author}`}</p>}
-      </header>
+        {n > 1 && (
+          <nav className="read-toc" aria-label="目录">
+            {parts
+              .filter((p) => p.id)
+              .map((p) => (
+                <a key={p.id} href={`#${p.id}`} data-sec={p.id}>
+                  {p.title}
+                </a>
+              ))}
+          </nav>
+        )}
+      </aside>
 
-      <div className="art-prose">
-        {parts.map((part, n) => (
-          <section key={n} id={part.title ? `s${n}` : undefined}>
-            {part.title && <h2>{part.title}</h2>}
-            <Blocks blocks={part.blocks} images={post.images} />
-          </section>
-        ))}
+      <article className="paper">
+        <header className="paper-head">
+          <BookCover post={post} topic={post.topicName} mini />
+          <div className="paper-who">
+            <h1 className="paper-title">{post.title}</h1>
+            <div className="paper-meta">
+              <span className="shelf-tag">
+                {post.topicName} · 第 {post.ch} 篇
+              </span>
+              {post.author && <span className="shelf-tag">{post.author}</span>}
+              <time className="dim" dateTime={post.date}>
+                {date}
+              </time>
+              <span className="dim">约 {readMinutes(post.body ?? "")} 分钟阅读</span>
+            </div>
+            {post.copy && <CopyButton className="copy-btn--prompt paper-copy" text={post.copy.text} label={post.copy.label} what={post.copy.label.replace(/^复制(为)?\s*/, "") || "内容"} />}
+          </div>
+        </header>
+        {post.dek && <p className="paper-dek">{post.dek}</p>}
+
+        <div className="art-prose">
+          {parts.map((part, i) => (
+            <section key={i} id={part.id}>
+              {part.title && (
+                <h2>
+                  <span className="art-sec-n">§ {pad(part.n)}</span>
+                  {part.title}
+                </h2>
+              )}
+              <Blocks blocks={part.blocks} images={post.images} />
+            </section>
+          ))}
+        </div>
 
         {sources.length > 0 && (
-          <section className="art-end">
-            <h2>出处</h2>
+          <section className="paper-end" aria-labelledby="sources">
+            <h2 id="sources">出处</h2>
             <div className="art-srcs">
               {sources.map((s) => (
                 <a key={s.url} className="art-src" href={s.url} target="_blank" rel="noopener noreferrer">
@@ -196,20 +240,27 @@ export default function ShelfArticle({ post, next }: { post: Post; next?: Post }
           </section>
         )}
 
-        <nav className="art-nav" aria-label="文章导航">
-          <a className="back art-back art-back--end" href="/shelf">
-            <ArrowLeft className="ic-back" />
-            返回 Shelf
-          </a>
-          {next && (
-            <a className="art-next" href={`/shelf/${next.id}`}>
-              <span className="art-next-label">下一篇</span>
-              <span className="art-next-title">{next.title}</span>
-              <ArrowRight className="ic-go" />
-            </a>
-          )}
-        </nav>
-      </div>
-    </article>
+        {more.length > 0 && (
+          <section className="paper-end" aria-labelledby="more">
+            <h2 id="more">接着读</h2>
+            <div className="paper-more">
+              {more.map((p) => (
+                <a key={p.id} className="paper-more-card" href={`/shelf/${p.id}`}>
+                  <BookCover post={p} topic={p.topicName} mini />
+                  <span className="paper-more-text">
+                    <span className="paper-more-title">{p.title}</span>
+                    {p.summary && <span className="paper-more-why">{p.summary}</span>}
+                  </span>
+                </a>
+              ))}
+            </div>
+          </section>
+        )}
+
+        <a className="back read-back read-back--end" href="/shelf">
+          {back}
+        </a>
+      </article>
+    </div>
   );
 }

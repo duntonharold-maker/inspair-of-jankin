@@ -53,7 +53,10 @@ the user pastes links into the chat and each becomes an article.
   kind, a title that names the reader's problem (not the source's title), a one-line summary, a dek, the
   url, author, format, date, and the body written from what the source actually says, in Chinese, with the
   source's own pictures under the sections they explain. A prompt or spec the reader came for goes in a
-  copy block in the body and in "copy". Show the user the result's page.
+  copy block in the body and in "copy". Give it a topic (search_posts lists the topics already there;
+  reuse one when it fits, the shelf groups posts by topic) and a cover: a short title of two to six
+  characters set large, a small line above and below, a tone that differs from the covers beside it in
+  its topic, and a pattern. Show the user the result's page.
 - search_posts finds posts, get_post reads one whole, update_post changes one, delete_posts removes
   posts (confirm first).
 
@@ -573,8 +576,10 @@ export function registerTools(server: McpServer, ctx: Ctx) {
     },
     (q) =>
       guard(async () => {
-        const out = searchPosts(await getStore().read(), q);
-        return { total: out.total, posts: out.posts.map(postBrief) };
+        const snap = await getStore().read();
+        const out = searchPosts(snap, q);
+        const topics = [...new Set(snap.posts.flatMap((p) => (p.topic ? [p.topic] : [])))];
+        return { topics, total: out.total, posts: out.posts.map(postBrief) };
       }),
   );
 

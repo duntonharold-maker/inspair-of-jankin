@@ -133,6 +133,9 @@ export const SHELF_KINDS = ["writing", "method", "tutorial"] as const;
 export type ShelfKind = (typeof SHELF_KINDS)[number];
 export const SHELF_LABEL: Record<ShelfKind, string> = { writing: "我的文章", method: "学习方法", tutorial: "AI 教程" };
 export const SHELF_LEVELS = ["入门", "进阶"] as const;
+/** Book covers: the site's colours (coral and blue carry midnight type, midnight carries light type) and the lines on them. */
+export const COVER_TONES = ["coral", "blue", "ink", "stage"] as const;
+export const COVER_ARTS = ["grid", "rings", "rays", "plain"] as const;
 
 export const PostImageSchema = z.object({
   /** Public path, e.g. /media/20261130-k3x9qa-s1a2b.webp */
@@ -177,6 +180,18 @@ export const PostSchema = z.object({
   refs: z.array(z.object({ name: z.string(), url: z.string(), note: z.string().optional() })).default([]),
   /** A method's steps, shown on its card. */
   steps: z.array(z.string()).default([]),
+  /** The topic it belongs to on the shelf, e.g. 「AI 写界面」: the list groups posts by topic, oldest first. */
+  topic: z.string().optional(),
+  /** Its book cover: a short title set in type on one of the site's colours, with a pattern. */
+  cover: z
+    .object({
+      title: z.string(),
+      kicker: z.string().optional(),
+      sub: z.string().optional(),
+      tone: z.enum(COVER_TONES),
+      art: z.enum(COVER_ARTS),
+    })
+    .optional(),
   createdAt: z.string(),
   updatedAt: z.string().optional(),
 });

@@ -2,7 +2,7 @@
 import { X } from "lucide-react";
 import { useEffect, useRef, useState } from "react";
 
-/** The reading page's moving parts: a progress line along the top, and pictures opened at full size. */
+/** The reading page's moving parts: a progress line along the top, the contents following the reader, and pictures opened at full size. */
 export default function ShelfReader() {
   const bar = useRef<HTMLDivElement>(null);
   const box = useRef<HTMLDialogElement>(null);
@@ -10,14 +10,21 @@ export default function ShelfReader() {
   const [open, setOpen] = useState<{ src: string; alt: string } | null>(null);
 
   useEffect(() => {
-    const article = bar.current?.closest("article");
-    if (!article) return;
+    const article = bar.current?.closest<HTMLElement>(".read");
+    const paper = article?.querySelector<HTMLElement>(".paper");
+    if (!article || !paper) return;
+    const toc = [...article.querySelectorAll<HTMLAnchorElement>(".read-toc a")];
+    const secs = [...paper.querySelectorAll<HTMLElement>(".art-prose > section[id]")];
     let frame = 0;
     const draw = () => {
       frame = 0;
-      const r = article.getBoundingClientRect();
+      const r = paper.getBoundingClientRect();
       const done = Math.min(1, Math.max(0, -r.top / Math.max(1, r.height - innerHeight)));
       if (bar.current) bar.current.style.transform = `scaleX(${done})`;
+      // the section being read: the last one whose start has passed the top third
+      let on = "";
+      for (const s of secs) if (s.getBoundingClientRect().top < innerHeight * 0.3) on = s.id;
+      for (const a of toc) a.setAttribute("aria-current", String(a.dataset.sec === on));
     };
     const onScroll = () => (frame ||= requestAnimationFrame(draw));
     draw();

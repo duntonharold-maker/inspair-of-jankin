@@ -10,7 +10,7 @@ import { imagesOf } from "./markdown";
 import { fetchMedia, ingest } from "./media";
 import { newId } from "./ops";
 import { MEDIA_DIR, getStore, type FileWrite, type Snapshot } from "./store";
-import { SHELF_KINDS, SHELF_LEVELS, type Post, type PostImage } from "./types";
+import { COVER_ARTS, COVER_TONES, SHELF_KINDS, SHELF_LEVELS, type Post, type PostImage } from "./types";
 
 const text = (max: number) => z.string().trim().max(max);
 
@@ -53,6 +53,18 @@ export const PostFields = z.object({
     .optional()
     .describe("Originals the post quotes or is built on (listed as 引用原文). Never a reason to put two posts in one."),
   steps: z.array(text(80).min(1)).max(8).optional().describe("For a method: its steps, shown on its card in the list"),
+  topic: text(16)
+    .min(1)
+    .describe("The topic it belongs to, e.g. 「AI 写界面」, 「AI 出图」: reuse a topic already on the shelf (search_posts lists them) when it fits; the shelf groups posts by topic"),
+  cover: z
+    .object({
+      title: text(12).min(1).describe("Two to six characters or one short word set large, e.g. 「干净界面」, 「style.json」"),
+      kicker: text(14).optional().describe("A small line above it, e.g. 「让 AI 写出」"),
+      sub: text(24).optional().describe("A small line below it, e.g. 「五条规范 · DESIGN.md」"),
+      tone: z.enum(COVER_TONES).describe("coral, blue, ink (midnight) or stage (light grey); vary it from the covers next to it in the topic"),
+      art: z.enum(COVER_ARTS).describe("The lines on it: grid, rings, rays or plain"),
+    })
+    .describe("The post's book cover on the shelf"),
 });
 export type PostFieldsInput = z.infer<typeof PostFields>;
 
@@ -109,6 +121,8 @@ function clean(f: Partial<PostFieldsInput>): Partial<Post> {
   if (f.copy) out.copy = f.copy;
   if (f.refs) out.refs = f.refs.map((r) => ({ ...r, url: normalizeUrl(r.url) }));
   if (f.steps) out.steps = f.steps;
+  if (f.topic) out.topic = f.topic;
+  if (f.cover) out.cover = f.cover;
   return out;
 }
 

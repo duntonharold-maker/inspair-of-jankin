@@ -8,7 +8,7 @@ import { repoUrl } from "@/lib/repo";
 
 export const dynamicParams = false;
 
-// posts written up as articles; the rest open their link straight from the list
+// posts written up as articles; the rest open their link straight from the shelf
 const articles = () => getPosts().filter((p) => p.body?.trim());
 
 export function generateStaticParams() {
@@ -32,15 +32,18 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 export default async function ShelfPostPage({ params }: Props) {
   const { id } = await params;
   const list = articles();
-  const at = list.findIndex((p) => p.id === id);
-  if (at === -1) notFound();
-  const next = list.length > 1 ? list[(at + 1) % list.length] : undefined;
+  const post = list.find((p) => p.id === id);
+  if (!post) notFound();
+  // read next: the rest of its topic in order after it, then the other topics
+  const at = list.indexOf(post);
+  const after = [...list.slice(at + 1), ...list.slice(0, at)];
+  const more = [...after.filter((p) => p.topicName === post.topicName), ...after.filter((p) => p.topicName !== post.topicName)].slice(0, 2);
   const { site } = getContent();
   return (
     <>
       <Nav site={site} />
       <main className="art-page">
-        <ShelfArticle post={list[at]} next={next} />
+        <ShelfArticle post={post} more={more} />
       </main>
       <Footer site={site} repoUrl={repoUrl()} />
     </>

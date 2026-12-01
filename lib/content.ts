@@ -3,7 +3,7 @@ import itemsJson from "@/content/items.json";
 import linksJson from "@/content/links.json";
 import shelfJson from "@/content/shelf.json";
 import siteJson from "@/content/site.json";
-import { ItemSchema, LinkSchema, PostSchema, SHELF_KINDS, SiteSchema, type Item, type Link, type Post, type Site } from "./types";
+import { ItemSchema, LinkSchema, PostSchema, SHELF_LABEL, SiteSchema, type Item, type Link, type Post, type Site } from "./types";
 
 // pictures still in the inbox (collected, not filed yet) stay off the site
 const items = ItemSchema.array()
@@ -26,11 +26,32 @@ export function getLinks(): Link[] {
   return links;
 }
 
-// the shelf's posts in the order the page lists them: my articles, methods, tutorials, newest first in each
-const posts = PostSchema.array()
-  .parse(shelfJson)
-  .sort((a, b) => SHELF_KINDS.indexOf(a.kind) - SHELF_KINDS.indexOf(b.kind) || (b.date ?? b.createdAt).localeCompare(a.date ?? a.createdAt));
+// the shelf: posts grouped by topic, topics in the order they started, each topic's posts oldest first
+// (第 01 篇 is where to begin); a post without a topic sits under its kind
+export type ShelfPost = Post & { topicName: string; topicN: string; ch: string };
+export type ShelfTopic = { n: string; name: string; posts: ShelfPost[] };
 
-export function getPosts(): Post[] {
-  return posts;
+const when = (p: Post) => p.date ?? p.createdAt.slice(0, 10);
+const pad = (n: number) => String(n).padStart(2, "0");
+const shelf: ShelfTopic[] = (() => {
+  const all = PostSchema.array().parse(shelfJson);
+  const byTopic = new Map<string, Post[]>();
+  for (const p of [...all].sort((a, b) => when(a).localeCompare(when(b)) || a.createdAt.localeCompare(b.createdAt))) {
+    const name = p.topic || SHELF_LABEL[p.kind];
+    byTopic.set(name, [...(byTopic.get(name) ?? []), p]);
+  }
+  return [...byTopic].map(([name, list], t) => ({
+    n: pad(t + 1),
+    name,
+    posts: list.map((p, i) => ({ ...p, topicName: name, topicN: pad(t + 1), ch: pad(i + 1) })),
+  }));
+})();
+
+export function getShelf(): ShelfTopic[] {
+  return shelf;
+}
+
+/** Every post, in the shelf's order. */
+export function getPosts(): ShelfPost[] {
+  return shelf.flatMap((t) => t.posts);
 }
