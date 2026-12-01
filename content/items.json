@@ -1,5 +1,23 @@
 [
   {
+    "id": "20261201-f2rgoe",
+    "title": "Beige Red Minimalistic Apartment Design Presentation",
+    "note": "采集自「Beige Red Minimalistic Apartment Design Presentation」",
+    "source": "https://www.pinterest.com/pin/262968065738458566/",
+    "createdAt": "2026-12-01T03:34:03.812Z",
+    "category": "",
+    "tags": [],
+    "media": {
+      "src": "/media/20261201-f2rgoe.jpg",
+      "type": "image",
+      "width": 1000,
+      "height": 1500,
+      "thumb": "/media/20261201-f2rgoe.thumb.webp"
+    },
+    "imageUrl": "https://i.pinimg.com/originals/b4/e7/88/b4e7888a7a7c8d26f91104cf9380454a.jpg",
+    "inbox": true
+  },
+  {
     "id": "20261130-usd10w",
     "title": "旅行规划 App RouteMind：压缩字标与发现页",
     "category": "ui",
@@ -55,10 +73,10 @@
     ],
     "source": "https://dribbble.com/shots/26974236-Travel-Itinerary-Planner-Mobile-App-Design?utm_source=Pinterest&utm_medium=organic",
     "note": "Ronas IT 团队的作品。品牌名 RouteMind 用极窄的压缩字体撑满首屏，压在雪山照片上，和正文的 SF Pro Text 形成强烈对比；发现页标题沿用同一款压缩字，品牌感一路延续。卡片上的「Last minute tours」是品牌粉色胶囊标签，目的地和价格叠在照片底部的渐暗处。整套只用粉 #DBAAA0、近黑 #1B1D1A 和浅灰三种颜色，克制又有记忆点。",
+    "color": "#DBAAA0",
     "imageUrl": "https://cdn.dribbble.com/userupload/46354378/file/52b53454c9393f8e6084eee029d6bb55.png",
     "createdAt": "2026-11-30T07:42:50.343Z",
-    "updatedAt": "2026-12-01T03:24:31.197Z",
-    "color": "#DBAAA0"
+    "updatedAt": "2026-12-01T03:24:31.197Z"
   },
   {
     "id": "20261130-5ymjk1",
@@ -79,9 +97,9 @@
     },
     "source": "https://www.pinterest.com/pin/583568064247457576/",
     "note": "同一个上传卡片的两种状态。空状态：虚线框里一个带图标的 Upload 按钮，下面两行写清拖拽方式、可选格式和 20 MB 上限。已上传：缩略图排成四格，没填满的格子用浅灰占位，悬停时右上角出现删除按钮。标题栏和内容区之间一条细线，通体浅灰，层级全靠留白和字重。",
+    "color": "#F2F2F2",
     "imageUrl": "https://i.pinimg.com/originals/ec/69/94/ec69942bf325b7b8a08b0ab96b04dd33.jpg",
     "createdAt": "2026-11-30T07:41:37.000Z",
-    "color": "#F2F2F2",
     "updatedAt": "2026-12-01T03:24:31.197Z"
   },
   {
@@ -104,9 +122,9 @@
     },
     "source": "https://www.pinterest.com/pin/889812838910811002/",
     "note": "地图上的活动不是普通的点，而是带圆形现场照片的气泡，一眼看出是什么活动；当前位置用绿色光圈标出。底部卡片依次是活动名和距离、三张现场照片（第三张叠「4+」）、时间 / 类型 / 人数三栏图标信息，最后是价格和黑色「Book now」胶囊按钮。整屏放在青柠绿的渐变背景上展示，柔和又抢眼。",
+    "color": "#C6E29A",
     "imageUrl": "https://i.pinimg.com/originals/f8/d4/7d/f8d47df7699673b6382be347b54b1b48.jpg",
     "createdAt": "2026-11-30T07:41:02.791Z",
-    "color": "#C6E29A",
     "updatedAt": "2026-12-01T03:24:31.197Z"
   },
   {
@@ -127,9 +145,9 @@
     },
     "source": "https://www.pinterest.com/pin/235031674299827351/",
     "note": "Mixbook 的节日问候图。正中用深绿色圣诞树形状装文字，白色无衬线标题里的「magic」改成斜体加下划线做强调，落款用手写体「love, Mixbook」。四周一圈白边拍立得照片斜着铺满，全是用户的家庭合影，正好呼应它做照片书的业务。",
+    "color": "#0F5A3A",
     "imageUrl": "https://i.pinimg.com/originals/cc/d5/e6/ccd5e6ccfcea6491b57f7fdb585e94b2.jpg",
     "createdAt": "2026-11-30T07:39:33.509Z",
-    "color": "#0F5A3A",
     "updatedAt": "2026-12-01T03:24:31.197Z"
   },
   {
