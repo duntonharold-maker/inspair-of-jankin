@@ -3,21 +3,21 @@
     "id": "20261202-n4wsf4",
     "title": "让 AI 写后台看板或数据页时，只会说把图表做得高级一点、加点动效，模型多半只会给柱子和数字套个随便套个动效。想让 AI",
     "category": "ui",
-    "note": "作者：Leo (@double_burger_2)\n采集自「(1) Home / X」\n原文：让 AI 写后台看板或数据页时，只会说把图表做得高级一点、加点动效，模型多半只会给柱子和数字套个随便套个动效。想让 AI 一次写出顺眼的数据动效，更省事的办法是直接报出图表和数字动效的标准名字。 把20 个高频的数据图表和数字动效放进同一个画面，下面全部列好，直接复制发给 Claude",
-    "source": "https://x.com/double_burger_2/status/2127773365272543239",
-    "createdAt": "2026-12-02T02:17:07.883Z",
     "tags": [],
     "media": {
       "src": "/media/20261202-n4wsf4.mp4",
       "type": "video",
       "width": 1080,
       "height": 1350,
-      "duration": 12,
       "thumb": "/media/20261202-n4wsf4.thumb.webp",
-      "small": "/media/20261202-n4wsf4.small.mp4"
+      "small": "/media/20261202-n4wsf4.small.mp4",
+      "duration": 12
     },
+    "source": "https://x.com/double_burger_2/status/2127773365272543239",
+    "note": "作者：Leo (@double_burger_2)\n采集自「(1) Home / X」\n原文：让 AI 写后台看板或数据页时，只会说把图表做得高级一点、加点动效，模型多半只会给柱子和数字套个随便套个动效。想让 AI 一次写出顺眼的数据动效，更省事的办法是直接报出图表和数字动效的标准名字。 把20 个高频的数据图表和数字动效放进同一个画面，下面全部列好，直接复制发给 Claude",
+    "inbox": true,
     "imageUrl": "https://video.twimg.com/amplify_video/2127773334998003712/vid/avc1/1080x1350/ayuzRM9Z7DIKfC8W.mp4",
-    "inbox": true
+    "createdAt": "2026-12-02T02:17:07.883Z"
   },
   {
     "id": "20261202-e1ikmx",
@@ -55,26 +55,6 @@
     "inbox": true,
     "imageUrl": "https://video.twimg.com/amplify_video/2127798678471553024/vid/avc1/1080x1920/QAZAFBbQ_Wi48i9r.mp4",
     "createdAt": "2026-12-02T02:09:01.631Z"
-  },
-  {
-    "id": "20261202-n34wil",
-    "title": "designed all 3 in an hour with fable 5.2 + mcp had a lot of ",
-    "category": "ui",
-    "tags": [],
-    "media": {
-      "src": "/media/20261202-n34wil.mp4",
-      "type": "video",
-      "width": 1080,
-      "height": 1920,
-      "thumb": "/media/20261202-n34wil.thumb.webp",
-      "small": "/media/20261202-n34wil.small.mp4",
-      "duration": 10
-    },
-    "source": "https://x.com/tobiadonadon_/status/2127825058920108225",
-    "note": "作者：Tobi (@tobiadonadon_)\n采集自「(1) Home / X」\n原文：designed all 3 in an hour with fable 5.2 + mcp had a lot of fun with mcp → easy to use, full of design styles → built-in rules for layout and usability → not just design: sounds, haptics, copy which one do you guys like best?",
-    "inbox": true,
-    "imageUrl": "https://video.twimg.com/amplify_video/2127798678454706177/vid/avc1/1080x1920/wA2cvSVbB9UhQb_6.mp4",
-    "createdAt": "2026-12-02T02:08:33.509Z"
   },
   {
     "id": "20261201-pwyg5b",
