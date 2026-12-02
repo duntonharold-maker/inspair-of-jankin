@@ -15,7 +15,7 @@ export const ItemFields = z.object({
   title: text(200).min(1).describe("Short title, e.g. 「玻璃质感天气图标」"),
   category: z.string().describe("Category id — call list_categories to see the valid ids"),
   tags: z.array(text(40)).max(20).optional().describe("Free-form tags, e.g. [\"玻璃拟态\", \"蓝紫\"]"),
-  prompt: text(8000).optional().describe("The generation prompt, verbatim"),
+  prompt: text(20000).optional().describe("The generation prompt, verbatim (a full prompt document is fine)"),
   negative_prompt: text(4000).optional(),
   model: text(120).optional().describe("Tool or model, e.g. Midjourney v7, GPT Image, Flux, Jimeng"),
   params: text(500).optional().describe("Extra parameters, e.g. --ar 3:4 --stylize 250"),
@@ -313,7 +313,7 @@ export async function collectItem(media: Ingested, from: Collected) {
     // Windows line breaks (some sites keep them) become plain ones
     const lines = (t: string) => t.replace(/\r\n?/g, "\n").trim();
     const made = {
-      ...(from.prompt?.trim() ? { prompt: lines(from.prompt).slice(0, 8000) } : {}),
+      ...(from.prompt?.trim() ? { prompt: lines(from.prompt).slice(0, 20000) } : {}),
       ...(from.negativePrompt?.trim() ? { negativePrompt: lines(from.negativePrompt).slice(0, 4000) } : {}),
       ...(from.model?.trim() ? { model: clip(from.model, 120) } : {}),
       ...(from.params?.trim() ? { params: clip(from.params, 500) } : {}),
