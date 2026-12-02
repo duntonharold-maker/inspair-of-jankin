@@ -1,11 +1,28 @@
 [
   {
+    "id": "20261202-n4wsf4",
+    "title": "让 AI 写后台看板或数据页时，只会说把图表做得高级一点、加点动效，模型多半只会给柱子和数字套个随便套个动效。想让 AI",
+    "category": "ui",
+    "note": "作者：Leo (@double_burger_2)\n采集自「(1) Home / X」\n原文：让 AI 写后台看板或数据页时，只会说把图表做得高级一点、加点动效，模型多半只会给柱子和数字套个随便套个动效。想让 AI 一次写出顺眼的数据动效，更省事的办法是直接报出图表和数字动效的标准名字。 把20 个高频的数据图表和数字动效放进同一个画面，下面全部列好，直接复制发给 Claude",
+    "source": "https://x.com/double_burger_2/status/2127773365272543239",
+    "createdAt": "2026-12-02T02:17:07.883Z",
+    "tags": [],
+    "media": {
+      "src": "/media/20261202-n4wsf4.mp4",
+      "type": "video",
+      "width": 1080,
+      "height": 1350,
+      "duration": 12,
+      "thumb": "/media/20261202-n4wsf4.thumb.webp",
+      "small": "/media/20261202-n4wsf4.small.mp4"
+    },
+    "imageUrl": "https://video.twimg.com/amplify_video/2127773334998003712/vid/avc1/1080x1350/ayuzRM9Z7DIKfC8W.mp4",
+    "inbox": true
+  },
+  {
     "id": "20261202-e1ikmx",
     "title": "Image",
     "category": "interface",
-    "note": "采集自「(1) UIUXJOSH♦️♦️♦️ on X: \"Calendar Dashboard https://t.co/vOdNlS8vmS\" / X」\n图片说明：Image",
-    "source": "https://x.com/uiuxjosh/status/2127781036964593929/photo/1",
-    "createdAt": "2026-12-02T02:13:19.468Z",
     "tags": [],
     "media": {
       "src": "/media/20261202-e1ikmx.jpg",
@@ -13,8 +30,11 @@
       "width": 736,
       "height": 552
     },
+    "source": "https://x.com/uiuxjosh/status/2127781036964593929/photo/1",
+    "note": "采集自「(1) UIUXJOSH♦️♦️♦️ on X: \"Calendar Dashboard https://t.co/vOdNlS8vmS\" / X」\n图片说明：Image",
+    "inbox": true,
     "imageUrl": "https://pbs.twimg.com/media/HYdlksiWUAAXEcT?format=jpg&name=orig",
-    "inbox": true
+    "createdAt": "2026-12-02T02:13:19.468Z"
   },
   {
     "id": "20261202-e47ook",
