@@ -22,10 +22,10 @@
     "prompt": "# Nav / FloatingTopBar 组件动效交互完整提示词\n\n> 适用于将 Figma 组件设计稿（`Jankin-Travel-App-UI` · `COMP_02 · Nav / FloatingTopBar`）1:1 还原并转化为 60fps UI 微交互动效展示视频（Remotion / 原型演示 / 设计系统动效规范）。\n\n---\n\n## 一、设计语境与核心 Token 规范\n\n- **视觉语言**：Soft Ceramic Minimalism（温润陶瓷极简），克制、轻盈、具有精密的阻尼触感，杜绝浮夸弹性与生硬跳变。\n- **字体系统**：`Inter`（Google Fonts：`400 Regular` / `500 Medium` / `600 Semi Bold`，中文回退 `PingFang SC` / `Microsoft YaHei`）。\n- **核心色彩 Token（100% 绑定 Figma `01_Colors`）**：\n  - 画布与表面：画布底色 `#F3F4F6`、浮雕陶瓷白 `#FFFFFF`、柔和视口底 `#FAFAFB`、内凹底 `#F4F5F7`、凹槽导航轨道 `#EFEFF2`、轨道悬停提亮 `rgba(255, 255, 255, 0.50)`\n  - 磨砂玻璃面：`rgba(255, 255, 255, 0.72)`，高光玻璃描边 `rgba(255, 255, 255, 0.85)`，实时 `backdrop-filter: blur(18px) saturate(1.25)`（对应 Figma `24px` Background Blur）\n  - 描边系统：柔和细线 `#EAECEF`、发丝线 `#E2E4E9`\n  - 文本层级：主墨黑 `#111111`、悬停深灰 `#1D1D1F`、次级灰 `#6E717A`、静音标注 `#8E929B`、深底反白 `#FFFFFF`\n  - 交互与语义色：黑曜石主按钮 `#111111` → 悬停 `#262629`、无障碍聚焦蓝 `#0066CC`、品牌珊瑚橘 `#FF8A75`、就绪状态绿 `#16A34A` / `#ECFDF3`\n  - Horizon Aurora 画廊渐变：`linear-gradient(133.47deg, #FF8A75 1.54%, #E85692 27.69%, #9B6BFF 50.77%, #5B8DEF 75.39%)`\n- **同心药丸几何结构（100% 绑定 Figma `02_Metrics`）**：\n  - 桌面端：`924×60px` 外壳（`padding: 8px`、`border: 1px solid #EAECEF`、`radius: 9999px`）→ `44px` 凹槽轨道（含描边 `316.5×46px`，内距 `4px`，间距 `4px`）与 `44px` 黑曜石 CTA → `36px` 浮雕激活滑块（`#FFFFFF`、`0.75px solid #EAECEF`、`shadow/raised-control`）。\n  - 导航胶囊精确宽度：`Latest` `75.5px`、`Categories` `105px`、`All` `49px`、`Sites` `65px`（固定宽度避免 `500 → 600` 字重变化引发布局抖动）。\n  - 移动端：`350×56px` 外壳（左内距 `16px`、右内距 `8px`），内置于 `390px` 移动端基线视口（左右 `20px` 安全边距），右侧组合 `36px` `Explore →` 紧凑黑曜石胶囊 + `36×36px` 圆形 Lucide `menu` 触发器。\n- **官方静态素材**：\n  - Lucide 图标：`icon-arrow-right.svg`（`16×16` 白色尾随箭头）、`icon-menu.svg`（`24×24` 渲染为 `18×18`）、`indicator-dot.svg`（`7×7` 状态绿点）。\n  - 编辑画廊摄影：`photo-fuji.png`（富士山）、`photo-santorini.png`（圣托里尼）。\n\n---\n\n## 二、视频规格、物理曲线与坐标系铁律\n\n- **成片参数**：`1920×1080` · `60fps` · 总时长 `15.5s`（`930` 帧 = 场景一交互生命周期 `11.5s / 690` 帧 + 运动模糊转场 `0.5s / 30` 帧重叠 + 场景二评审总览板 `4.5s / 270` 帧）。\n- **帧驱动铁律**：全部位移、缩放、圆角、色值、描边、磨砂强度与阴影严格由 `useCurrentFrame()`、`interpolate()`、`spring()`、`interpolateColors()` 计算，禁止使用 CSS `transition` / `@keyframes`。\n- **物理缓动参考**：\n  - 宏观入场与视口切换：高阻尼无过冲弹簧（`damping: 185~200, stiffness: 125~150`）与 `Easing.bezier(0.22, 1, 0.36, 1)`。\n  - 导航激活滑块与微交互控件：干脆跟手弹簧（`damping: 22~24, stiffness: 165~190`）。\n  - 桌面端→移动端形态转换：平滑质量阻尼弹簧（`damping: 28, stiffness: 135, mass: 0.95`）。\n- **统一局部坐标系与指针触感**：\n  - 模拟 macOS 矢量指针与 `Nav / FloatingTopBar` 共享同一 `924×320px` 舞台局部坐标系，确保任意镜头缩放下光标尖端像素级精准命中各导航项中心、`Surprise Me` 中心及移动端 `36×36` 圆形菜单按钮中心（`(610, 160)`）。\n  - 每次点击均包含三段微触感反馈：光标按压微缩（`scale: 1 → 0.86`）→ 迅速回弹（`→ 1`）→ 同步扩散消隐点击涟漪环（`scale: 0.35 → 1.80`，`opacity: 1 → 0`）。\n\n---\n\n## 三、分幕动效交互剧本（0.0s – 15.5s）\n\n### 第一幕｜同心陶瓷壳体入场（0.0s – 1.8s · `01 · Ceramic Shell`）\n- **背景舞台**：温润浅灰陶瓷径向光晕（`#FFFFFF → #F3F4F6 → #E9ECF0`）叠加 `32×32px` 建筑感微点阵。\n- **0.0s – 0.95s · 错峰入场**：\n  - 顶部组件规范头（`COMP_02 · SOFT CERAMIC MINIMALISM · LUCIDE ICONS` / `Nav / FloatingTopBar` / 绿色 `READY_FOR_DEV` 徽标）以 `translateY: -18px → 0` 柔和下移淡入。\n  - `0.12s` 起，桌面端 `924×60` 浮雕陶瓷导航条以柔和弹簧浮现（舞台基础放大 `1.44×`，`scale: 0.92 → 1.0`，`translateY: +28px → 0`）。\n  - `0.22s` 起，左侧 `Brand/InspairLogo` 珊瑚橘底块（`#FF8A75`）与黑曜石前块（`#111111` 含 `1.5px` 白边）以微小反向位移（`±4px`）与微旋（`±10° → 0°`）合拢落位。\n  - `0.26s` 起，底部四态步进条（`01 · Ceramic Shell` / `02 · Segmented Track` / `03 · Frosted Glass` / `04 · CTA & Mobile`）向上淡入，高亮 `01 · Ceramic Shell`。\n\n### 第二幕｜凹槽导航轨道悬停与弹簧滑块（1.8s – 5.2s · `02 · Segmented Track`）\n- **镜头语言**：`1.85s – 2.35s` 舞台微推近（`scale: 1.44 → 1.58`），聚焦中央 `44px` `#EFEFF2` 凹槽轨道；`4.95s – 5.45s` 平缓回拉。\n- **1.72s – 2.98s · 切换至 `Categories`**：\n  - 光标从右下方滑入 `Categories` 中心（`(441, 160)`），`2.08s` 触发 `rgba(255,255,255,0.5)` 半透明悬停抬升，文字 `#6E717A → #1D1D1F`。\n  - `2.62s` 触发点击按压与涟漪，白色浮雕激活滑块（`#FFFFFF` + `shadow/raised-control`）以弹簧物理从 `x=4, w=75.5` 丝滑拉伸滑移至 `x=83.5, w=105`，`Categories` 文字切为 `600 Semi Bold #111111`。\n- **3.02s – 4.24s · 跨项跳转至 `Sites`**：\n  - 光标水平滑至 `Sites`（`(583, 160)`）触发悬停抬升，`3.88s` 点击后白色滑块跨越 `All` 流畅滑移并收缩至 `x=245.5, w=65`。\n- **4.18s – 5.22s · 轻快回位 `Latest`**：\n  - 光标折返 `Latest`（`(347, 160)`），`4.72s` 点击复位滑块至 `x=4, w=75.5`，随后光标向左下方轻柔退出画面。\n\n### 第三幕｜编辑媒体滚动 & 24px 磨砂玻璃折射（5.2s – 8.0s · `03 · Frosted Glass`）\n- **5.18s – 5.75s · 编辑视口展开 & 悬浮锚定**：\n  - 步进条切至 `03 · Frosted Glass`，镜头定格 `scale: 1.50`。\n  - `924×248px` 编辑视口容器（`#FAFAFB`、`radius: 28px`、`1px solid #EAECEF`）从柔和缩放（`0.96 → 1.0`）淡入展开；导航条同步轻盈上移至视口顶部安全区（`top: 50`）并平滑收敛宽度至 `876×60px`（左右各留 `24px` 安全边距，精确还原 Figma `Preview/ScrolledViewport`）。\n- **5.40s – 7.42s · 媒体上滚与实时磨砂折射**：\n  - 下方编辑内容（左侧富士山摄影卡 `266×126`、中央 Horizon Aurora 极光渐变卡 `280×122` 含 `98×84` 深色内嵌色块、右侧圣托里尼摄影卡 `266×126`，以及 `CURATED DIRECTORY · ISSUE 042` / `Curated web craft, paired daily.` 文案）从 `scrollY: -105px` 平滑上滚至 `+16px`（`5.40s – 6.42s`），再轻柔回落定格于 Figma 原稿 `0px` 构图（`6.42s – 7.42s`）。\n  - `5.52s – 6.00s` 导航壳体由实心陶瓷白 `#FFFFFF` 平滑过渡为磨砂玻璃 `rgba(255,255,255,0.72)` + `backdrop-filter: blur(18px) saturate(1.25)` + 玻璃高光边 `rgba(255,255,255,0.85)`，生动折射背后三组多彩媒体；右下角留白处同步展示实时滚动与模糊状态指示胶囊（`SCROLL XXXPX · 24PX BACKDROP BLUR`）。\n- **7.62s – 8.05s · 回归独立组件舞台**：视口卡片淡出收起，导航条恢复 `924×60px` 实心浮雕陶瓷态并居中回落。\n\n### 第四幕｜黑曜石 CTA 悬停/聚焦环 & 响应式移动端形变（8.0s – 11.5s · `04 · CTA & Mobile`）\n- **8.0s – 9.55s · `Button/ActionPill` 悬停与无障碍聚焦环**：\n  - 步进条切换至 `04 · CTA & Mobile`。光标滑入右侧黑曜石 `Surprise Me →` 胶囊中心（`(844, 160)`）：\n    - `8.22s – 8.44s` 触发悬停态：底色 `#111111 → #262629`、阴影升级为 `shadow/tooltip-ink`、按钮微抬 `scale: 1.02`、文字与 Lucide `arrow-right` 间距由 `8px → 12px` 顺滑延展（箭头额外微推 `+1.5px`）。\n    - `8.76s` 触发点击按压（`scale: -0.045`）与蓝色触控涟漪（`rgba(0, 102, 204, 0.55)`），光标随即轻移至右下方避让（不遮挡按钮），同步点亮 `#0066CC` `2px` 无障碍聚焦描边与柔和蓝光外环（`8.82s – 9.42s`）。\n- **9.55s – 11.5s · 桌面端（`924×60`）→ 移动端（`350×56`）流畅形变**：\n  - `9.55s` 起，导航条以质量弹簧平滑收缩为 `350×56px`（左内距 `8px → 16px`）；镜头柔和推近（`scale: 1.44 → 1.78`），`390×276px` 移动端视口基线框架（`390PX BASELINE · 20PX SAFE MARGINS` + 底部响应式说明文案）同步浮现。\n  - 形变期间中央 `Nav/SegmentedTrack` 柔和微缩淡出（`scale: 1 → 0.86, opacity: 1 → 0`），右侧平滑切换为 `36px` `Explore →` 紧凑黑曜石按钮与 `36×36px` 圆形 Lucide `menu` 按钮。\n  - `10.12s – 11.0s` 光标精准落位圆形菜单按钮中心（`(610, 160)`），触发 `Button/IconCircle state=hover`（底色 `#F4F5F7 → #FFFFFF`、边框 `#EAECEF → #E2E4E9`、浮出 `shadow/raised-control`、`scale: 1 → 1.055`），并在 `10.82s` 完成一次干脆的轻按涟漪反馈；`11.1s – 11.48s` 镜头轻柔回拉、光标淡出准备切镜。\n\n### 第五幕｜运动模糊转场 & 完整评审总览板收尾（11.0s – 15.5s）\n- **转场效果（`0.5s / 30` 帧重叠）**：`<TransitionSeries.Transition>` 使用 `slide({ direction: \"from-bottom\" })` + `springTiming({ config: { damping: 200 }, durationInFrames: 30 })` + `motionBlur={{ shutterAngle: 180, samples: 16 }}`。\n- **评审板级联入场（1:1 还原 Figma `SHOWCASE_02_Nav_FloatingTopBar_Review`）**：\n  - `988×1091px` 评审总览画板整体保持舒适安全边距与极其克制的缓慢微推近（`scale: 0.885 → 0.918`）。\n  - 顶部规范头先行落位，随后四大模块以 `0.10s` 错峰弹簧级联浮现：\n    1. `01 / DEFAULT · ELEVATED CERAMIC (DESKTOP · 924×60)`；\n    2. `02 / FROSTED GLASS · SCROLLED OVER EDITORIAL MEDIA (24PX BACKDROP BLUR)`（背景媒体叠加 `±8px` 轻柔正弦呼吸视差，保持画面鲜活）；\n    3. `03 / INTERACTIVE · NAV HOVER, CTA HOVER & ACCESSIBLE FOCUS RING` 及下方 `Card/MicroStatesStrip`（`LINK STATES: Default / Hover / Active` | `CTA STATES: Default / Hover / Focus`）；\n    4. `04 / RESPONSIVE MOBILE (390PX BASELINE) & ENGLISH IA SPEC`（左侧 `390px` 移动端基线预览 + 右侧 `English Copy & Concentric Spec` 英文信息架构对照、同心规范与 Token 说明卡片）。",
     "source": "https://x.com/jank7in/status/2128690969692488041",
     "note": "把「悬浮胶囊顶栏 FloatingTopBar：四种状态设计稿」做成的 15.5 秒交互演示，和上传组件的动效是同一套做法。五幕分别是：陶瓷壳体入场（Logo 的两块色块反向微旋合拢）、白色滑块在导航槽里跟着点击伸缩滑移、内容上滚时顶栏变成毛玻璃、主按钮悬停和蓝色焦点环、桌面版弹簧收缩成手机版，最后转场到评审总览板。值得学的细节：四个导航项写死宽度，选中时字重 500→600 也不会把布局挤抖；三种弹簧各管一类动作（大入场无过冲、滑块干脆跟手、桌面转手机带质量感）；所有变化都由当前帧算出来，不用 CSS 过渡，导出的视频每一帧都稳定。",
+    "color": "#111111",
     "imageUrl": "https://video.twimg.com/amplify_video/2128690869763227649/vid/avc1/1280x720/zg6lIM_pSkeAGIhJ.mp4?tag=14",
     "createdAt": "2026-12-04T03:21:08.251Z",
-    "updatedAt": "2026-12-04T03:23:45.927Z",
-    "color": "#111111"
+    "updatedAt": "2026-12-04T03:23:45.927Z"
   },
   {
     "id": "20261204-keyrn3",
@@ -54,9 +54,15 @@
   },
   {
     "id": "20261204-tcbexs",
-    "title": "The people have spoken You can pin your favourite tools at t",
+    "title": "One Design 工具库：文件夹卡片与置顶常用工具",
     "category": "ui",
-    "tags": [],
+    "tags": [
+      "暗黑模式",
+      "卡片设计",
+      "文件夹卡片",
+      "微交互",
+      "网页设计"
+    ],
     "media": {
       "src": "/media/20261204-tcbexs.mp4",
       "type": "video",
@@ -67,10 +73,11 @@
       "duration": 23
     },
     "source": "https://x.com/alexmarin/status/2128069469549269122",
-    "note": "作者：Alex (@alexmarin)\n采集自「(1) Home / X」\n原文：The people have spoken You can pin your favourite tools at the top, and can switch to a plain, sleek look.",
-    "inbox": true,
+    "note": "Alex Marin 的 One Design 工具页。每个工具是一张深色文件夹卡片，页签里露出一条彩色渐变（工具本身的预览色），PRO 工具在页签上加小角标。视频里演示了两个新功能：把常用工具钉到顶部的 Pinned 分组（卡片从下方滑上去，其余卡片顺势补位），以及切换到「素色」外观，渐变全部退成灰。背景用粗颗粒的点阵噪点，和黑色窗口形成质感对比。",
     "imageUrl": "https://video.twimg.com/amplify_video/2128069313835712512/vid/avc1/1920x1440/mpRQnn4q6u0M1y9j.mp4",
-    "createdAt": "2026-12-04T02:44:15.992Z"
+    "createdAt": "2026-12-04T02:44:15.992Z",
+    "color": "#7C5CFF",
+    "updatedAt": "2026-12-04T03:26:58.078Z"
   },
   {
     "id": "20261202-jaxq3a",
@@ -128,9 +135,15 @@
   },
   {
     "id": "20261202-97dh7n",
-    "title": "故事 Pin 图图片",
-    "category": "",
-    "tags": [],
+    "title": "社交 App Atlantis 首页：渐变品牌字与大圆角动态卡",
+    "category": "ui",
+    "tags": [
+      "移动端UI",
+      "暗黑模式",
+      "卡片设计",
+      "胶囊导航",
+      "社交应用"
+    ],
     "media": {
       "src": "/media/20261202-97dh7n.webp",
       "type": "image",
@@ -139,16 +152,22 @@
       "thumb": "/media/20261202-97dh7n.thumb.webp"
     },
     "source": "https://www.pinterest.com/pin/862369028692006770/",
-    "note": "采集自「Social Media App」\n图片说明：故事 Pin 图图片",
-    "inbox": true,
+    "note": "Onimicee Design 的作品。品牌名 Atlantis 用紫到橙的渐变字，是黑底上唯一的彩色；「Your Atlases」用带描边的圆角矩形头像代替常见的圆形快拍入口。动态卡上半是大圆角照片，点赞、评论数做成毛玻璃小胶囊叠在照片角上，下半白底放作者和正文，黑白对比让卡片很跳。底部是黑色悬浮胶囊导航，选中项用白色圆底。",
     "imageUrl": "https://i.pinimg.com/originals/45/32/ae/4532aeefe31ba44173f38c1edf5ba0b5.jpg",
-    "createdAt": "2026-12-02T05:51:33.205Z"
+    "createdAt": "2026-12-02T05:51:33.205Z",
+    "color": "#8A5CF6",
+    "updatedAt": "2026-12-04T03:26:58.078Z"
   },
   {
     "id": "20261202-n4wsf4",
-    "title": "让 AI 写后台看板或数据页时，只会说把图表做得高级一点、加点动效，模型多半只会给柱子和数字套个随便套个动效。想让 AI",
-    "category": "ui",
-    "tags": [],
+    "title": "20 个数据图表与数字动效的标准名：让 AI 写好数据看板",
+    "category": "motion",
+    "tags": [
+      "数据展示",
+      "仪表盘",
+      "动效",
+      "微交互"
+    ],
     "media": {
       "src": "/media/20261202-n4wsf4.mp4",
       "type": "video",
@@ -159,16 +178,23 @@
       "duration": 12
     },
     "source": "https://x.com/double_burger_2/status/2127773365272543239",
-    "note": "作者：Leo (@double_burger_2)\n采集自「(1) Home / X」\n原文：让 AI 写后台看板或数据页时，只会说把图表做得高级一点、加点动效，模型多半只会给柱子和数字套个随便套个动效。想让 AI 一次写出顺眼的数据动效，更省事的办法是直接报出图表和数字动效的标准名字。 把20 个高频的数据图表和数字动效放进同一个画面，下面全部列好，直接复制发给 Claude",
-    "inbox": true,
+    "note": "Leo 把 20 个高频的图表和数字动效放进同一个画面，分四组：核心指标（KPI 滚动计数、机械翻牌计分、微趋势指标卡、仪表盘指针扫掠、多段占比条）、柱状对比（交错生长、目标虚线达标变色、动态排名竞赛、同比虚线叠影、分组堆叠）、折线趋势（单线描边渐现、焦点曲线突出、联动十字浮标、瀑布增减拆解、实时心跳波形）、分布关系（环形图扇区展开、贡献度热力矩阵、散点与趋势回归线、转化漏斗逐层收口、多维能力雷达图）。和他那篇 16 个页面转场一样的思路：跟 AI 说「图表做高级一点」没用，直接报出中英文标准名字，它才写得出克制顺眼的数据动效。全部只用墨绿、浅灰和黑，也值得借鉴。",
     "imageUrl": "https://video.twimg.com/amplify_video/2127773334998003712/vid/avc1/1080x1350/ayuzRM9Z7DIKfC8W.mp4",
-    "createdAt": "2026-12-02T02:17:07.883Z"
+    "createdAt": "2026-12-02T02:17:07.883Z",
+    "color": "#1E7B4A",
+    "updatedAt": "2026-12-04T03:26:58.078Z"
   },
   {
     "id": "20261202-e1ikmx",
-    "title": "Image",
+    "title": "Prodless 日历看板：周视图与会议邀请侧栏",
     "category": "interface",
-    "tags": [],
+    "tags": [
+      "仪表盘",
+      "日历视图",
+      "浅色界面",
+      "极简现代",
+      "数据展示"
+    ],
     "media": {
       "src": "/media/20261202-e1ikmx.jpg",
       "type": "image",
@@ -176,16 +202,23 @@
       "height": 552
     },
     "source": "https://x.com/uiuxjosh/status/2127781036964593929/photo/1",
-    "note": "采集自「(1) UIUXJOSH♦️♦️♦️ on X: \"Calendar Dashboard https://t.co/vOdNlS8vmS\" / X」\n图片说明：Image",
-    "inbox": true,
+    "note": "后台里的日历页，三栏分工清楚：左侧导航，中间是月历加选中会议的详情（参会人头像、「3 yes / 1 awaiting」统计、Yes / Don't know yet / No 三个回复按钮），右侧是周视图。当天日期做成红色日历撑页，是整页唯一的大色块；周视图里的事件卡只用左边一条彩色细线和同色标题区分类型，配上参会人头像，当前时间是一条黑线带 11:10 AM 标签。通体白灰，层级靠留白和字重。",
     "imageUrl": "https://pbs.twimg.com/media/HYdlksiWUAAXEcT?format=jpg&name=orig",
-    "createdAt": "2026-12-02T02:13:19.468Z"
+    "createdAt": "2026-12-02T02:13:19.468Z",
+    "color": "#E5484D",
+    "updatedAt": "2026-12-04T03:26:58.078Z"
   },
   {
     "id": "20261202-e47ook",
-    "title": "designed all 3 in an hour with fable 5.2 + mcp had a lot of ",
+    "title": "附近活动 App：叠卡滑动、报名与收藏流程",
     "category": "ui",
-    "tags": [],
+    "tags": [
+      "移动端UI",
+      "卡片堆叠",
+      "浅色界面",
+      "底部导航栏",
+      "微交互"
+    ],
     "media": {
       "src": "/media/20261202-e47ook.mp4",
       "type": "video",
@@ -196,10 +229,11 @@
       "duration": 10
     },
     "source": "https://x.com/tobiadonadon_/status/2127825058920108225",
-    "note": "作者：Tobi (@tobiadonadon_)\n采集自「(1) Tobi on X: \"designed all 3 in an hour with fable 5.2 + mcp had a lot of fun with mcp → easy to use, full of design styles → built-in rules for layout and usability → not just design: sounds, hapti」\n原文：designed all 3 in an hour with fable 5.2 + mcp had a lot of fun with mcp → easy to use, full of design styles → built-in rules for layout and usability → not just design: sounds, haptics, copy which one do you guys like best?",
-    "inbox": true,
+    "note": "Tobi 用 Fable 5.2 加设计 MCP 一小时做的三套方案之一。首页是叠在一起的海报式活动卡，左右滑动挑选，下方两个黑色圆按钮对应「不感兴趣 / 喜欢」；点开后海报上推成头图，白卡从下方升起展示时间地点和参加人数，绿色「You're in」胶囊确认报名；收藏页用 All / Going / Liked 胶囊筛选，报名的活动展开成带二维码的入场券。标题用斜体衬线字（Saved events、Tennis），和海报的手写字呼应。",
     "imageUrl": "https://video.twimg.com/amplify_video/2127798678471553024/vid/avc1/1080x1920/QAZAFBbQ_Wi48i9r.mp4",
-    "createdAt": "2026-12-02T02:09:01.631Z"
+    "createdAt": "2026-12-02T02:09:01.631Z",
+    "color": "#1F6B45",
+    "updatedAt": "2026-12-04T03:26:58.078Z"
   },
   {
     "id": "20261201-pwyg5b",
@@ -391,9 +425,14 @@
   },
   {
     "id": "20261201-f2rgoe",
-    "title": "Beige Red Minimalistic Apartment Design Presentation",
-    "category": "",
-    "tags": [],
+    "title": "公寓项目提案 PPT：米白页面配砖红线描插画",
+    "category": "slides",
+    "tags": [
+      "版式设计",
+      "米白底",
+      "线描插画",
+      "提案模板"
+    ],
     "media": {
       "src": "/media/20261201-f2rgoe.jpg",
       "type": "image",
@@ -402,10 +441,11 @@
       "thumb": "/media/20261201-f2rgoe.thumb.webp"
     },
     "source": "https://www.pinterest.com/pin/262968065738458566/",
-    "note": "采集自「Beige Red Minimalistic Apartment Design Presentation」",
-    "inbox": true,
+    "note": "一套房地产项目提案模板（波兰语）。砖红底上一页页米白卡片，只用米白和砖红两色：衬线体标题、砖红细线画的家具和盆栽做装饰，照片页一律三联排。封面、需求三栏、成本与收益双栏、时间线、联系页，每种页型的结构都能直接套用。",
     "imageUrl": "https://i.pinimg.com/originals/b4/e7/88/b4e7888a7a7c8d26f91104cf9380454a.jpg",
-    "createdAt": "2026-12-01T03:34:03.812Z"
+    "createdAt": "2026-12-01T03:34:03.812Z",
+    "color": "#B5381F",
+    "updatedAt": "2026-12-04T03:26:58.078Z"
   },
   {
     "id": "20261130-usd10w",
