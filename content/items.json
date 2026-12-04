@@ -1,5 +1,25 @@
 [
   {
+    "id": "20261204-tcbexs",
+    "title": "The people have spoken You can pin your favourite tools at t",
+    "category": "ui",
+    "note": "作者：Alex (@alexmarin)\n采集自「(1) Home / X」\n原文：The people have spoken You can pin your favourite tools at the top, and can switch to a plain, sleek look.",
+    "source": "https://x.com/alexmarin/status/2128069469549269122",
+    "createdAt": "2026-12-04T02:44:15.992Z",
+    "tags": [],
+    "media": {
+      "src": "/media/20261204-tcbexs.mp4",
+      "type": "video",
+      "width": 1920,
+      "height": 1440,
+      "duration": 23,
+      "thumb": "/media/20261204-tcbexs.thumb.webp",
+      "small": "/media/20261204-tcbexs.small.mp4"
+    },
+    "imageUrl": "https://video.twimg.com/amplify_video/2128069313835712512/vid/avc1/1920x1440/mpRQnn4q6u0M1y9j.mp4",
+    "inbox": true
+  },
+  {
     "id": "20261202-jaxq3a",
     "title": "图片上传组件 ImageUploader 的交互动效演示",
     "category": "motion",
@@ -23,10 +43,10 @@
     "model": "Antigravity + Gemini Neo",
     "source": "https://x.com/jank7in/status/2128036856130646392",
     "note": "我自己用 Antigravity + Gemini Neo 做的，把之前那张 ImageUploader 四种状态设计稿变成 14.5 秒的交互演示。提示词按秒写成五幕剧本：悬停上传按钮反色、拖入叠图激活 Drag Over、卡片展开后极光进度条上传（在 68% 停 0.5 秒强化记忆）、删除角标悬停变红并点掉一张，最后运动模糊转场到四态总览。值得学的是它把「顺滑」拆成了可执行的参数：大容器用高阻尼无过冲的弹簧、小控件用中等弹簧，状态变化全靠色值插值不硬切；每次点击都有按压、回弹、涟漪三段反馈；光标和组件共用一个坐标系，保证每一下都点在热区正中。配套的静态设计稿和实现提示词见「图片上传组件 ImageUploader：四种状态设计稿」。",
+    "color": "#0066CC",
     "imageUrl": "https://video.twimg.com/amplify_video/2128036568342712320/vid/avc1/1280x720/zydWkoui2pkb7oMv.mp4?tag=14",
     "createdAt": "2026-12-02T08:01:55.572Z",
-    "updatedAt": "2026-12-02T08:03:59.085Z",
-    "color": "#0066CC"
+    "updatedAt": "2026-12-02T08:03:59.085Z"
   },
   {
     "id": "20261202-qzhh2q",
