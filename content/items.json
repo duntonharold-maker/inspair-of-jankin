@@ -1,5 +1,23 @@
 [
   {
+    "id": "20261204-0lfezd",
+    "title": "收藏到 2027",
+    "category": "ui",
+    "note": "采集自「收藏到 2027」",
+    "source": "https://www.pinterest.com/pin/333829391151873189/",
+    "createdAt": "2026-12-04T08:31:34.706Z",
+    "tags": [],
+    "media": {
+      "src": "/media/20261204-0lfezd.jpg",
+      "type": "image",
+      "width": 1600,
+      "height": 1600,
+      "thumb": "/media/20261204-0lfezd.thumb.webp"
+    },
+    "imageUrl": "https://i.pinimg.com/originals/ee/10/29/ee1029529122646958d1f302873dc11a.jpg",
+    "inbox": true
+  },
+  {
     "id": "20261204-70jxbr",
     "title": "可收起侧边栏 Sidebar：展开与收起设计稿",
     "category": "ui",
@@ -42,9 +60,9 @@
     },
     "source": "https://x.com/UIXFerdaous/status/2128472147081544037/photo/1",
     "note": "UIX.Ferdaous 的 AI Agent 花费看板。顶部四张指标卡右侧各配一个点阵小图表，没有坐标轴也能看出趋势；Budget vs actual 用浅色细柱铺底，只在选中日用彩色堆叠加悬浮图例卡；Cost per run 分布只把最高的那根柱子涂成蓝紫渐变，其余灰色；月度预算用一圈分段的半环仪表表示。侧栏底部一张小卡显示本月 Token 用量进度。",
+    "color": "#5B7CFA",
     "imageUrl": "https://pbs.twimg.com/media/HYnaH9TaYAAzR5v?format=jpg&name=orig",
     "createdAt": "2026-12-04T07:44:00.330Z",
-    "color": "#5B7CFA",
     "updatedAt": "2026-12-04T08:26:52.518Z"
   },
   {
@@ -69,9 +87,9 @@
     },
     "source": "https://x.com/uiuximran/status/2127644727398879679",
     "note": "Imran Hossen 的概念设计：把创始人每天要看的东西收进一页。最上面是 AI 的一句话晨报（「今天有三件事要你处理」）配几个追问按钮，右侧是待审批卡（黑色 Approve 主按钮）；业务健康度和现金跑道做成绿、橙两张渐变卡，数字用大号点阵字体，是整页的视觉重心；日程是带「Now」竖线的时间轴，待办列表用彩色状态胶囊，底部是各部门 AI 助手的工作状态。视频里逐个放大卡片，审批卡展开成带明细的浮层。",
+    "color": "#FF7A1A",
     "imageUrl": "https://video.twimg.com/amplify_video/2127644566358806528/vid/avc1/1440x1080/eM5BzRDZYfoWJ3MG.mp4",
     "createdAt": "2026-12-04T07:43:07.002Z",
-    "color": "#FF7A1A",
     "updatedAt": "2026-12-04T08:26:52.518Z"
   },
   {
@@ -95,9 +113,9 @@
     },
     "source": "https://x.com/abu_uiuxdesign/status/2120494662519799991",
     "note": "Abu 的 SaaS 收入看板。顶部是一排胶囊标签导航（选中的 Overview 是黑色实心）；主角是整块蓝色渐变底的 MRR 曲线卡，白色曲线配深色悬浮提示，和左边白底的总收入拆分形成强对比；下面一行是关注公司的股价小走势，再下是套餐表现（悬停的那个月变成彩色堆叠柱）、留存评分 78/100 的铃形柱图和行业资讯。视频先把整页从倾斜视角转正，再演示柱图悬停。",
+    "color": "#2D6BFF",
     "imageUrl": "https://video.twimg.com/amplify_video/2120494572770115584/vid/avc1/1600x1200/-IBucln3yOnxvteE.mp4",
     "createdAt": "2026-12-04T07:42:59.708Z",
-    "color": "#2D6BFF",
     "updatedAt": "2026-12-04T08:26:52.518Z"
   },
   {
@@ -121,9 +139,9 @@
     },
     "source": "https://x.com/nizamdesign/status/2105988163814518811",
     "note": "Nizam 重新设计的 Bolton，管理一组被收购公司的整合进度。侧栏分两层：最左是图标栏，右边是公司列表，每家用不同颜色的圆圈 / 三角表示状态。四张指标卡底部的进度条按状态变色（蓝、绿、红）；健康度表格把各项评分做成带彩色圆点的数字，最后一列是百分比加细进度条；右侧「需要你关注」列表用 Off track / At risk 状态胶囊和对应操作按钮。视频里还有单家公司详情、财务页、问题看板和报告编辑页。",
+    "color": "#2F6BFF",
     "imageUrl": "https://video.twimg.com/amplify_video/2105912534192848896/vid/avc1/1600x1200/JIzUefYXKXQLTqGO.mp4",
     "createdAt": "2026-12-04T07:42:46.003Z",
-    "color": "#2F6BFF",
     "updatedAt": "2026-12-04T08:26:52.518Z"
   },
   {
@@ -147,9 +165,9 @@
     },
     "source": "https://x.com/nizamdesign/status/2111101029597299106",
     "note": "Nizam 给上门维修服务公司做的利润工具，核心问题是「钱在哪里漏掉的」。毛利率 34.0% 用超大数字加目标线进度条；中间「为什么低于目标」是一张瀑布图，各项损失用粉色斜线块一步步往下拆，底下一句话总结原因；右上角的蓝橙渐变卡片给出一条发现和「去看 29 单」的入口；周趋势用斜线填充的柱子，只有最新一周是实心蓝。视频里还有工单详情、利润去向和预测页。",
+    "color": "#E2557B",
     "imageUrl": "https://video.twimg.com/amplify_video/2111099227371958272/vid/avc1/1600x1200/RzYffjzRBbnNydmB.mp4",
     "createdAt": "2026-12-04T07:42:15.431Z",
-    "color": "#E2557B",
     "updatedAt": "2026-12-04T08:26:52.518Z"
   },
   {
@@ -170,9 +188,9 @@
     },
     "source": "https://www.pinterest.com/pin/563018697255113/",
     "note": "和 inspair 自己的 Sidebar 设计稿结构很像：展开态里选中项是浅灰胶囊，Posts、Schedules 带绿 / 橙色数字角标，Income 展开成带树形线的子菜单；底部是虚线框的上传卡和 Light / Dark 分段开关。收起后只剩图标栏，悬停 Income 弹出黑色名称提示和子菜单浮层。也能当反面教材：展开态和浮层里的「Declines」都被挤成了两行，子菜单宽度没给够。",
+    "color": "#2F80ED",
     "imageUrl": "https://i.pinimg.com/originals/dd/ee/de/ddeede09d7349dbaf290e69a741da039.jpg",
     "createdAt": "2026-12-04T07:26:12.969Z",
-    "color": "#2F80ED",
     "updatedAt": "2026-12-04T08:26:52.518Z"
   },
   {
@@ -194,9 +212,9 @@
     },
     "source": "https://x.com/zahragr8r/status/2127838893558964558/photo/1",
     "note": "Zahra 给 Lumis 做的侧边栏和 AI 面板。侧栏按 Workspace / Team / Configure 分组，下面列出正在进行的对话（用两个字母的小方块做头像），底部是用量 891/1000 和升级按钮。AI 面板把当前页面拆成三块：一段摘要、几条关键洞察（灯泡图标）、几条可以直接点的建议（闪光图标），输入框上方用小胶囊列出可引用的文档。两块面板是暖白底，放在像素风景背景上展示，很抢眼。",
+    "color": "#E8B21C",
     "imageUrl": "https://pbs.twimg.com/media/HYeMpsEakAAHZXq?format=jpg&name=orig",
     "createdAt": "2026-12-04T07:24:33.014Z",
-    "color": "#E8B21C",
     "updatedAt": "2026-12-04T08:26:52.518Z"
   },
   {
