@@ -1,23 +1,43 @@
 [
   {
+    "id": "20261204-b8jv4s",
+    "title": "Running a company shouldn't mean managing a hundred differen",
+    "category": "interface",
+    "note": "作者：Imran Hossen (@uiuximran)\n采集自「saas - Search / X」\n原文：Running a company shouldn't mean managing a hundred different tools. We explored Atrium — an AI-powered executive dashboard that brings everything a founder needs into one place. → Daily business insights → Cash flow &amp; business health → Smart task prioritization → Meeting &amp;",
+    "source": "https://x.com/uiuximran/status/2127644727398879679",
+    "createdAt": "2026-12-04T07:43:07.002Z",
+    "tags": [],
+    "media": {
+      "src": "/media/20261204-b8jv4s.mp4",
+      "type": "video",
+      "width": 1440,
+      "height": 1080,
+      "duration": 22,
+      "thumb": "/media/20261204-b8jv4s.thumb.webp",
+      "small": "/media/20261204-b8jv4s.small.mp4"
+    },
+    "imageUrl": "https://video.twimg.com/amplify_video/2127644566358806528/vid/avc1/1440x1080/eM5BzRDZYfoWJ3MG.mp4",
+    "inbox": true
+  },
+  {
     "id": "20261204-abmk79",
     "title": "SaaS Revenue Dashboard",
     "category": "interface",
-    "note": "作者：Abu : UI/UX Designer (@abu_uiuxdesign)\n采集自「saas - Search / X」\n原文：SaaS Revenue Dashboard",
-    "source": "https://x.com/abu_uiuxdesign/status/2120494662519799991",
-    "createdAt": "2026-12-04T07:42:59.708Z",
     "tags": [],
     "media": {
       "src": "/media/20261204-abmk79.mp4",
       "type": "video",
       "width": 1600,
       "height": 1200,
-      "duration": 9.8,
       "thumb": "/media/20261204-abmk79.thumb.webp",
-      "small": "/media/20261204-abmk79.small.mp4"
+      "small": "/media/20261204-abmk79.small.mp4",
+      "duration": 9.8
     },
+    "source": "https://x.com/abu_uiuxdesign/status/2120494662519799991",
+    "note": "作者：Abu : UI/UX Designer (@abu_uiuxdesign)\n采集自「saas - Search / X」\n原文：SaaS Revenue Dashboard",
+    "inbox": true,
     "imageUrl": "https://video.twimg.com/amplify_video/2120494572770115584/vid/avc1/1600x1200/-IBucln3yOnxvteE.mp4",
-    "inbox": true
+    "createdAt": "2026-12-04T07:42:59.708Z"
   },
   {
     "id": "20261204-z76m45",
