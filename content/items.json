@@ -1,23 +1,41 @@
 [
   {
+    "id": "20261204-2bc3l1",
+    "title": "Image",
+    "category": "interface",
+    "note": "采集自「UIX.Ferdaous on X: \"Smart SaaS Analytics UI https://t.co/NGfgJcmb7j\" / X」\n图片说明：Image",
+    "source": "https://x.com/UIXFerdaous/status/2128472147081544037/photo/1",
+    "createdAt": "2026-12-04T07:44:00.330Z",
+    "tags": [],
+    "media": {
+      "src": "/media/20261204-2bc3l1.webp",
+      "type": "image",
+      "width": 2560,
+      "height": 1920,
+      "thumb": "/media/20261204-2bc3l1.thumb.webp"
+    },
+    "imageUrl": "https://pbs.twimg.com/media/HYnaH9TaYAAzR5v?format=jpg&name=orig",
+    "inbox": true
+  },
+  {
     "id": "20261204-b8jv4s",
     "title": "Running a company shouldn't mean managing a hundred differen",
     "category": "interface",
-    "note": "作者：Imran Hossen (@uiuximran)\n采集自「saas - Search / X」\n原文：Running a company shouldn't mean managing a hundred different tools. We explored Atrium — an AI-powered executive dashboard that brings everything a founder needs into one place. → Daily business insights → Cash flow &amp; business health → Smart task prioritization → Meeting &amp;",
-    "source": "https://x.com/uiuximran/status/2127644727398879679",
-    "createdAt": "2026-12-04T07:43:07.002Z",
     "tags": [],
     "media": {
       "src": "/media/20261204-b8jv4s.mp4",
       "type": "video",
       "width": 1440,
       "height": 1080,
-      "duration": 22,
       "thumb": "/media/20261204-b8jv4s.thumb.webp",
-      "small": "/media/20261204-b8jv4s.small.mp4"
+      "small": "/media/20261204-b8jv4s.small.mp4",
+      "duration": 22
     },
+    "source": "https://x.com/uiuximran/status/2127644727398879679",
+    "note": "作者：Imran Hossen (@uiuximran)\n采集自「saas - Search / X」\n原文：Running a company shouldn't mean managing a hundred different tools. We explored Atrium — an AI-powered executive dashboard that brings everything a founder needs into one place. → Daily business insights → Cash flow &amp; business health → Smart task prioritization → Meeting &amp;",
+    "inbox": true,
     "imageUrl": "https://video.twimg.com/amplify_video/2127644566358806528/vid/avc1/1440x1080/eM5BzRDZYfoWJ3MG.mp4",
-    "inbox": true
+    "createdAt": "2026-12-04T07:43:07.002Z"
   },
   {
     "id": "20261204-abmk79",
