@@ -1,11 +1,28 @@
 [
   {
+    "id": "20261204-5vavmq",
+    "title": "I redesigned a SaaS product for home service companies. Know",
+    "category": "interface",
+    "note": "作者：Nizam (@nizamdesign)\n采集自「saas - Search / X」\n原文：I redesigned a SaaS product for home service companies. Know where profit is made and find where it disappears. Where would you look first?",
+    "source": "https://x.com/nizamdesign/status/2111101029597299106",
+    "createdAt": "2026-12-04T07:42:15.431Z",
+    "tags": [],
+    "media": {
+      "src": "/media/20261204-5vavmq.mp4",
+      "type": "video",
+      "width": 1600,
+      "height": 1200,
+      "duration": 23.1,
+      "thumb": "/media/20261204-5vavmq.thumb.webp",
+      "small": "/media/20261204-5vavmq.small.mp4"
+    },
+    "imageUrl": "https://video.twimg.com/amplify_video/2111099227371958272/vid/avc1/1600x1200/RzYffjzRBbnNydmB.mp4",
+    "inbox": true
+  },
+  {
     "id": "20261204-07220w",
     "title": "Full view",
     "category": "interface",
-    "note": "采集自「收藏到 blocks ui」\n图片说明：Full view",
-    "source": "https://www.pinterest.com/pin/563018697255113/",
-    "createdAt": "2026-12-04T07:26:12.969Z",
     "tags": [],
     "media": {
       "src": "/media/20261204-07220w.jpg",
@@ -13,8 +30,11 @@
       "width": 736,
       "height": 920
     },
+    "source": "https://www.pinterest.com/pin/563018697255113/",
+    "note": "采集自「收藏到 blocks ui」\n图片说明：Full view",
+    "inbox": true,
     "imageUrl": "https://i.pinimg.com/originals/dd/ee/de/ddeede09d7349dbaf290e69a741da039.jpg",
-    "inbox": true
+    "createdAt": "2026-12-04T07:26:12.969Z"
   },
   {
     "id": "20261204-pzrnr6",
