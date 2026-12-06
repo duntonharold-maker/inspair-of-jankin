@@ -1,9 +1,22 @@
 [
   {
+    "id": "20261206-gxypfs",
+    "url": "https://bestdesignsonx.com/best-fonts/free",
+    "name": "Best Designs on X.com",
+    "category": "inspiration",
+    "pros": [],
+    "tags": [],
+    "icon": "/media/link-20261206-gxypfs.png",
+    "excerpt": "标题：Best Designs On X.com\n简介：Discover the best typefaces and font inspiration for designers.\n# Best Fonts Previous Next # Network Directory # Top Sponsors # Adobe Creative Cloud # Panda Network",
+    "inbox": true,
+    "createdAt": "2026-12-06T04:07:54.311Z"
+  },
+  {
     "id": "20261202-4e6tlm",
     "url": "https://jellykit.site",
     "name": "Jellykit",
     "category": "tools",
+    "pitch": "540 多个在浏览器里本地运行的免费在线工具，图片、PDF、数据、代码都能处理",
     "pros": [
       "工具分十几类：图片 99 个、PDF 61 个、开发 134 个，还有数据、文本、设计、安全、媒体等",
       "不用注册，文件不上传，全部在本机浏览器里处理",
@@ -11,6 +24,7 @@
       "常用工具一键直达：压缩和转换图片、合并拆分 PDF、格式化 JSON、正则测试等",
       "可以收藏常用工具，最近打开的文件只在本机浏览器里留名字和缩略图"
     ],
+    "price": "free",
     "tags": [
       "在线工具",
       "图片处理",
@@ -19,9 +33,7 @@
     ],
     "icon": "/media/link-20261202-4e6tlm.png",
     "createdAt": "2026-12-02T05:52:52.230Z",
-    "updatedAt": "2026-12-04T03:27:11.024Z",
-    "price": "free",
-    "pitch": "540 多个在浏览器里本地运行的免费在线工具，图片、PDF、数据、代码都能处理"
+    "updatedAt": "2026-12-04T03:27:11.024Z"
   },
   {
     "id": "20261201-stvi0u",
