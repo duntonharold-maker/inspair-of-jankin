@@ -1,11 +1,28 @@
 [
   {
+    "id": "20261207-4w3l15",
+    "title": "Just dragged a dashboard across three devices. No sweat.",
+    "category": "interface",
+    "note": "作者：Divan Raj (@desdivj)\n采集自「dashboard - Search / X」\n原文：Just dragged a dashboard across three devices. No sweat.",
+    "source": "https://x.com/desdivj/status/2116841771401658791",
+    "createdAt": "2026-12-07T06:58:00.353Z",
+    "tags": [],
+    "media": {
+      "src": "/media/20261207-4w3l15.mp4",
+      "type": "video",
+      "width": 1440,
+      "height": 1080,
+      "duration": 7,
+      "thumb": "/media/20261207-4w3l15.thumb.webp",
+      "small": "/media/20261207-4w3l15.small.mp4"
+    },
+    "imageUrl": "https://video.twimg.com/amplify_video/2116841282572361728/vid/avc1/1440x1080/x34thsjg_KFsuXBY.mp4",
+    "inbox": true
+  },
+  {
     "id": "20261204-0lfezd",
     "title": "收藏到 2027",
     "category": "ui",
-    "note": "采集自「收藏到 2027」",
-    "source": "https://www.pinterest.com/pin/333829391151873189/",
-    "createdAt": "2026-12-04T08:31:34.706Z",
     "tags": [],
     "media": {
       "src": "/media/20261204-0lfezd.jpg",
@@ -14,8 +31,11 @@
       "height": 1600,
       "thumb": "/media/20261204-0lfezd.thumb.webp"
     },
+    "source": "https://www.pinterest.com/pin/333829391151873189/",
+    "note": "采集自「收藏到 2027」",
+    "inbox": true,
     "imageUrl": "https://i.pinimg.com/originals/ee/10/29/ee1029529122646958d1f302873dc11a.jpg",
-    "inbox": true
+    "createdAt": "2026-12-04T08:31:34.706Z"
   },
   {
     "id": "20261204-70jxbr",
