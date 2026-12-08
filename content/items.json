@@ -1,23 +1,41 @@
 [
   {
+    "id": "20261208-eb5t60",
+    "title": "ecommerce ui design",
+    "note": "采集自「Biosynthesie — eCommerce Product Management Dashboard UI Design by Azizul Islam on Dribbble」\n图片说明：ecommerce ui design",
+    "source": "https://dribbble.com/shots/27168055-Biosynthesie-eCommerce-Product-Management-Dashboard-UI-Design",
+    "createdAt": "2026-12-08T02:35:59.510Z",
+    "category": "",
+    "tags": [],
+    "media": {
+      "src": "/media/20261208-eb5t60.webp",
+      "type": "image",
+      "width": 2560,
+      "height": 1920,
+      "thumb": "/media/20261208-eb5t60.thumb.webp"
+    },
+    "imageUrl": "https://cdn.dribbble.com/userupload/47010886/file/e5c1828319b4440e484600da1d4e8b23.png",
+    "inbox": true
+  },
+  {
     "id": "20261207-yqzfbg",
     "title": "repositories dashboard design UI ✨ get the Figma + source co",
     "category": "ui",
-    "note": "作者：▫️Jubayer (@jubayer6910)\n采集自「▫️Jubayer on X: \"repositories dashboard design UI ✨ get the Figma + source code from - https://t.co/XsRaihERL3 (pro) https://t.co/7PD3mtrx6A\" / X」\n原文：repositories dashboard design UI ✨ get the Figma + source code from - (pro)",
-    "source": "https://x.com/jubayer6910/status/2128051593295839257",
-    "createdAt": "2026-12-07T07:27:35.034Z",
     "tags": [],
     "media": {
       "src": "/media/20261207-yqzfbg.mp4",
       "type": "video",
       "width": 1440,
       "height": 1080,
-      "duration": 17,
       "thumb": "/media/20261207-yqzfbg.thumb.webp",
-      "small": "/media/20261207-yqzfbg.small.mp4"
+      "small": "/media/20261207-yqzfbg.small.mp4",
+      "duration": 17
     },
+    "source": "https://x.com/jubayer6910/status/2128051593295839257",
+    "note": "作者：▫️Jubayer (@jubayer6910)\n采集自「▫️Jubayer on X: \"repositories dashboard design UI ✨ get the Figma + source code from - https://t.co/XsRaihERL3 (pro) https://t.co/7PD3mtrx6A\" / X」\n原文：repositories dashboard design UI ✨ get the Figma + source code from - (pro)",
+    "inbox": true,
     "imageUrl": "https://video.twimg.com/amplify_video/2128051565022035968/vid/avc1/1440x1080/VUOfxaFOIw0hm4RS.mp4?tag=16",
-    "inbox": true
+    "createdAt": "2026-12-07T07:27:35.034Z"
   },
   {
     "id": "20261207-4w3l15",
