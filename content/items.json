@@ -1,10 +1,25 @@
 [
   {
+    "id": "20261208-y7o3bv",
+    "title": "Image",
+    "category": "interface",
+    "note": "采集自「Home / X」\n图片说明：Image",
+    "source": "https://x.com/nizamdesign/status/2130157481531969862/photo/1",
+    "createdAt": "2026-12-08T08:12:22.959Z",
+    "tags": [],
+    "media": {
+      "src": "/media/20261208-y7o3bv.webp",
+      "type": "image",
+      "width": 2560,
+      "height": 3057,
+      "thumb": "/media/20261208-y7o3bv.thumb.webp"
+    },
+    "imageUrl": "https://pbs.twimg.com/media/HY_W593bUAAJeX2?format=jpg&name=orig",
+    "inbox": true
+  },
+  {
     "id": "20261208-10kii4",
     "title": "收藏到 UI Design",
-    "note": "采集自「收藏到 UI Design」",
-    "source": "https://www.pinterest.com/pin/48695239715399887/",
-    "createdAt": "2026-12-08T07:38:56.877Z",
     "category": "",
     "tags": [],
     "media": {
@@ -14,8 +29,11 @@
       "height": 1920,
       "thumb": "/media/20261208-10kii4.thumb.webp"
     },
+    "source": "https://www.pinterest.com/pin/48695239715399887/",
+    "note": "采集自「收藏到 UI Design」",
+    "inbox": true,
     "imageUrl": "https://i.pinimg.com/originals/12/b1/e2/12b1e243aa214d67715ca57d16183ab8.jpg",
-    "inbox": true
+    "createdAt": "2026-12-08T07:38:56.877Z"
   },
   {
     "id": "20261208-h7x421",
