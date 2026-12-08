@@ -1,10 +1,25 @@
 [
   {
+    "id": "20261208-h7x421",
+    "title": "SalesSync: Boost Sales with One Dashboard",
+    "note": "采集自「SalesSync: Boost Sales with One Dashboard」",
+    "source": "https://www.pinterest.com/pin/991495674220706420/",
+    "createdAt": "2026-12-08T07:16:04.131Z",
+    "category": "",
+    "tags": [],
+    "media": {
+      "src": "/media/20261208-h7x421.jpg",
+      "type": "image",
+      "width": 1024,
+      "height": 768,
+      "thumb": "/media/20261208-h7x421.thumb.webp"
+    },
+    "imageUrl": "https://i.pinimg.com/originals/59/8d/92/598d9224a25c4b092d4af950afc46b8a.jpg",
+    "inbox": true
+  },
+  {
     "id": "20261208-pojybr",
     "title": "Full view",
-    "note": "采集自「Dashboard 2401」\n图片说明：Full view",
-    "source": "https://www.pinterest.com/pin/473652085834602840/",
-    "createdAt": "2026-12-08T07:05:34.601Z",
     "category": "",
     "tags": [],
     "media": {
@@ -14,8 +29,11 @@
       "height": 1199,
       "thumb": "/media/20261208-pojybr.thumb.webp"
     },
+    "source": "https://www.pinterest.com/pin/473652085834602840/",
+    "note": "采集自「Dashboard 2401」\n图片说明：Full view",
+    "inbox": true,
     "imageUrl": "https://i.pinimg.com/originals/62/f2/eb/62f2ebbd82c0b8dcb6e3e9721bf53be3.webp",
-    "inbox": true
+    "createdAt": "2026-12-08T07:05:34.601Z"
   },
   {
     "id": "20261208-0t0htt",
