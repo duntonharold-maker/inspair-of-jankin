@@ -1,10 +1,25 @@
 [
   {
+    "id": "20261208-0t0htt",
+    "title": "收藏到 PRODUCT COMPONENTS",
+    "note": "采集自「收藏到 PRODUCT COMPONENTS」",
+    "source": "https://www.pinterest.com/pin/890235051347970739/",
+    "createdAt": "2026-12-08T07:03:16.928Z",
+    "category": "",
+    "tags": [],
+    "media": {
+      "src": "/media/20261208-0t0htt.jpg",
+      "type": "image",
+      "width": 2048,
+      "height": 1457,
+      "thumb": "/media/20261208-0t0htt.thumb.webp"
+    },
+    "imageUrl": "https://i.pinimg.com/originals/1d/a7/ff/1da7ff8b51aab4ff80b0dc8a552a53df.jpg",
+    "inbox": true
+  },
+  {
     "id": "20261208-wxlphs",
     "title": "B2B SaaS Proposal Flow UI UX Design | Glide by Filllo - SaaS Design Agency on Dr",
-    "note": "采集自「B2B SaaS Proposal Flow UI UX Design | Glide by Filllo - SaaS Design Agency on Dribbble」",
-    "source": "https://dribbble.com/shots/27920137-B2B-SaaS-Proposal-Flow-UI-UX-Design-Glide",
-    "createdAt": "2026-12-08T02:37:02.507Z",
     "category": "",
     "tags": [],
     "media": {
@@ -14,8 +29,11 @@
       "height": 1920,
       "thumb": "/media/20261208-wxlphs.thumb.webp"
     },
+    "source": "https://dribbble.com/shots/27920137-B2B-SaaS-Proposal-Flow-UI-UX-Design-Glide",
+    "note": "采集自「B2B SaaS Proposal Flow UI UX Design | Glide by Filllo - SaaS Design Agency on Dribbble」",
+    "inbox": true,
     "imageUrl": "https://cdn.dribbble.com/userupload/49731748/file/813f74e9b5a93d615fd6f2861c6cf093.png",
-    "inbox": true
+    "createdAt": "2026-12-08T02:37:02.507Z"
   },
   {
     "id": "20261208-mzmriw",
