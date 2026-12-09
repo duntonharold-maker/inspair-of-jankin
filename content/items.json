@@ -1,23 +1,41 @@
 [
   {
+    "id": "20261209-gccoq6",
+    "title": "收藏到 UI Design",
+    "note": "采集自「收藏到 UI Design」",
+    "source": "https://www.pinterest.com/pin/48695239714497550/",
+    "createdAt": "2026-12-09T05:01:53.009Z",
+    "category": "",
+    "tags": [],
+    "media": {
+      "src": "/media/20261209-gccoq6.jpg",
+      "type": "image",
+      "width": 2048,
+      "height": 2048,
+      "thumb": "/media/20261209-gccoq6.thumb.webp"
+    },
+    "imageUrl": "https://i.pinimg.com/originals/3c/bb/d9/3cbbd9504d75446f9262ff29ea3584bd.jpg",
+    "inbox": true
+  },
+  {
     "id": "20261209-acjixc",
     "title": "agents dashboard design UI ✨ open-sourcing this UI, enjoyyyy",
     "category": "ui",
-    "note": "作者：▫️Jubayer (@jubayer6910)\n采集自「▫️Jubayer on X: \"agents dashboard design UI ✨ open-sourcing this UI, enjoyyyy building. get it from here - https://t.co/n2VnA6AKeC https://t.co/8XCLBb6GOF\" / X」\n原文：agents dashboard design UI ✨ open-sourcing this UI, enjoyyyy building. get it from here -",
-    "source": "https://x.com/jubayer6910/status/2130346948758847682",
-    "createdAt": "2026-12-09T04:01:15.595Z",
     "tags": [],
     "media": {
       "src": "/media/20261209-acjixc.mp4",
       "type": "video",
       "width": 1440,
       "height": 1080,
-      "duration": 9.4,
       "thumb": "/media/20261209-acjixc.thumb.webp",
-      "small": "/media/20261209-acjixc.small.mp4"
+      "small": "/media/20261209-acjixc.small.mp4",
+      "duration": 9.4
     },
+    "source": "https://x.com/jubayer6910/status/2130346948758847682",
+    "note": "作者：▫️Jubayer (@jubayer6910)\n采集自「▫️Jubayer on X: \"agents dashboard design UI ✨ open-sourcing this UI, enjoyyyy building. get it from here - https://t.co/n2VnA6AKeC https://t.co/8XCLBb6GOF\" / X」\n原文：agents dashboard design UI ✨ open-sourcing this UI, enjoyyyy building. get it from here -",
+    "inbox": true,
     "imageUrl": "https://video.twimg.com/amplify_video/2130346925929205760/vid/avc1/1440x1080/x2UyOcg1BelDx5J1.mp4?tag=16",
-    "inbox": true
+    "createdAt": "2026-12-09T04:01:15.595Z"
   },
   {
     "id": "20261209-aq86vg",
