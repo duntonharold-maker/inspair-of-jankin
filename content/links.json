@@ -1,5 +1,17 @@
 [
   {
+    "id": "20261209-hoipd0",
+    "url": "https://ingotui.com",
+    "name": "Ingot UI",
+    "category": "components",
+    "pros": [],
+    "tags": [],
+    "icon": "/media/link-20261209-hoipd0.png",
+    "excerpt": "标题：Ingot UI: dashboard components in React, Figma and MCP\n简介：Eleven dashboard design systems with 4,128 components. Copy React code checked against Figma, paste Figma layers, or let your AI agent build through MCP.\nComponents 4,128 All components Auth & payments 72 KPI cards 196 Tables 377 Cards 1,085 Modals 142 Drawers 65 Forms 151 Navigation 112 Page headers 101 Page templates 188 Menus 105 Popovers 106 Editors 46 Feedback 51 Buttons & badges 443 All components Auth & payments 72 KPI cards 196 Tables 377 Cards 1,085 Modals 142 Drawers 65 Forms 151 Navigation 112 Page headers 101 Page templates 188 Menus 105 Popovers 106 Editors 46 Feedback 51 Buttons & badges 443 Design systems 11 Free templates new 17 Charts 499 Icons 16,395 MCP for AI agents Compare Saved and recent Pricing Wall of love # Welcome back, Harold Pick up where you left off, or find the next component. # Browse by category Auth and payments KPI cards and stats Tables and lists Cards and panels Modals and dialogs Drawers and side panels Forms and inputs Navigation Page headers Page templates Menus Popovers Editors and canvases Empty states and feedback Buttons, badges and atoms Charts # Resources Guides for founders building dashboards. AI agents, 6 min read Admin dashboard template for Claude Code: start from a working app, not a blank prompt Lists, 14 min read Login page design: 10 SaaS sign-in page examples with Figma and code AI agents, 12 min read Best UI kits for AI coding agents: Figma, React and MCP compared (2026) 10 best dashboard UI kits for 2026 Dashboard design examples KPI card examples Sidebar design Card UI design Dashboard design best practices AI agent dashboard design Next.js admin dashboard templates Email marketing dashboard Login page design Best UI kits for AI coding agents",
+    "inbox": true,
+    "createdAt": "2026-12-09T05:10:40.318Z"
+  },
+  {
     "id": "20261209-72yjso",
     "url": "https://ingotui.com/components/auton-agents-page-16931634",
     "name": "Ingot UI",
