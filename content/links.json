@@ -1,5 +1,17 @@
 [
   {
+    "id": "20261209-x3gvte",
+    "url": "https://ui.shadcn.com",
+    "name": "shadcn/ui",
+    "category": "components",
+    "pros": [],
+    "tags": [],
+    "icon": "/media/link-20261209-x3gvte.png",
+    "excerpt": "标题：shadcn/ui - The Foundation for your Design System\n简介：Composable, accessible components with thoughtful defaults. Build your own component library with code you can customize, extend, and make your own.\n# The Foundation for your Design System Composable, accessible components with thoughtful defaults. Build your own component library with code you can customize, extend, and make your own. Analytics Transactions Investments Accounts Spending Documents Budget Reports Goals Calendar Help Center Docs Contact Us Status Community Profile Billing Notifications Security Appearance RETIREMENT REAL ESTATE UPCOMING SAVINGS PLAN 450 Shares 112 Shares 85 Shares 320 Shares $50 (MIN) $10,000 (MAX) Archive account and remove catalog Home Account options Payments Adjust how much you can send from your balance. Set up a transfer to send at a later date. Manage your repeated card transactions. Deposits, withdrawals, and transfers. Login attempts and account changes. Updates at 25%, 50%, 75%, and 100%. Daily portfolio summary and price alerts.",
+    "inbox": true,
+    "createdAt": "2026-12-09T00:47:44.642Z"
+  },
+  {
     "id": "20261207-lmgws0",
     "url": "https://uistacks.dev",
     "name": "UI Stacks",
