@@ -1,5 +1,17 @@
 [
   {
+    "id": "20261210-642h6h",
+    "url": "https://beui.dev/charts",
+    "name": "beUI",
+    "category": "components",
+    "pros": [],
+    "tags": [],
+    "icon": "/media/link-20261210-642h6h.png",
+    "excerpt": "标题：Animated React Charts - Heatmaps and Price Targets · beUI\n简介：Explore interactive activity heatmaps, monthly returns, and price target charts. Copy the React source and customize it for your data.\nINTRO # Animated React charts Explore interactive activity heatmaps, monthly returns, and price target charts. Copy the React source and customize it for your data. # ALL CHARTS Monthly revenue Demo data, in thousands of dollars This year Last year Target # Line Chart Revenue by region Subscriptions Services Marketplace # Bar Chart Interactive: hover, drag or use the arrow keys # Sparkline # Sankey Chart Portfolio allocation Demo data Technology Healthcare Finance Energy # Treemap # Candlestick Chart $115,150 $ 1 1 5 , 1 5 0 Team 37.3%$42,900 Business 27.1%$31,250 Enterprise 19.6%$22,600 Starter 16.0%$18,400 Select a plan to filter # Donut Chart BTC / USD Volume by price · Demo data # Volume Profile Operational Degraded Outage # Status Bar # Composition Chart # Funnel Chart # Liquidity Heatmap # Bump Chart # Order Book # Heat Calendar # Returns Calendar # Price Target Fan GitHub Changelog For coding agents llms.txt Sponsor # Limited Offer 450+ blocks and premium motion components for React, Next.js and React Native. $249 lifetime access # Sponsors DIAMOND Visitor insights for growth Animated illustrations for product sites Reaction videos for app TikToks and Reels",
+    "inbox": true,
+    "createdAt": "2026-12-10T07:23:25.505Z"
+  },
+  {
     "id": "20261209-hoipd0",
     "url": "https://ingotui.com",
     "name": "Ingot UI",
