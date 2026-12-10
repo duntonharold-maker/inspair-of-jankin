@@ -1,10 +1,25 @@
 [
   {
+    "id": "20261210-88hh5i",
+    "title": "Image",
+    "category": "ui",
+    "note": "采集自「CΣRIS STUDIO on X: \"Medical Spa Management and Analytics Dashboard\" / X」\n图片说明：Image",
+    "source": "https://x.com/chris_studio55/status/2130733794286276844/photo/1",
+    "createdAt": "2026-12-10T00:43:28.544Z",
+    "tags": [],
+    "media": {
+      "src": "/media/20261210-88hh5i.webp",
+      "type": "image",
+      "width": 2560,
+      "height": 1756,
+      "thumb": "/media/20261210-88hh5i.thumb.webp"
+    },
+    "imageUrl": "https://pbs.twimg.com/media/HZHjAPmXwAAMCMk?format=jpg&name=orig",
+    "inbox": true
+  },
+  {
     "id": "20261209-gccoq6",
     "title": "收藏到 UI Design",
-    "note": "采集自「收藏到 UI Design」",
-    "source": "https://www.pinterest.com/pin/48695239714497550/",
-    "createdAt": "2026-12-09T05:01:53.009Z",
     "category": "",
     "tags": [],
     "media": {
@@ -14,8 +29,11 @@
       "height": 2048,
       "thumb": "/media/20261209-gccoq6.thumb.webp"
     },
+    "source": "https://www.pinterest.com/pin/48695239714497550/",
+    "note": "采集自「收藏到 UI Design」",
+    "inbox": true,
     "imageUrl": "https://i.pinimg.com/originals/3c/bb/d9/3cbbd9504d75446f9262ff29ea3584bd.jpg",
-    "inbox": true
+    "createdAt": "2026-12-09T05:01:53.009Z"
   },
   {
     "id": "20261209-acjixc",
