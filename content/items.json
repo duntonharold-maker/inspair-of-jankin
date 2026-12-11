@@ -1,11 +1,28 @@
 [
   {
+    "id": "20261211-6heoer",
+    "title": "Kubai Icons 易用性更新：自动触发 昨天夜里收到 @__oQuery 的 PR，遂连夜合入。感谢贡献！ 现在只",
+    "category": "interface",
+    "note": "作者：枯白 Kubai (@Kubai087)\n采集自「枯白 Kubai on X: \"Kubai Icons 易用性更新：自动触发 昨天夜里收到 @__oQuery 的 PR，遂连夜合入。感谢贡献！ 现在只需设置 trigger=\"auto\"，图标就会自动识别外层最近的按钮、链接或菜单项，鼠标移到控件上任意位置都会播放动效。 不该动的情况也会自动排除，比如控件外的图标、禁用的按钮。\" / X」\n原文：Kubai Icons 易用性更新：自动触发 昨天夜里收到 @__oQuery 的 PR，遂连夜合入。感谢贡献！ 现在只需设置 trigger=\"auto\"，图标就会自动识别外层最近的按钮、链接或菜单项，鼠标移到控件上任意位置都会播放动效。 不该动的情况也会自动排除，比如控件外的图标、禁用的按钮。",
+    "source": "https://x.com/Kubai087/status/2130586595229417939",
+    "createdAt": "2026-12-11T08:25:02.377Z",
+    "tags": [],
+    "media": {
+      "src": "/media/20261211-6heoer.mp4",
+      "type": "video",
+      "width": 1920,
+      "height": 1080,
+      "duration": 11.7,
+      "thumb": "/media/20261211-6heoer.thumb.webp",
+      "small": "/media/20261211-6heoer.small.mp4"
+    },
+    "imageUrl": "https://video.twimg.com/amplify_video/2130586564002754560/vid/avc1/1920x1080/otu43yss5BfMq--b.mp4",
+    "inbox": true
+  },
+  {
     "id": "20261211-hvkfqr",
     "title": "Image",
     "category": "interface",
-    "note": "采集自「Nizam on X: \"One Playbook. Every Acquisition. A Stronger Business.\" / X」\n图片说明：Image",
-    "source": "https://x.com/nizamdesign/status/2130946163507609764/photo/2",
-    "createdAt": "2026-12-11T08:24:04.889Z",
     "tags": [],
     "media": {
       "src": "/media/20261211-hvkfqr.jpg",
@@ -14,8 +31,11 @@
       "height": 2700,
       "thumb": "/media/20261211-hvkfqr.thumb.webp"
     },
+    "source": "https://x.com/nizamdesign/status/2130946163507609764/photo/2",
+    "note": "采集自「Nizam on X: \"One Playbook. Every Acquisition. A Stronger Business.\" / X」\n图片说明：Image",
+    "inbox": true,
     "imageUrl": "https://pbs.twimg.com/media/HZKkPCzbsAA2eZI?format=jpg&name=orig",
-    "inbox": true
+    "createdAt": "2026-12-11T08:24:04.889Z"
   },
   {
     "id": "20261211-7tj3iq",
