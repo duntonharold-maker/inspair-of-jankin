@@ -1,5 +1,17 @@
 [
   {
+    "id": "20261212-uzy0ah",
+    "url": "https://pro.beui.dev/components/dashboards",
+    "name": "beUI Pro",
+    "category": "components",
+    "pros": [],
+    "tags": [],
+    "icon": "/media/link-20261212-uzy0ah.png",
+    "excerpt": "标题：React SaaS, Store, Finance and Support Dashboard Pages · beUI Pro\n简介：Complete dashboards for SaaS metrics, an online store, support, team capacity, goal tracking, and finances, built with connected KPI cards, charts, and…\nChristmas sale: 20% off every plan · ends in 21 2 1 d 02 0 2 h 53 5 3 m 58 5 9 8 s INTRO # Dashboards Complete dashboards for SaaS metrics, an online store, support, team capacity, goal tracking, and finances, built with connected KPI cards, charts, and beUI controls. # SaaS metrics Workspace /Revenue # Your metrics, Avery Recurring revenue, churn, retention, and accounts in one place. # Churn # ARPA # LTV:CAC MRR movement Ending MRR Atlas Mutual Enterprise +$3,200 Fernhill Schools Business +$1,490 Pilot Logistics Business +$1,290 Kindred Vet Team +$790 Revenue forecast Projected MRR by May 2027 Churn breakdown 5.7% 0 1 2 3 4 5 6 7 8 9 . 0 1 2 3 4 5 6 7 8 9 % of starting MRR $3,480 $ 3 , 4 8 0 Churned MRR Switched to a competitor $1,180 34% Budget cuts $790 23% Missing features $610 18% Failed payment Payment $520 15% Low usage $380 11% # Retention Weekly signup cohorts, last 8 weeks Avg W1 45.2% 4 5 . 2 % Best Nov 10 50.0% 5 0 . 0 % Latest vs prev +5.0 + 5 . 0 pts # Accounts # Source code is locked Get access to install premium components and view the full source. # Install # API Reference # Finance Follow account cash flow with connected date filters, inset KPI cards, monthly charts, card controls, spending allowances, and a searchable transaction table. Workspace /Accounts & cash flow # Your finances, Avery Follow your cash flow, spending, and account movements in one place. Settled incoming payments Settled account spending Incoming less outgoing # Cash flow Settled movements across the selected period # Account movements Studio lease Workspace Papertrail tools Software",
+    "inbox": true,
+    "createdAt": "2026-12-12T05:06:08.872Z"
+  },
+  {
     "id": "20261210-642h6h",
     "url": "https://beui.dev/charts",
     "name": "beUI",
